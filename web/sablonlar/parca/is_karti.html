@@ -1,0 +1,77 @@
+{# İş kartı — kendini yoklar. Sonuç hazır olunca sunucu bu kartın YERİNE
+   sonuç şablonunu döndürür; yoklama da DOM'dan çıktığı için kendiliğinden
+   biter (ayrıca durdurmak gerekmiyor). #}
+<div data-kap>
+  {% if is.durum in ("bekliyor", "calisiyor") %}
+    <div class="is"
+         data-yokla="/is/{{ is.kod }}"
+         data-aralik="900" role="status" aria-live="polite">
+      <div class="is__ust">
+        <div>
+          <div class="is__baslik">{{ is.baslik }}</div>
+          <div class="is__adim">
+            {% if is.durum == "bekliyor" %}
+              sırada bekliyor{% if sira %} — önünde {{ sira - 1 }} iş var{% endif %}…
+            {% else %}{{ is.adim or "başlıyor…" }}{% endif %}
+          </div>
+        </div>
+        <div style="text-align:right">
+          <div class="is__sure">{{ is.sure_sn }} sn</div>
+          <button class="dugme dugme--ikincil" data-iptal="/is/{{ is.kod }}/iptal"
+                  style="padding:.2rem .5rem;margin-top:.25rem">İptal</button>
+        </div>
+      </div>
+      <div class="ilerleme {% if not is.ilerleme %}ilerleme--belirsiz{% endif %}">
+        <div class="ilerleme__ic" style="width: {{ (is.ilerleme * 100)|round }}%"></div>
+      </div>
+
+      {# Adım listesi — mock'un "Çalışıyor" ekranından. Tek bir çubuk
+         "ne kadar kaldı" diyor ama "ne yapılıyor" demiyordu; uzun bir
+         hesapta asıl merak edilen bu. Adımlar iş fonksiyonunun BİLDİRDİĞİ
+         ilerlemeden türer, uydurma değil. #}
+      <div class="adimlar">
+        {% for ad, esik in [("Veri ve senaryo", 0.15),
+                            ("Duraklar birleştiriliyor", 0.25),
+                            ("Bugünkü düzen çözülüyor", 0.45),
+                            ("Optimize çözülüyor", 0.90),
+                            ("Göstergeler", 1.0)] %}
+          {% set onceki = loop.previtem[1] if not loop.first else 0.0 %}
+          {% set bitti = is.ilerleme >= esik %}
+          {% set suruyor = (is.ilerleme >= onceki) and not bitti %}
+          <div class="adim {{ 'adim--bitti' if bitti else ('adim--suruyor' if suruyor else 'adim--bekliyor') }}">
+            <span class="adim__glif">{{ "✓" if bitti else ("›" if suruyor else "·") }}</span>
+            <span class="adim__ad">{{ ad }}</span>
+            <span class="adim__not">{{ "bitti" if bitti else (is.adim if suruyor else "—") }}</span>
+          </div>
+        {% endfor %}
+      </div>
+
+      <small class="sessiz">
+        Çözücü uzun sürüyorsa bu bir hata değil: bütçeyi kısaltmak sonucu
+        bozabilir (kısa bütçede bir araç fazla çıkabiliyor). Sayfayı
+        kapatabilirsiniz; hesap arka planda sürer.
+        {% if is.paylasilan %}Bu hesabı şu an başka biri de bekliyor.{% endif %}
+      </small>
+    </div>
+
+  {% elif is.durum == "hata" %}
+    <div class="kutu kutu--hata">
+      <span class="kutu__baslik">Hesap tamamlanamadı.</span>
+      <p style="margin-top:.5rem">{{ is.hata }}</p>
+      {% if is.hata and "Kanıt:" in is.hata %}
+      <small>Çözümsüzlük bir hata değil bir cevaptır: bu kısıtlarla bu filo
+        yetmiyor. Süre sınırını veya filoyu senaryo dosyasından gevşetip
+        tekrar deneyin.</small>
+      {% endif %}
+    </div>
+
+  {% elif is.durum == "iptal" %}
+    <div class="kutu kutu--uyari">
+      <span class="kutu__baslik">İptal edildi.</span>
+      <small>Çözücü durduruldu.</small>
+    </div>
+
+  {% else %}
+    <div class="kutu kutu--bilgi">Sonuç hazırlanıyor…</div>
+  {% endif %}
+</div>

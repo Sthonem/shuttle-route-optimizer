@@ -1,0 +1,107 @@
+{% import "parca/ogeler.html" as o %}
+{% import "parca/viz.html" as v %}
+<div class="yigin">
+  <div>
+    <h2>Kesin minimum filo</h2>
+    <p class="sessiz">{{ s.senaryo_baslik }} · {{ o.hesap_notu(is) }}</p>
+  </div>
+
+  {{ o.cozulemeyen_uyarisi(s.cozulemeyen) }}
+
+  {{ v.kahraman("Kesin minimum filo", s.min_arac, "araç",
+       ("Eşzamanlılık tepesi <strong>" ~ s.tepe ~ "</strong> @ " ~ s.tepe_an ~
+        " · mevcut filo <strong>" ~ s.saha_filo ~ "</strong> araç. Bu sayı, "
+        "aşağıdaki rotalar için <strong>kesindir</strong> — minimum yol örtmesi, "
+        "sezgisel değil.")) }}
+
+  {% if s.bilesim_uyarisi %}
+  <div class="kutu kutu--kritik">
+    <span class="kutu__baslik">⚠️ Araç tipi kısıtı.</span>
+    {{ s.bilesim_uyarisi }}
+  </div>
+  {% endif %}
+
+  <div class="kutu kutu--bilgi">
+    Yöntem: <strong>minimum yol örtmesi</strong> (König teoremi). Her araç-seferi
+    bir görev; bir araç birini bitirip öbürüne zamanında yetişebiliyorsa
+    aralarına ok. Bütün görevleri kapsayan en az zincir sayısı = en az araç;
+    her zincir en kalabalık seferini taşıyan bir araçla yapılır. Zincirleme
+    adımı <strong>kesindir</strong>: bu araç-seferlerini daha az araçla
+    yapmanın yolu yoktur. Kesin olmayan şey rotaların kendisidir — her seferin
+    rotası sezgisel aramayla bulunur; farklı rotalar farklı bir görev kümesi,
+    dolayısıyla farklı bir sayı verebilir.
+    {% if s.tip_dagilimi %}<br><small>Gereken araç tipleri{% if s.tip_kesin is defined and s.tip_kesin %}
+      (en az sayıda büyük araçla){% endif %}:
+      {% for t in s.tip_dagilimi %}{{ t.arac }} × {{ t.kapasite }} kişilik{{ " · " if not loop.last }}{% endfor %}.</small>{% endif %}
+  </div>
+
+  <div class="kart">
+    <div class="kart__baslik">
+      <h3>⭐ Araç sahipliğinin etkisi</h3>
+      <small class="sessiz">bu tek varsayım cevabı ikiye katlayabilir</small>
+    </div>
+    <div class="tablo-sar">
+      <table>
+        <thead><tr><th>Senaryo</th><th class="sayi">Filo</th>
+          <th class="sayi">Zincir</th><th class="sayi">Bekleme</th></tr></thead>
+        <tbody>
+        {% for d in s.duyarlilik %}
+          <tr {% if d.bosluk == s.azami_bosluk %}class="vurgulu-satir"{% endif %}>
+            <td>{{ d.ad }}</td>
+            <td class="sayi"><strong>{{ d.arac }}</strong></td>
+            <td class="sayi">{{ d.zincir }}</td>
+            <td class="sayi">{{ d.bekleme_sa }} sa</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <div class="kutu kutu--kritik" style="margin:var(--bosluk-4) 0 0">
+      🔴 Araçlar taşeronun ve gün içinde başka müşterilere gidiyorsa,
+      "sabah seferini yapan araç akşam seferini de yapar" varsayımı
+      <strong>geçersizdir</strong>. Sorulacak soru: araç gün boyu bize mi
+      ayrılıyor, yoksa seferler arasında başka işlere mi gidiyor?
+    </div>
+  </div>
+
+  <div class="kutu kutu--bilgi">{{ s.aciklama }}</div>
+
+  {% if s.tepeden_yuksek %}
+  <div class="kutu kutu--uyari">
+    ⚠️ Kesin filo ({{ s.min_arac }}) eşzamanlılık tepesinden ({{ s.tepe }})
+    yüksek. Fark ZİNCİRLENEMEYEN görevlerden geliyor: araç bir görevi bitirip
+    diğerine zamanında/doğru yerde yetişemiyor.
+  </div>
+  {% endif %}
+
+  <div class="viz">
+    <div class="viz__baslik">
+      <span class="viz__ad">Araç zincirleri — günün şekli</span>
+      <small class="sessiz">{{ s.zincirler|length }} zincir ·
+        {{ s.bos_donus_sayisi }} boş dönüşlü geçiş</small>
+    </div>
+    {{ v.gantt(s.zincirler, s.gantt) }}
+    <small class="sessiz">Tepe {{ s.tepe_an }} ({{ s.tepe_seferler|join(", ") }}).
+      Kesikli çizgi aracın beklediği zaman — sahiplik varsayımı tam da bu
+      boşlukların kabul edilebilir olup olmadığıdır.</small>
+  </div>
+
+  <details class="viz__tablo kart">
+    <summary>Zincirler — tablo görünümü</summary>
+    <div class="tablo-sar" style="margin-top:var(--bosluk-3)">
+      <table>
+        <thead><tr><th>#</th><th>Zincir</th><th class="sayi">Görev</th>
+          <th class="sayi">Yayılım</th></tr></thead>
+        <tbody>
+        {% for z in s.zincirler %}
+          <tr><td class="sessiz">{{ loop.index }}</td>
+            <td class="mono">{{ z.zincir }}</td>
+            <td class="sayi">{{ z.gorev }}</td>
+            <td class="sayi">{{ (z.yayilim // 60) }} sa {{ (z.yayilim % 60) }} dk</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </details>
+</div>

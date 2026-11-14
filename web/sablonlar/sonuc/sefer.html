@@ -1,0 +1,139 @@
+{% import "parca/ogeler.html" as o %}
+{% import "parca/viz.html" as v %}
+
+<div class="yigin">
+
+  {# Bugünkü düzen çözülemediyse NEDEN söylenir. "Çözümsüz" yalnız kanıt
+     varken yazılır; kanıt yoksa söylenen "bu bütçede bulunamadı"dır. #}
+  {% if s.mevcut_cozumsuz and s.mevcut_tani.durum == "kanit" %}
+  <div class="kutu kutu--kritik">
+    <span class="kutu__baslik">⛔ Bugünkü düzen bu kısıtlarla çözümsüz.</span>
+    <p>{{ s.yolcu }} kişi, {{ s.yolcu }} ayrı buluşma noktası ve
+       {{ s.sure_siniri_dk }} dk yolculuk sınırı bir arada sağlanamıyor.
+       <strong>Kanıt:</strong> {{ s.mevcut_tani.neden }}.</p>
+    <p>Bu bir hata değil, bulgudur: herkesin kendi noktasından alındığı düzen
+       senaryodaki süre politikasını sağlayamıyor. Aşağıdaki optimize sonuç
+       geçerli; yalnızca rota göstergelerinin önce/sonra kıyası yapılamıyor.
+       Yürüme etkisi çalışanların bugünkü buluşma noktasına göre ölçülür.</p>
+  </div>
+  {% elif s.mevcut_cozumsuz %}
+  <div class="kutu kutu--uyari">
+    <span class="kutu__baslik">Bugünkü düzen için bu bütçede uygun çözüm bulunamadı.</span>
+    <p>{{ s.yolcu }} ayrı buluşma noktası {{ s.sure_siniri_dk }} dk sınırıyla
+       çözülemedi: {{ s.mevcut_tani.neden }}. <strong>Bu bir çözümsüzlük kanıtı
+       değildir</strong> — yalnızca bu sürede bulunamadığını söyler; bütçeyi
+       artırıp yeniden deneyin.</p>
+    <p>Aşağıdaki optimize sonuç geçerli; yalnızca rota göstergelerinin önce/sonra
+       kıyası yapılamıyor. Yürüme etkisi çalışanların bugünkü buluşma noktasına
+       göre ölçülür.</p>
+  </div>
+  {% endif %}
+
+  <div>
+    <h2>{{ s.sefer_ad }}</h2>
+    <p class="sessiz">{{ s.yolcu }} yolcu · {{ s.senaryo_baslik }}
+      · {{ "gerçek yol ağı" if s.gercek_yol else "sentetik süre modeli" }}
+      · {{ o.hesap_notu(is) }}</p>
+  </div>
+
+  {{ v.kahraman(
+       "Gereken araç", s.kpi.arac, "araç",
+       ("Teorik alt sınır <strong>" ~ s.alt_sinir ~ "</strong> — bu bakımdan "
+        ~ ("OPTİMUM." if s.optimum_mu else
+           "aradaki fark süre kısıtından ya da sezgisel aramadan gelir "
+           "(alt sınır yalnız kapasiteyi sayar).")
+        ~ " " ~ s.kpi.durak ~ " durak · " ~ s.kpi.km ~ " km · en uzun yolculuk "
+        ~ s.kpi.maks_dk ~ " dk.")) }}
+
+  <div class="gostergeler">
+    {{ o.gosterge("Durak", s.kpi.durak, s.kpi_mevcut.durak if s.kpi_mevcut else None, true) }}
+    {{ o.gosterge("Toplam km", s.kpi.km, s.kpi_mevcut.km if s.kpi_mevcut else None, true) }}
+    {{ o.gosterge("Maks. yolculuk", s.kpi.maks_dk, s.kpi_mevcut.maks_dk if s.kpi_mevcut else None, true, "dk") }}
+    {{ o.gosterge("Ort. yürüme", s.kpi.ort_yurume, s.kpi_mevcut.ort_yurume if s.kpi_mevcut else None, true, "m") }}
+  </div>
+
+  {% if s.optimum_mu %}
+  <div class="kutu kutu--iyi">
+    <span class="kutu__baslik">✅ Optimum.</span>
+    Araç sayısı teorik alt sınırda — daha iyi bir algoritma bunu düşüremez.
+  </div>
+  {% endif %}
+
+  {# Planı kalıcı hâle getirme — sistemin kâğıdın yerini aldığı nokta #}
+  <div class="kart" data-kap>
+    <div class="kart__baslik">
+      <h3>Planı kaydet</h3>
+      <small class="sessiz">şoför föyü ve CSV çıktıları üretir</small>
+    </div>
+    <p class="sessiz" style="margin-bottom:var(--bosluk-3)">
+      Bu çözümü tarih ve kodla diske yazar; şoföre verilecek yazdırılabilir
+      föy ile durak, rota ve atama listelerini üretir. Kaydedilmeyen çözümler
+      sunucu yeniden başlatıldığında kaybolur.</p>
+    <button class="dugme dugme--birincil" style="width:auto"
+            data-gonder-dugme="/is/{{ is.kod }}/plan">Planı kaydet ve föy üret</button>
+  </div>
+
+  <div class="viz">
+    <div class="viz__baslik">
+      <span class="viz__ad">Araç doluluğu</span>
+      <small class="sessiz">{{ s.rotalar|length }} araç · kalkış saatine göre sıralı</small>
+    </div>
+    {{ v.sutunlar(s.rotalar, "doluluk", "arac", "%") }}
+  </div>
+
+  {% if s.yurume %}
+  <div class="kart">
+    <div class="kart__baslik"><h3>Çalışan etkisi</h3></div>
+    <div class="gostergeler" style="margin-bottom:var(--bosluk-3)">
+      {{ o.gosterge("Yürümesi azalan", s.yurume.azalan, none, false, "kişi") }}
+      {{ o.gosterge("Değişmeyen", s.yurume.ayni, none, false, "kişi") }}
+      {{ o.gosterge("Yürümesi ARTAN", s.yurume.artan, none, false, "kişi") }}
+    </div>
+    <div class="kutu kutu--uyari" style="margin:0">
+      En çok ek yürüme <strong>{{ s.yurume.maks_ek_m|round|int }} m</strong> ·
+      ortalama <strong>{{ s.yurume.ort_ek_m|round|int }} m</strong>.
+      {% if s.esik_istisnasi %}
+      <strong>{{ s.esik_istisnasi }} çalışan</strong> için {{ s.ek_yurume|round|int }} m
+      eşiği uygulanamadı: buluşma noktaları aracın yanaşamadığı bölgede, en yakın
+      izinli durağa atandılar
+      (<a href="/analiz/kisit?senaryo={{ s.senaryo }}">Saha kısıtları</a>).
+      {% endif %}
+      Mevcut nokta, çalışanın şoförle kendi anlaşmasının sonucudur; değiştirmek
+      100 metre bile olsa “kazanılmış hak” hissini zedeler. Ankara vakasında
+      çalışanların %21'i eskisinden fazla yürümüştü — <strong>bu satır
+      sunumdan çıkarılmamalı.</strong>
+    </div>
+  </div>
+  {% endif %}
+
+  <div class="kart">
+    <div class="kart__baslik">
+      <h3>Rotalar</h3>
+      <small class="sessiz">{{ s.rotalar|length }} araç · kalkış saatine göre sıralı</small>
+    </div>
+    <div class="tablo-sar">
+      <table>
+        <thead><tr>
+          <th>Araç</th><th>Tip</th><th class="sayi">Yolcu</th>
+          <th style="width:120px">Doluluk</th><th class="sayi">Durak</th>
+          <th class="sayi">Süre</th><th class="sayi">km</th><th>Kalkış</th>
+        </tr></thead>
+        <tbody>
+        {% for r in s.rotalar %}
+          <tr>
+            <td class="mono">{{ r.arac }}</td>
+            <td class="sessiz">{{ r.tip }} · {{ r.kapasite }}</td>
+            <td class="sayi">{{ r.yolcu }}</td>
+            <td>{{ o.cubuk(r.doluluk) }}</td>
+            <td class="sayi">{{ r.durak }}</td>
+            <td class="sayi">{{ r.sure_dk }} dk</td>
+            <td class="sayi">{{ r.km }}</td>
+            <td class="mono sessiz">{{ r.kalkis }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</div>

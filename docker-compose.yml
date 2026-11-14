@@ -1,0 +1,15 @@
+# Tek servis: web uygulaması. `docker compose up --build` → http://localhost:8600
+services:
+  web:
+    build: .
+    ports:
+      - "8600:8600"
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - servis-veri:/veri          # kaydedilen planlar ve OSRM önbelleği
+    restart: unless-stopped
+
+volumes:
+  servis-veri:

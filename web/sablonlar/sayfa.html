@@ -1,0 +1,199 @@
+{% extends "taban.html" %}
+{% block baslik %}{{ analiz.ad }} · Servis Rota Optimizasyonu{% endblock %}
+
+{# ═══════════════════════════════════════════════════════════════════════
+   Sayfa düzeni bir tasarım taslağından uygulandı.
+
+   En belirgin yapısal karar: mock'ta kenar çubuğu YALNIZ gezinme ve tema
+   taşıyor; parametreler ana alanda kartlara bölünmüş ("Sefer bilgisi",
+   "Filo ve kısıtlar"). Eskiden form kenar çubuğundaydı ve dar sütunda
+   sıkışıyordu — yardım metinleri okunmuyordu.
+
+   Form yine KÜTÜKTEN üretiliyor: `analiz.sefer_gerekir` sefer seçiciyi,
+   `analiz.alanlar` ek girdileri belirler. Ekran eklerken bu dosya değişmez.
+   ═══════════════════════════════════════════════════════════════════════ #}
+
+{% block govde %}
+<div class="sayfa-ust">
+  <div>
+    <h1>{{ analiz.ad }}</h1>
+    <p>{{ analiz.ozet }}</p>
+  </div>
+  <span class="rozet">{{ secili_senaryo }}</span>
+</div>
+
+{# `?yalin=1` — yalnız sonuç: paylaşılan bağlantıda ve ekran görüntüsünde
+   form yer kaplamasın. Form bir tıkla geri gelir. #}
+{% if yalin and hazir %}
+<p class="sessiz"><a href="/analiz/{{ analiz.kod }}?senaryo={{ secili_senaryo }}&is={{ is_kod }}">
+  Parametreleri göster ve yeniden çalıştır →</a></p>
+{% else %}
+{% set uyari_sayisi = 1 + (1 if analiz.uyari else 0) + uyarilar|length %}
+<details class="uyari-yigin">
+  <summary>
+    Sentetik veri · prototip
+    <span class="sessiz" style="font-weight:400">
+      — {{ uyari_sayisi }} uyarı, okumak için açın</span>
+  </summary>
+  <div class="uyari-yigin__ic">
+    <div class="kutu kutu--kritik">
+      <span class="kutu__baslik">SENTETİK VERİ — PROTOTİP.</span>
+      Yolcular, konumlar ve maliyetler üretilmiştir; gerçek çalışan verisi
+      değildir. Seyahat süreleri kalibre edilmemiştir. Buradaki hiçbir yüzde
+      veya TL rakamı gerçek sonuç olarak sunulamaz.
+    </div>
+    {% if analiz.uyari %}<div class="kutu kutu--uyari">{{ analiz.uyari }}</div>{% endif %}
+    {% for u in uyarilar %}<div class="kutu kutu--uyari">⚠️ {{ u }}</div>{% endfor %}
+  </div>
+</details>
+
+<form data-gonder="/analiz/{{ analiz.kod }}" data-hedef="#sonuc">
+
+  <div class="form-kart">
+    <div class="form-kart__ad">Sefer bilgisi</div>
+    <div class="form-izgara">
+      <label class="alan">
+        <span class="alan__etiket">Senaryo</span>
+        <select name="senaryo" data-senaryo-secici>
+          {% for s in senaryolar %}
+          <option value="{{ s.ad }}" {% if s.ad == secili_senaryo %}selected{% endif %}>
+            {{ s.baslik }}
+          </option>
+          {% endfor %}
+        </select>
+        <span class="alan__yardim">
+          <code>{{ secili_senaryo }}</code> · {{ senaryo.toplam_arac() }} araç ·
+          {{ senaryo.toplam_koltuk() }} koltuk · {{ senaryo.seferler|length }} sefer ·
+          sözleşme <code>{{ senaryo.maliyet_modeli }}</code>
+        </span>
+      </label>
+
+      {% if analiz.sefer_gerekir %}
+      <label class="alan">
+        <span class="alan__etiket">Sefer</span>
+        <select name="sefer" id="sefer">
+          {% for v in seferler %}
+          <option value="{{ v.kod }}">{{ v.kod }} · {{ v.saat }} · {{ v.ad|truncate(34) }}</option>
+          {% endfor %}
+        </select>
+        <span class="alan__yardim">Sefer kodları senaryodan gelir.</span>
+      </label>
+      {% endif %}
+
+      <label class="alan">
+        <span class="alan__etiket">Sözleşme modeli</span>
+        <select name="maliyet" id="maliyet">
+          <option value="">Senaryodaki ({{ senaryo.maliyet_modeli }})</option>
+          <option value="arac_basi">Araç başına sabit</option>
+          <option value="km_basi">Kilometre başına</option>
+          <option value="sefer_basi">Sefer başına</option>
+          <option value="karma">Karma</option>
+        </select>
+        <span class="alan__yardim">Hangi optimizasyonun para kazandırdığını
+          bu belirler.</span>
+      </label>
+    </div>
+  </div>
+
+  <div class="form-kart">
+    <div class="form-kart__ad">Kısıtlar ve çözücü</div>
+    <div class="form-izgara form-izgara--genis">
+      <div class="alan">
+        <span class="alan__etiket">Azami ek yürüme ·
+          <span class="mono" id="ek_yurume_d">300</span> m</span>
+        <input type="range" name="ek_yurume" id="ek_yurume" min="0" max="800"
+               step="50" value="300" data-gosterge="#ek_yurume_d"
+               aria-label="Azami ek yürüme (metre)">
+        <span class="alan__yardim">Çalışanın bugünkü noktasına göre kabul edilen
+          ek yürüme. Bu bir <strong>hizmet seviyesi kararıdır</strong>, teknik
+          değil.</span>
+      </div>
+
+      <label class="alan">
+        <span class="alan__etiket">Çözücü bütçesi</span>
+        <select name="sure" id="sure">
+          {% for sn_ in sure_secenekleri %}
+          <option value="{{ sn_ }}" {% if sn_ == varsayilan_sure %}selected{% endif %}>
+            {{ sn_ }} sn{{ " — hızlı bakış" if sn_ <= 10 else (" — en iyi sonuç" if sn_ >= 60 else "") }}
+          </option>
+          {% endfor %}
+        </select>
+        <span class="alan__yardim">Çözüm başına süre. Kısa bütçede araç sayısı
+          olduğundan bir fazla çıkabilir; karar için 40 sn ve üstü kullanın.</span>
+      </label>
+
+      {% for alan in analiz.alanlar %}
+      <label class="alan">
+        <span class="alan__etiket">{{ alan.etiket }}</span>
+        <input type="text" name="{{ alan.ad }}" id="{{ alan.ad }}"
+               value="{{ alan.baslangic(senaryo) }}"
+               {% if alan.tip == "sayi" %}inputmode="decimal"{% endif %}>
+        {% if alan.yardim %}<span class="alan__yardim">{{ alan.yardim }}</span>{% endif %}
+      </label>
+      {% endfor %}
+    </div>
+
+    <hr class="ayrac">
+
+    <div class="form-sutunlar">
+      <div class="form-sutun">
+        <div class="alan__etiket" style="margin-bottom:var(--bosluk-2)">
+          Seyahat modeli</div>
+        <div class="secenekler">
+          {% set yol_var = yol_kaydi or osrm_acik %}
+          <label class="onay">
+            <input type="checkbox" name="gercek_yol"
+                   {% if yol_var %}checked{% else %}disabled{% endif %}>
+            Gerçek yol ağı
+          </label>
+          <span class="alan__yardim">
+            {% if yol_kaydi %}
+              Bu senaryonun yol matrisi depoda <strong>kayıtlı</strong>; hesap ağ
+              gerektirmez (kaynak: OSRM / OpenStreetMap).
+            {% elif osrm_acik %}
+              Bu senaryo için kayıtlı matris yok; süreler <strong>canlı OSRM
+              sunucusundan</strong> alınır (yavaş olabilir).
+            {% else %}
+              Bu senaryo için kayıtlı matris yok ve OSRM kapalı; hesap
+              <strong>sentetik</strong> modelle yapılır.
+            {% endif %}
+            Kapatmak süreleri kısaltır ve <strong>kısıtları gizler</strong> —
+            çözümsüzlük ve süre riski sentetik modelde görünmez.</span>
+        </div>
+      </div>
+      <div class="form-sutun">
+        <div class="alan__etiket" style="margin-bottom:var(--bosluk-2)">
+          Beklenen süre</div>
+        <p class="alan__yardim" style="margin:0">
+          {{ analiz.sure_ipucu or "Çözüm süresi seçilen bütçeye bağlı." }}
+          Hesap arka planda koşar; sayfa kilitlenmez.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sira" style="margin-bottom:var(--bosluk-5)">
+    <button type="submit" class="dugme dugme--birincil"
+            style="width:auto">{{ analiz.ad }} — çalıştır</button>
+    <button type="reset" class="dugme dugme--ikincil">Varsayılanlara dön</button>
+  </div>
+</form>
+{% endif %}
+
+<div id="sonuc">
+  {% if hazir %}
+    {{ hazir|safe }}
+  {% elif kayip %}
+  <div class="kutu kutu--uyari">
+    <span class="kutu__baslik">Bu bağlantıdaki sonuç artık sunucuda değil.</span>
+    İşler sunucu belleğinde tutulur; yeniden başlatma ya da çok sayıda yeni
+    hesap eski sonuçları düşürür. Yukarıdaki parametrelerle
+    <strong>Çalıştır</strong>'a basıp yeniden üretebilirsiniz.
+  </div>
+  {% else %}
+  <div class="kutu kutu--bilgi">
+    Yukarıdaki parametreleri gözden geçirip <strong>Çalıştır</strong>'a basın.
+    İlerlemeyi adım adım göreceksiniz.
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

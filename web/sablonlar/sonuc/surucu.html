@@ -1,0 +1,90 @@
+{% import "parca/ogeler.html" as o %}
+{% import "parca/viz.html" as v %}
+<div class="yigin">
+  <div>
+    <h2>Sürücü ihtiyacı</h2>
+    <p class="sessiz">{{ s.senaryo_baslik }} · {{ o.hesap_notu(is) }}</p>
+  </div>
+
+  {# Cümleler HESAPLANAN sonuçtan kurulur. İlk sürüm "bir aracın günü bir
+     sürücünün gününe sığmıyor" cümlesini her sonuçta yazıyordu; her zincirin
+     tek sürücüye sığdığı çizelgelerde ekran kendi sayılarıyla çelişiyordu. #}
+  {% set zincir = (s.maks_zincir_dk // 60) ~ " sa " ~ (s.maks_zincir_dk % 60) ~ " dk" %}
+  {% if s.surucu > s.min_arac %}
+  {{ v.kahraman("Gereken sürücü", s.surucu, "kişi",
+       ("Aynı çizelge yalnız <strong>" ~ s.min_arac ~ " araç</strong> istiyor "
+        "(araç başına " ~ s.surucu_orani ~ " sürücü). En uzun araç zinciri "
+        "<strong>" ~ zincir ~ "</strong> — bir aracın günü, bir sürücünün "
+        "gününe sığmıyor.")) }}
+  {% else %}
+  {{ v.kahraman("Gereken sürücü", s.surucu, "kişi",
+       ("Bu çizelgede her araç zinciri tek sürücüye sığıyor: <strong>" ~
+        s.min_arac ~ " araç, " ~ s.surucu ~ " sürücü</strong>. En uzun araç "
+        "zinciri " ~ zincir ~ " (günlük çalışma sınırı " ~ s.kural.gunluk ~ " dk).")) }}
+  {% endif %}
+
+  <div class="gostergeler">
+    {{ o.gosterge("Minimum araç", s.min_arac, none, false, "araç") }}
+    {{ o.gosterge("Sürücü / araç", s.surucu_orani) }}
+    {{ o.gosterge("İhlalli vardiya", s.ihlal) }}
+  </div>
+
+  <div class="viz">
+    <div class="viz__baslik">
+      <span class="viz__ad">Sürücü vardiyaları</span>
+      <small class="sessiz">renk = sürücü · renk değişimi = vardiya devri</small>
+    </div>
+    {{ v.gantt(s.zincirler, s.gantt, surucu_goster=true) }}
+    <small class="sessiz">Bir satırda birden fazla renk varsa o aracı gün
+      içinde birden fazla sürücü kullanıyor demektir.</small>
+  </div>
+
+  {% if s.surucu > s.min_arac %}
+  <div class="kutu kutu--kritik">
+    <span class="kutu__baslik">Araç zinciri ≠ sürücü vardiyası.</span>
+    Araçları zincirlemek araç sayısını düşürür, ama zincir uzadıkça bir
+    sürücünün çalışma süresini aşar. En uzun araç zinciri
+    <strong>{{ zincir }}</strong>; sürücü vardiyalarına bölündükten sonra en
+    uzun vardiya {{ (s.maks_yayilim_dk // 60) }} sa {{ (s.maks_yayilim_dk % 60) }} dk.
+    <small>Süre sınırları varsayımdır, hukuki görüş değildir. İhlalli vardiya:
+    {{ s.ihlal }}.</small>
+  </div>
+  {% else %}
+  <div class="kutu kutu--bilgi">
+    <span class="kutu__baslik">Bu çizelgede her araç zinciri tek sürücüye sığıyor.</span>
+    Zincirleme burada sürücü sayısını artırmıyor. Kurallar sıkılaştırılırsa
+    (günlük çalışma, kesintisiz sürüş) bu değişebilir; sınırları formdan
+    değiştirip yeniden deneyin. <small>İhlalli vardiya: {{ s.ihlal }}.</small>
+  </div>
+  {% endif %}
+
+  {{ o.ozel_kiyasi(s) }}
+
+  <div class="kutu kutu--uyari">
+    <span class="kutu__baslik">Yönetime sorulacak.</span>
+    Sözleşmede sürücü ücreti araç bedelinin <strong>içinde mi, ayrı mı?</strong>
+    Zincirleme tavsiyesinin maliyet etkisi tamamen buna bağlı: araç sayısı
+    düşse bile sürücü sayısı düşmeyebilir.
+  </div>
+
+  <details class="viz__tablo kart">
+    <summary>Zincirler ve sürücü bölünmesi — tablo görünümü</summary>
+    <div class="tablo-sar" style="margin-top:var(--bosluk-3)">
+      <table>
+        <thead><tr><th>#</th><th>Zincir</th><th class="sayi">Görev</th>
+          <th class="sayi">Yayılım</th><th class="sayi">Sürücü</th></tr></thead>
+        <tbody>
+        {% for z in s.zincirler %}
+          <tr><td class="sessiz">{{ loop.index }}</td>
+            <td class="mono">{{ z.zincir }}</td>
+            <td class="sayi">{{ z.gorev }}</td>
+            <td class="sayi">{{ (z.yayilim // 60) }} sa {{ (z.yayilim % 60) }} dk</td>
+            <td class="sayi">{% if z.surucu > 1 %}{{ o.rozet(z.surucu, "uyari") }}
+              {% else %}{{ z.surucu }}{% endif %}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </details>
+</div>

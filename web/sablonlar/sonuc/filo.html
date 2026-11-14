@@ -1,0 +1,164 @@
+{% import "parca/ogeler.html" as o %}
+{% import "parca/viz.html" as v %}
+
+<div class="yigin">
+
+  <div>
+    <h2>Günlük filo ihtiyacı</h2>
+    <p class="sessiz">{{ s.senaryo_baslik }} · {{ s.seferler|length }} sefer
+      · {{ o.hesap_notu(is) }}</p>
+  </div>
+
+  {{ o.cozulemeyen_uyarisi(s.cozulemeyen) }}
+
+  {% if s.bilesim_uyarisi %}
+  <div class="kutu kutu--kritik">
+    <span class="kutu__baslik">⚠️ Araç tipi kısıtı.</span>
+    {{ s.bilesim_uyarisi }}
+  </div>
+  {% endif %}
+
+  {{ v.kahraman("Günlük filo ihtiyacı", s.min_arac, "araç",
+       ("Mevcut filo <strong>" ~ s.saha_filo ~ "</strong> araç. Eşzamanlılık "
+        "tepesi <strong>" ~ s.tepe ~ "</strong> @ " ~ s.tepe_an ~
+        ". Bu çizelge <strong>" ~ s.surucu ~ " sürücü</strong> gerektiriyor.")) }}
+
+  <div class="gostergeler">
+    {{ o.gosterge("Eşzamanlılık tepesi", s.tepe, none, false, "araç") }}
+    {{ o.gosterge("Mevcut filo", s.saha_filo, none, false, "araç") }}
+    {{ o.gosterge("Minimum sürücü", s.surucu, none, false, "kişi") }}
+    {{ o.gosterge("Sürücü / araç", s.surucu_orani) }}
+  </div>
+
+  {# Kıyas iki uç arasındadır: gün boyu ayrılmış araç ile senaryonun yazdığı
+     paylaşımlı bekleme süresi. Senaryonun kendi varsayımı hangisi olursa
+     olsun ikisi de ayrı hesaplanır. #}
+  {% set pay = s.min_arac_paylasimli if s.min_arac_paylasimli is defined else s.min_arac %}
+  {% set pay_bosluk = s.paylasimli_bosluk if s.paylasimli_bosluk is defined else s.azami_bosluk %}
+  {% set varsayim = "araçlar tesise ayrılmış" if s.arac_sahipligi == "ozel" else "paylaşımlı, araç en fazla " ~ s.azami_bosluk ~ " dk bekler" %}
+  {% if pay != s.min_arac_ozel %}
+  <div class="kutu kutu--uyari">
+    <span class="kutu__baslik">⭐ Tek varsayım cevabı değiştiriyor.</span>
+    Araçlar gün boyu tesise ayrılmışsa <strong>{{ s.min_arac_ozel }}</strong> araç;
+    taşeronun olup seferler arasında başka işe gidiyorsa (araç en fazla
+    {{ pay_bosluk }} dk bekler) <strong>{{ pay }}</strong> araç.
+    Senaryonun varsayımı: {{ varsayim }}. Mevcut filo {{ s.saha_filo }} araç.
+    Bulunan hiçbir optimizasyon bu kadar etkili değil —
+    <strong>sözleşme görülmeden filo sayısı sunulmamalı.</strong>
+  </div>
+  {% else %}
+  <div class="kutu kutu--bilgi">
+    Araç sahipliği bu günün seferlerinde sonucu <strong>değiştirmiyor</strong>:
+    araçlar gün boyu tesise ayrılmış da olsa, seferler arasında en fazla
+    {{ pay_bosluk }} dk bekleyen paylaşımlı araçlar da olsa {{ s.min_arac_ozel }} araç
+    gerekiyor. Senaryonun varsayımı: {{ varsayim }}.
+  </div>
+  {% endif %}
+
+  {# Sürücü kutuları HESAPLANAN değerden konuşur. Eskiden "araç ≠ sürücü"
+     cümlesi her sonuçta yazıyordu; her zincirin tek sürücüye sığdığı bir
+     çizelgede ekran kendi sayılarıyla çelişiyordu. #}
+  {% if s.surucu > s.min_arac %}
+  <div class="kutu kutu--kritik">
+    <span class="kutu__baslik">🧑‍✈️ {{ s.min_arac }} araç ≠ {{ s.min_arac }} sürücü.</span>
+    Bu çizelge <strong>{{ s.surucu }} sürücü</strong> gerektiriyor
+    (araç başına {{ s.surucu_orani }}). Sebep: en uzun araç zinciri
+    <strong>{{ (s.maks_zincir_dk // 60) }} sa {{ (s.maks_zincir_dk % 60) }} dk</strong>
+    sürüyor — bir aracın günü, bir sürücünün gününe sığmıyor. Bölündükten
+    sonra en uzun sürücü vardiyası
+    {{ (s.maks_yayilim_dk // 60) }} sa {{ (s.maks_yayilim_dk % 60) }} dk.
+    Sözleşmede sürücü ücreti araç bedelinin içinde mi, ayrı mı?
+    Zincirleme tavsiyesinin maliyet etkisi tamamen buna bağlı.
+    <br><small>⚠️ Süre sınırları varsayımdır, hukuki görüş değildir —
+    İSG/hukuk sorumlusu doğrulamalı. İhlalli vardiya: {{ s.ihlal }}.</small>
+  </div>
+  {% else %}
+  <div class="kutu kutu--bilgi">
+    <span class="kutu__baslik">🧑‍✈️ Bu çizelgede her araç zinciri tek sürücüye sığıyor.</span>
+    {{ s.min_arac }} araç, {{ s.surucu }} sürücü; en uzun araç zinciri
+    {{ (s.maks_zincir_dk // 60) }} sa {{ (s.maks_zincir_dk % 60) }} dk.
+    <small>Süre sınırları varsayımdır, hukuki görüş değildir. İhlalli vardiya:
+    {{ s.ihlal }}.</small>
+  </div>
+  {% endif %}
+
+  {{ o.ozel_kiyasi(s) }}
+
+  <div class="viz">
+    <div class="viz__baslik">
+      <span class="viz__ad">Gün boyu eşzamanlı araç ihtiyacı</span>
+      <small class="sessiz">tepe {{ s.tepe }} araç @ {{ s.tepe_an }}</small>
+    </div>
+    {{ v.profil(s.profil, s.profil_bas if s.profil_bas is defined else 4 * 60, s.profil_adim if s.profil_adim is defined else 5) }}
+    <small class="sessiz">Filo tavanını bu eğrinin tepesi belirler —
+      gün içindeki toplam sefer sayısı değil.</small>
+  </div>
+
+  <div class="viz">
+    <div class="viz__baslik">
+      <span class="viz__ad">Araç zincirleri — günün şekli</span>
+      <small class="sessiz">{{ s.zincirler|length }} zincir · renk = sürücü vardiyası</small>
+    </div>
+    {{ v.gantt(s.zincirler, s.gantt, surucu_goster=true) }}
+    <small class="sessiz">Kesikli çizgi aracın BEKLEDİĞİ zaman. Bir zincirde
+      birden fazla renk varsa o araç gün içinde sürücü değiştiriyor demektir.</small>
+  </div>
+
+  <div class="kart">
+    <div class="kart__baslik"><h3>Seferler</h3></div>
+    <div class="tablo-sar">
+      <table>
+        <thead><tr>
+          <th>Sefer</th><th>Açıklama</th><th class="sayi">Yolcu</th>
+          <th class="sayi">Araç</th><th class="sayi">Durak</th>
+          <th class="sayi">km</th><th class="sayi">Ort</th><th class="sayi">Maks</th>
+        </tr></thead>
+        <tbody>
+        {% for r in s.seferler %}
+          <tr>
+            <td class="mono"><strong>{{ r.sefer }}</strong></td>
+            <td class="sessiz">{{ r.ad|truncate(46) }}</td>
+            <td class="sayi">{{ r.yolcu }}</td>
+            {% if r.cozumsuz %}
+              <td colspan="5">{{ o.cozum_yok(r) }}</td>
+            {% else %}
+              <td class="sayi"><strong>{{ r.arac }}</strong></td>
+              <td class="sayi">{{ r.durak }}</td>
+              <td class="sayi">{{ r.km }}</td>
+              <td class="sayi">{{ r.ort_dk }} dk</td>
+              <td class="sayi">{{ r.maks_dk }} dk</td>
+            {% endif %}
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <details class="viz__tablo kart">
+    <summary>Araç zincirleri — tablo görünümü ({{ s.zincirler|length }} zincir)</summary>
+    <div class="tablo-sar" style="margin-top:var(--bosluk-3)">
+      <table>
+        <thead><tr>
+          <th>#</th><th>Zincir</th><th class="sayi">Görev</th>
+          <th class="sayi">Yayılım</th><th class="sayi">Sürücü</th>
+        </tr></thead>
+        <tbody>
+        {% for z in s.zincirler %}
+          <tr>
+            <td class="sessiz">{{ loop.index }}</td>
+            <td class="mono">{{ z.zincir }}</td>
+            <td class="sayi">{{ z.gorev }}</td>
+            <td class="sayi">{{ (z.yayilim // 60) }} sa {{ (z.yayilim % 60) }} dk</td>
+            <td class="sayi">
+              {% if z.surucu > 1 %}{{ o.rozet(z.surucu, "uyari") }}
+              {% else %}{{ z.surucu }}{% endif %}
+            </td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </details>
+
+</div>

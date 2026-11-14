@@ -1,0 +1,99 @@
+{% import "parca/ogeler.html" as o %}
+{% import "parca/viz.html" as v %}
+
+{# Harita ekranı.
+
+   Harita TARAYICIDA çizilir: rota çizgileri ve duraklar işin sonucunda
+   hazır durur, sayfa onları Leaflet ile OpenStreetMap altlığının üstüne
+   koyar. Leaflet depoda yerel olarak durur (CDN yok).
+
+   İlk sürüm haritayı sunucuda folium ile üretip bir çerçeveye (iframe)
+   gömüyordu: her görüntülemede motor ve gerekirse OSRM yeniden çağrılıyor,
+   tema değişince çerçeve baştan yükleniyor, altlık da anahtar isteyen bir
+   sağlayıcıdan geliyordu ("API KEY REQUIRED" yazılı karolar).
+
+   Altlık yüklenemezse (ağ yok) aynı veri altlıksız şematik olarak çizilir. #}
+
+<div class="yigin">
+
+  <div>
+    <h2>Rota haritası — {{ s.sefer_ad }}</h2>
+    <p class="sessiz">{{ s.senaryo_baslik }} ·
+      {% if s.harita.geometri %}gerçek yol geometrisi
+      {% elif s.gercek_yol %}süreler gerçek yol ağından · çizgiler düz
+      {% else %}kuş uçuşu (sentetik model){% endif %}
+      · {{ o.hesap_notu(is) }}</p>
+  </div>
+
+  {{ v.kahraman("Toplam yol", s.kpi.km, "km",
+       (s.kpi.arac ~ " araç · " ~ s.kpi.durak ~ " durak · en uzun yolculuk " ~
+        s.kpi.maks_dk ~ " dk. " ~
+        ("Rotalar gerçek yol ağından geçiriliyor." if s.gercek_yol else
+         "<strong>Kuş uçuşu</strong> — sentetik model açık, gerçek yol değil."))) }}
+
+  {% if s.gercek_yol and not s.harita.geometri %}
+  <div class="kutu kutu--bilgi">
+    <span class="kutu__baslik">Çizgiler durakları düz birleştiriyor.</span>
+    Süre ve mesafeler gerçek yol ağından hesaplandı; yalnızca çizim şematik.
+    Rotanın hangi caddeden geçtiğini çizmek canlı bir OSRM sunucusu ister
+    (<code>SERVIS_OSRM=acik</code> ya da kendi sunucunuz için <code>OSRM_URL</code>).
+  </div>
+  {% endif %}
+
+  <div class="viz viz--harita">
+    <div class="viz__baslik">
+      <span class="viz__ad">Sokak haritası</span>
+      <small class="sessiz">OpenStreetMap altlığı · yakınlaştırmak için + / −</small>
+    </div>
+
+    <div class="harita" data-leaflet="/api/is/{{ is.kod }}/harita"
+         role="application" aria-label="Rota haritası — {{ s.sefer_ad }}">
+      <div class="kutu kutu--bilgi">Harita yükleniyor…</div>
+    </div>
+
+    {# Lejant haritadaki çizgilerle AYNI renk kaynağını kullanır #}
+    <div class="aciklama">
+      {% for r in s.rotalar %}
+      <span class="aciklama__oge">
+        <span class="aciklama__im" style="background:{{ r.renk }}"></span>
+        {{ r.arac }} · {{ r.durak }} durak · {{ r.km }} km
+      </span>
+      {% endfor %}
+      <span class="aciklama__oge sessiz">
+        <span class="aciklama__im" style="background:var(--metin)"></span>tesis
+      </span>
+    </div>
+  </div>
+
+  <div class="kart">
+    <div class="kart__baslik">
+      <h3>Rotalar</h3>
+      <small class="sessiz">{{ s.rotalar|length }} araç · kalkış saatine göre</small>
+    </div>
+    <div class="rota-izgara">
+      {% for r in s.rotalar %}
+      <div class="rota-kart" style="--rota-renk:{{ r.renk }}">
+        <div class="rota-kart__ust">
+          <span class="rota-kart__ad">{{ r.arac }}</span>
+          <span class="rozet">{{ r.tip }} · {{ r.kapasite }}</span>
+        </div>
+        <div class="rota-kart__deger">{{ r.km }}<span class="rota-kart__birim">km</span></div>
+        <div class="sessiz" style="font-size:var(--olcek-xs)">
+          {{ r.yolcu }} yolcu · {{ r.durak }} durak · {{ r.sure_dk }} dk ·
+          kalkış {{ r.kalkis }}
+        </div>
+        <div style="margin-top:var(--bosluk-2)">{{ o.cubuk(r.doluluk) }}</div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+
+  <details class="viz">
+    <summary class="viz__acilir">Şematik görünüm (altlıksız — ağ olmadan da çalışır)</summary>
+    <div data-harita="/api/is/{{ is.kod }}/harita"
+         style="min-height:320px;margin-top:var(--bosluk-4)">
+      <div class="kutu kutu--bilgi">Rota geometrisi çiziliyor…</div>
+    </div>
+  </details>
+
+</div>

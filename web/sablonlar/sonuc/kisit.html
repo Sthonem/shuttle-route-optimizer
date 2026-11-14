@@ -1,0 +1,116 @@
+{% import "parca/ogeler.html" as o %}
+{% import "parca/viz.html" as v %}
+<div class="yigin">
+  <div>
+    <h2>Saha kısıtları — {{ s.sefer_ad }}</h2>
+    <p class="sessiz">{{ s.senaryo_baslik }} · {{ o.hesap_notu(is) }}</p>
+  </div>
+
+  {% if not s.kisitlar %}
+  <div class="kutu kutu--bilgi">
+    Bu senaryoda saha kısıtı tanımlı değil. Senaryo JSON'una
+    <code>saha_kisitlari</code> listesi ekleyin.
+  </div>
+  {% else %}
+
+  {{ v.kahraman(
+       "Sınırı aşmak zorunda kalan", s.istisna_sayisi, "çalışan",
+       ("Şoförün bildiği yasak bölgeler modele girince " ~ s.satirlar[1].elenen ~
+        " aday nokta elendi. Filo değişmedi ama bu kişiler yürüme sınırının "
+        "dışına düştü: ortalama +" ~ s.istisna_ort ~ " m, en fazla +" ~
+        s.istisna_maks ~ " m. <strong>Sahada tek tek konuşulması gereken "
+        "isimler bunlar.</strong>") if s.satirlar|length > 1 else "") }}
+
+  <div class="viz">
+    <div class="viz__baslik">
+      <span class="viz__ad">Kısıtların yürüme mesafesine etkisi</span>
+      <small class="sessiz">ortalama ve en uzun</small>
+    </div>
+    {% set g = [] %}
+    {% for r in s.satirlar %}
+      {% set _ = g.append({"etiket": r.durum ~ " · ort", "m": r.ort,
+                           "vurgu": loop.last}) %}
+      {% set _ = g.append({"etiket": r.durum ~ " · maks", "m": r.maks,
+                           "vurgu": loop.last}) %}
+    {% endfor %}
+    {{ v.sutunlar(g, "m", "etiket", " m") }}
+    <small class="sessiz">Ortalama neredeyse değişmiyor; asıl bedel EN UZUN
+      yürümede ve onu birkaç kişi ödüyor. Ortalamaya bakmak bunu gizler.</small>
+  </div>
+
+  <div class="kutu kutu--bilgi">
+    Optimizatör haritada var olan <strong>her sokağı kullanılabilir sanıyor</strong>.
+    Şoför bilir ki bilmez: alt geçit yüksekliği, pazar günü kapanan cadde,
+    otobüsün dönemediği köşe. Bu bilgi modele girmezse çıktı sahada
+    uygulanamaz ve şoför <em>"bu iş böyle olmaz"</em> der — projeyi öldüren cümle.
+  </div>
+
+  <div class="kart">
+    <div class="kart__baslik"><h3>Tanımlı bölgeler</h3></div>
+    <div class="tablo-sar">
+      <table>
+        <thead><tr><th>Bölge</th><th>Tip</th><th class="sayi">Yarıçap</th>
+          <th>Saat</th><th class="sayi">Ek duraklama</th><th>Kaynak</th></tr></thead>
+        <tbody>
+        {% for k in s.kisitlar %}
+          <tr><td>{{ k.ad }}</td>
+            <td>{{ o.rozet(k.tip, "hata" if k.tip == "yasak" else "uyari") }}</td>
+            <td class="sayi">{{ k.yaricap }} m</td>
+            <td class="sessiz">{{ k.saat }}</td>
+            <td class="sayi">{% if k.ek_sn %}{{ k.ek_sn }} sn{% else %}—{% endif %}</td>
+            <td class="sessiz">{{ k.kaynak }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="kart">
+    <div class="kart__baslik"><h3>Etki</h3></div>
+    <div class="tablo-sar">
+      <table>
+        <thead><tr><th>Durum</th><th class="sayi">Elenen aday</th>
+          <th class="sayi">Durak</th><th class="sayi">Ort. yürüme</th>
+          <th class="sayi">En uzun</th><th class="sayi">İstisna</th></tr></thead>
+        <tbody>
+        {% for r in s.satirlar %}
+          <tr {% if loop.last %}class="vurgulu-satir"{% endif %}>
+            <td>{{ r.durum }}</td><td class="sayi">{{ r.elenen }}</td>
+            <td class="sayi">{{ r.durak }}</td><td class="sayi">{{ r.ort }} m</td>
+            <td class="sayi">{{ r.maks }} m</td><td class="sayi">{{ r.istisna }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  {% if s.istisna_sayisi %}
+  <div class="kutu kutu--uyari">
+    <span class="kutu__baslik">{{ s.istisna_sayisi }} çalışan yürüme sınırını aşmak zorunda.</span>
+    Ortalama +{{ s.istisna_ort }} m, en fazla +{{ s.istisna_maks }} m.
+    Taşımasız bırakılmadılar — en yakın izinli durağa atandılar; ama sahada
+    <strong>tek tek konuşulması gereken isimler bunlar.</strong>
+  </div>
+  {% endif %}
+
+  {% if s.elenen %}
+  <div class="kart">
+    <div class="kart__baslik"><h3>Elenen aday noktalar</h3></div>
+    <div class="sira">
+      {% for kod, ad in s.elenen %}
+        <span class="rozet">{{ kod }} · {{ ad }}</span>
+      {% endfor %}
+    </div>
+  </div>
+  {% endif %}
+
+  <div class="kutu kutu--kritik">
+    <span class="kutu__baslik">📌 Sahada şoföre sorulacak soru.</span>
+    <em>"Haritada görünen ama aslında giremediğiniz yerler neresi?
+    Hangi saatlerde? Neden?"</em> — cevap buraya girecek. Yukarıdaki bölgeler
+    örnektir; yanlış kısıt olmayan bir sorunu çözer.
+  </div>
+  {% endif %}
+</div>

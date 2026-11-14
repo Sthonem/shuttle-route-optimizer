@@ -1,0 +1,13 @@
+.venv
+.git
+.github
+.pytest_cache
+.ruff_cache
+**/__pycache__
+*.egg-info
+cikti
+planlar
+web/tasarim
+testler
+docs
+.env

@@ -1,0 +1,138 @@
+{% import "parca/ogeler.html" as o %}
+{% import "parca/viz.html" as v %}
+
+<div class="yigin">
+
+  <div>
+    <h2>Karar tablosu — {{ s.sefer_ad }}</h2>
+    <p class="sessiz">{{ s.yolcu }} yolcu · sözleşme
+      <code>{{ s.maliyet_modeli }}</code> · {{ o.hesap_notu(is) }}</p>
+  </div>
+
+  {# Başlık cümlesi SONUCA göre kurulur. Araç sayısı eşikle değişmiyorsa
+     "17–17 araç arasında oynuyor" demek yanlış bir izlenim bırakıyordu:
+     o durumda kazanç araçta değil, yolculuk süresinde ve kilometrededir. #}
+  {# 0 m geçerli bir eşiktir: "eşik yok" (bugünkü düzen) yalnız `none`dır.
+     Jinja'da 0 yanlış değer sayıldığı için doğruluk sınaması kullanılmaz. #}
+  {% set opt = s.satirlar|rejectattr("esik", "none")|sort(attribute="esik")|list %}
+  {% set karar = "<strong>Hangi satırın seçileceği teknik değil, hizmet seviyesi kararıdır.</strong>" %}
+  {% if not opt %}
+    {{ v.kahraman("Karar aralığı", "—", "araç", "Hiçbir eşik çözülemedi.") }}
+  {% elif opt|length == 1 %}
+    {{ v.kahraman("Karar aralığı", opt[0].arac, "araç",
+         "Tek eşik çözüldü (" ~ opt[0].esik ~ " m). Takası görmek için birden "
+         "çok eşik girin. " ~ karar) }}
+  {% else %}
+    {% set amin = opt|map(attribute="arac")|min %}
+    {% set amax = opt|map(attribute="arac")|max %}
+    {% if amin == amax %}
+      {{ v.kahraman("Karar aralığı", amin, "araç",
+           "Ek yürüme eşiği " ~ opt[0].esik ~ " m'den " ~ opt[-1].esik ~ " m'ye "
+           "çıksa da araç sayısı <strong>değişmiyor</strong>. Kazanç araçta değil "
+           "yolculukta: ortalama yolculuk " ~ opt[0].ort_dk ~ " → " ~ opt[-1].ort_dk
+           ~ " dk, toplam yol " ~ opt[0].km ~ " → " ~ opt[-1].km ~ " km. " ~ karar) }}
+    {% else %}
+      {{ v.kahraman("Karar aralığı", amin ~ "–" ~ amax, "araç",
+           "Ek yürüme eşiği " ~ opt[0].esik ~ "–" ~ opt[-1].esik ~ " m arasında "
+           "değiştikçe araç sayısı bu aralıkta oynuyor. " ~ karar) }}
+    {% endif %}
+  {% endif %}
+
+  <div class="viz">
+    <div class="viz__baslik">
+      <span class="viz__ad">Ek yürüme eşiği → araç sayısı</span>
+      <small class="sessiz">her çubuk ayrı bir çözüm</small>
+    </div>
+    {% set g = [] %}
+    {% for r in s.satirlar %}
+      {% set _ = g.append({"etiket": (r.esik ~ " m") if r.esik is not none else "bugünkü",
+                           "arac": r.arac, "vurgu": r.esik is none}) %}
+    {% endfor %}
+    {{ v.sutunlar(g, "arac", "etiket", " araç") }}
+    <small class="sessiz">Kazanç düzleşiyorsa daha fazla yürütmenin karşılığı yok.
+      "Yürümesi artan" sütunu bedelin kime ödendiğini gösterir.</small>
+  </div>
+
+  <div class="kutu kutu--bilgi">
+    <span class="kutu__baslik">Hangi satırın seçileceği YÖNETİM kararıdır.</span>
+    Modelin işi tabloyu doldurmaktı. Ek yürüme bir hizmet seviyesi tercihidir:
+    her satır “ne kazanırız” ile “kim daha çok yürür” arasındaki takas.
+  </div>
+
+  {% if s.mevcut_cozumsuz %}
+  <div class="kutu {{ 'kutu--kritik' if s.mevcut_tani.durum == 'kanit' else 'kutu--uyari' }}">
+    {% if s.mevcut_tani.durum == "kanit" %}
+    <span class="kutu__baslik">⛔ Bugünkü düzen bu kısıtlarla çözümsüz.</span>
+    Herkesin kendi noktasından alındığı düzen ({{ s.yolcu }} ayrı nokta) süre
+    sınırıyla sağlanamıyor. Kanıt: {{ s.mevcut_tani.neden }}.
+    {% else %}
+    <span class="kutu__baslik">Bugünkü düzen için bu bütçede uygun çözüm bulunamadı.</span>
+    {{ s.yolcu }} ayrı nokta çözülemedi ({{ s.mevcut_tani.neden }}). Bu bir
+    çözümsüzlük kanıtı değildir; bütçeyi artırıp yeniden deneyin.
+    {% endif %}
+    Tabloda o satır yok. “Yürümesi artan” sütunu her çalışanın
+    <strong>bugünkü buluşma noktasına</strong> göre ölçülür, o yüzden dolu.
+  </div>
+  {% endif %}
+
+  {% if s.cozulemeyen %}
+  <div class="kutu kutu--uyari">
+    <span class="kutu__baslik">{{ s.cozulemeyen|length }} eşik çözülemedi — tabloda yok.</span>
+    {% for r in s.cozulemeyen %}
+    <strong>{{ r.esik }} m:</strong>
+    {% if r.kanit %}bu kısıtlarla çözümsüz — {{ r.neden }}{% else %}bu bütçede
+    bulunamadı ({{ r.neden }}); çözümsüzlük kanıtı değil{% endif %}{{ "; " if not loop.last else "." }}
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  <div class="tablo-sar">
+    <table>
+      <thead><tr>
+        <th>Senaryo</th><th class="sayi">Araç</th><th class="sayi">Durak</th>
+        <th class="sayi">km</th><th class="sayi">Ort</th><th class="sayi">Maks</th>
+        <th class="sayi">Ort yürüme</th><th class="sayi">Yürümesi artan</th>
+        <th class="sayi">Maks ek</th><th class="sayi">Yıllık TL</th>
+      </tr></thead>
+      <tbody>
+      {% for r in s.satirlar %}
+        <tr {% if r.esik is none %}class="vurgulu-satir"{% endif %}>
+          <td>{{ r.etiket }}</td>
+          <td class="sayi"><strong>{{ r.arac }}</strong></td>
+          <td class="sayi">{{ r.durak }}</td>
+          <td class="sayi">{{ r.km }}</td>
+          <td class="sayi">{{ r.ort_dk }} dk</td>
+          <td class="sayi">{{ r.maks_dk }} dk</td>
+          <td class="sayi">{{ r.yurume }} m</td>
+          <td class="sayi">
+            {% if r.artan is none %}<span class="sessiz">—</span>
+            {% else %}{{ r.artan }} <small class="sessiz">%{{ r.artan_yuzde }}</small>{% endif %}
+          </td>
+          <td class="sayi">{% if r.maks_ek is none %}<span class="sessiz">—</span>
+            {% else %}{{ r.maks_ek }} m{% if r.istisna %}<sup>†</sup>{% endif %}{% endif %}</td>
+          <td class="sayi mono">{{ "{:,.0f}".format(r.yillik).replace(",", ".") }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  {% set istisnali = s.satirlar|selectattr("istisna")|list %}
+  {% if istisnali %}
+  <small class="sessiz"><sup>†</sup> Eşik herkese uygulanamadı: buluşma noktası
+    aracın yanaşamadığı bölgede kalan çalışanlar eşik ne olursa olsun en yakın
+    izinli durağa yürür
+    ({% for r in istisnali %}{{ r.esik }} m satırında {{ r.istisna }} kişi{{ ", " if not loop.last }}{% endfor %}).
+    Kim oldukları <a href="/analiz/kisit?senaryo={{ s.senaryo }}">Saha kısıtları</a>
+    ekranında.</small>
+  {% endif %}
+
+  <div class="kutu kutu--uyari">
+    <span class="kutu__baslik">⚠️ Sözleşme modeli sonucu belirliyor.</span>
+    Araç başına sabit sözleşmede km düşürmek para kazandırmaz — yalnız araç
+    sayısı önemlidir. Km bazlı sözleşmede ise birleştirmenin km kazancı
+    doğrudan paraya döner. Tabloyu okumadan önce sözleşmenin hangisi olduğu
+    doğrulanmalı.
+  </div>
+
+</div>

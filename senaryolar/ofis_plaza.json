@@ -1,0 +1,71 @@
+{
+  "ad": "Ofis / plaza (örnek)",
+  "tesis_adi": "Örnek Plaza — Maslak",
+  "tesis_konum": [
+    41.11,
+    29.02
+  ],
+  "seferler": [
+    {
+      "kod": "GEL",
+      "ad": "Geliş 09:00",
+      "yon": "gelis",
+      "saat": "08:45",
+      "grup": "tek",
+      "segment": "hepsi"
+    },
+    {
+      "kod": "C18",
+      "ad": "Çıkış 18:00",
+      "yon": "donus",
+      "saat": "18:00",
+      "grup": "tek",
+      "segment": "hepsi"
+    },
+    {
+      "kod": "C19",
+      "ad": "Çıkış 19:00 (mesai)",
+      "yon": "donus",
+      "saat": "19:00",
+      "grup": "tek",
+      "segment": "mesai"
+    },
+    {
+      "kod": "C21",
+      "ad": "Çıkış 21:00 (mesai)",
+      "yon": "donus",
+      "saat": "21:00",
+      "grup": "tek",
+      "segment": "mesai"
+    }
+  ],
+  "filo": [
+    {
+      "kod": "MIN",
+      "ad": "Minibüs",
+      "kapasite": 16,
+      "adet": 7,
+      "gunluk_sabit_tl": 0.0,
+      "km_basi_tl": 30,
+      "sefer_basi_tl": 1400
+    }
+  ],
+  "maliyet_modeli": "sefer_basi",
+  "arac_sahipligi": "paylasimli",
+  "azami_bosluk_dk": 90,
+  "saha_filo_adedi": 7,
+  "maks_yolculuk_dk": 90,
+  "maks_yurume_m": 400,
+  "maks_ek_yurume_m": 250,
+  "gecis_payi_dk": 10,
+  "bos_donus_dk": 20,
+  "durak_sabit_sn": 30,
+  "yolcu_basina_sn": 6,
+  "cakisma_ciftleri": [],
+  "notlar": {
+    "yol_agi_ayari": "Süre sınırı ve filo, KAYITLI GERÇEK YOL AĞINDA sağlanabilir olacak şekilde ayarlandı. İlk değerler sentetik süre modeline göre seçilmişti; gerçek yol sürelerinde aynı seferler sığmıyordu. (6 → 7 araç; 90 dk sınırı korundu)",
+    "sentetik": {
+      "calisan": 82
+    }
+  }
+}

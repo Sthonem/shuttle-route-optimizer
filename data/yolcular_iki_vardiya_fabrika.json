@@ -1,0 +1,8002 @@
+[
+  {
+    "kod": "P001",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.021192,
+      28.594298
+    ],
+    "mevcut_nokta": [
+      41.020503,
+      28.592458
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P002",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.00325,
+      28.641664
+    ],
+    "mevcut_nokta": [
+      41.002661,
+      28.641081
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P003",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.029154,
+      28.674441
+    ],
+    "mevcut_nokta": [
+      41.028355,
+      28.676105
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P004",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.076506,
+      28.667084
+    ],
+    "mevcut_nokta": [
+      41.076924,
+      28.66747
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P005",
+    "bolge": "Avcılar",
+    "ev": [
+      40.987916,
+      28.714592
+    ],
+    "mevcut_nokta": [
+      40.988515,
+      28.713136
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P006",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.025227,
+      28.587052
+    ],
+    "mevcut_nokta": [
+      41.025049,
+      28.587987
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P007",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.98531,
+      28.625923
+    ],
+    "mevcut_nokta": [
+      40.98466,
+      28.626839
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P008",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.023873,
+      28.587471
+    ],
+    "mevcut_nokta": [
+      41.022519,
+      28.58708
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P009",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.074082,
+      28.657114
+    ],
+    "mevcut_nokta": [
+      41.074362,
+      28.65486
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P010",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.038695,
+      28.680676
+    ],
+    "mevcut_nokta": [
+      41.03702,
+      28.679679
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P011",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.994481,
+      28.677335
+    ],
+    "mevcut_nokta": [
+      40.993778,
+      28.676957
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P012",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.995634,
+      28.674304
+    ],
+    "mevcut_nokta": [
+      40.993665,
+      28.674148
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P013",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.004537,
+      28.631029
+    ],
+    "mevcut_nokta": [
+      41.005497,
+      28.631566
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P014",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.082146,
+      28.657831
+    ],
+    "mevcut_nokta": [
+      41.082077,
+      28.657338
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P015",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.995925,
+      28.670025
+    ],
+    "mevcut_nokta": [
+      40.995636,
+      28.668039
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P016",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.999634,
+      28.637188
+    ],
+    "mevcut_nokta": [
+      40.997916,
+      28.637079
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P017",
+    "bolge": "Yakuplu",
+    "ev": [
+      41.001743,
+      28.665265
+    ],
+    "mevcut_nokta": [
+      41.000243,
+      28.663842
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P018",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.994737,
+      28.799703
+    ],
+    "mevcut_nokta": [
+      40.995537,
+      28.800107
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P019",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.030642,
+      28.653195
+    ],
+    "mevcut_nokta": [
+      41.030082,
+      28.653311
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P020",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.036488,
+      28.67274
+    ],
+    "mevcut_nokta": [
+      41.036549,
+      28.670273
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P021",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.014541,
+      28.600654
+    ],
+    "mevcut_nokta": [
+      41.01524,
+      28.601048
+    ],
+    "segment": "yonetici",
+    "vardiya": "gunduz",
+    "cikis": "C15",
+    "aktif": true
+  },
+  {
+    "kod": "P022",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.014978,
+      28.663458
+    ],
+    "mevcut_nokta": [
+      41.014881,
+      28.662984
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P023",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.996213,
+      28.640257
+    ],
+    "mevcut_nokta": [
+      40.995407,
+      28.640355
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P024",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.02742,
+      28.676384
+    ],
+    "mevcut_nokta": [
+      41.027143,
+      28.675813
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P025",
+    "bolge": "Avcılar",
+    "ev": [
+      40.988785,
+      28.728279
+    ],
+    "mevcut_nokta": [
+      40.988247,
+      28.729412
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P026",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.046511,
+      28.703125
+    ],
+    "mevcut_nokta": [
+      41.045873,
+      28.703328
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P027",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      41.003026,
+      28.779982
+    ],
+    "mevcut_nokta": [
+      41.004705,
+      28.779543
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P028",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.029244,
+      28.676395
+    ],
+    "mevcut_nokta": [
+      41.030184,
+      28.676876
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P029",
+    "bolge": "Avcılar",
+    "ev": [
+      40.987851,
+      28.717142
+    ],
+    "mevcut_nokta": [
+      40.986002,
+      28.716247
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P030",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.989717,
+      28.630875
+    ],
+    "mevcut_nokta": [
+      40.991153,
+      28.631642
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P031",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.032681,
+      28.673773
+    ],
+    "mevcut_nokta": [
+      41.032873,
+      28.674369
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P032",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.073196,
+      28.663638
+    ],
+    "mevcut_nokta": [
+      41.074451,
+      28.664062
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P033",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.019514,
+      28.594503
+    ],
+    "mevcut_nokta": [
+      41.018948,
+      28.596261
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P034",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.99418,
+      28.672459
+    ],
+    "mevcut_nokta": [
+      40.995595,
+      28.673378
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P035",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.989022,
+      28.628742
+    ],
+    "mevcut_nokta": [
+      40.987807,
+      28.630467
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P036",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      41.008651,
+      28.785811
+    ],
+    "mevcut_nokta": [
+      41.009995,
+      28.785668
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P037",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.032305,
+      28.670788
+    ],
+    "mevcut_nokta": [
+      41.032911,
+      28.670121
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P038",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.028576,
+      28.672279
+    ],
+    "mevcut_nokta": [
+      41.028119,
+      28.671597
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P039",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      41.005063,
+      28.788161
+    ],
+    "mevcut_nokta": [
+      41.004847,
+      28.788654
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P040",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.079109,
+      28.670506
+    ],
+    "mevcut_nokta": [
+      41.078813,
+      28.669137
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P041",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      41.004185,
+      28.772494
+    ],
+    "mevcut_nokta": [
+      41.004962,
+      28.773877
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P042",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.998352,
+      28.66673
+    ],
+    "mevcut_nokta": [
+      40.999407,
+      28.665055
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P043",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.024925,
+      28.578448
+    ],
+    "mevcut_nokta": [
+      41.024919,
+      28.575885
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P044",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.08041,
+      28.654733
+    ],
+    "mevcut_nokta": [
+      41.082173,
+      28.655101
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P045",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.029098,
+      28.686231
+    ],
+    "mevcut_nokta": [
+      41.028912,
+      28.685452
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P046",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.991648,
+      28.619132
+    ],
+    "mevcut_nokta": [
+      40.991273,
+      28.620507
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P047",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.025286,
+      28.588266
+    ],
+    "mevcut_nokta": [
+      41.02433,
+      28.589983
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P048",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.005899,
+      28.640153
+    ],
+    "mevcut_nokta": [
+      41.006529,
+      28.639952
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P049",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.996412,
+      28.669814
+    ],
+    "mevcut_nokta": [
+      40.996853,
+      28.669387
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P050",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.995602,
+      28.644884
+    ],
+    "mevcut_nokta": [
+      40.996019,
+      28.643393
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P051",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.001209,
+      28.645027
+    ],
+    "mevcut_nokta": [
+      41.000883,
+      28.642775
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P052",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.993539,
+      28.664379
+    ],
+    "mevcut_nokta": [
+      40.993988,
+      28.665933
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P053",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.994027,
+      28.777542
+    ],
+    "mevcut_nokta": [
+      40.993945,
+      28.778006
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P054",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.030369,
+      28.682818
+    ],
+    "mevcut_nokta": [
+      41.031283,
+      28.681951
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P055",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.998482,
+      28.673067
+    ],
+    "mevcut_nokta": [
+      40.998662,
+      28.675571
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P056",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.011016,
+      28.639857
+    ],
+    "mevcut_nokta": [
+      41.011172,
+      28.638083
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P057",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.993982,
+      28.666737
+    ],
+    "mevcut_nokta": [
+      40.995135,
+      28.664901
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P058",
+    "bolge": "Avcılar",
+    "ev": [
+      40.979102,
+      28.716636
+    ],
+    "mevcut_nokta": [
+      40.978063,
+      28.716117
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P059",
+    "bolge": "Avcılar",
+    "ev": [
+      40.979971,
+      28.7189
+    ],
+    "mevcut_nokta": [
+      40.981442,
+      28.717318
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P060",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.051223,
+      28.652797
+    ],
+    "mevcut_nokta": [
+      41.049681,
+      28.653125
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P061",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.995079,
+      28.671538
+    ],
+    "mevcut_nokta": [
+      40.994835,
+      28.670156
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P062",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.036888,
+      28.687379
+    ],
+    "mevcut_nokta": [
+      41.036635,
+      28.686467
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P063",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.996018,
+      28.667649
+    ],
+    "mevcut_nokta": [
+      40.996141,
+      28.666348
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P064",
+    "bolge": "Avcılar",
+    "ev": [
+      40.97955,
+      28.720557
+    ],
+    "mevcut_nokta": [
+      40.97933,
+      28.720949
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P065",
+    "bolge": "Avcılar",
+    "ev": [
+      40.974692,
+      28.720521
+    ],
+    "mevcut_nokta": [
+      40.973895,
+      28.720616
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P066",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      41.017566,
+      28.767117
+    ],
+    "mevcut_nokta": [
+      41.015666,
+      28.766568
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P067",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.028708,
+      28.681051
+    ],
+    "mevcut_nokta": [
+      41.027855,
+      28.681382
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P068",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.073279,
+      28.668651
+    ],
+    "mevcut_nokta": [
+      41.071599,
+      28.669071
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P069",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.991541,
+      28.663543
+    ],
+    "mevcut_nokta": [
+      40.993041,
+      28.662892
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P070",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.008338,
+      28.65199
+    ],
+    "mevcut_nokta": [
+      41.008065,
+      28.651337
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P071",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.99368,
+      28.628255
+    ],
+    "mevcut_nokta": [
+      40.993944,
+      28.626271
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P072",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.989854,
+      28.666325
+    ],
+    "mevcut_nokta": [
+      40.9882,
+      28.665194
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P073",
+    "bolge": "Avcılar",
+    "ev": [
+      40.972333,
+      28.709554
+    ],
+    "mevcut_nokta": [
+      40.972407,
+      28.708867
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P074",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.036337,
+      28.677567
+    ],
+    "mevcut_nokta": [
+      41.035693,
+      28.676192
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P075",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.020027,
+      28.584998
+    ],
+    "mevcut_nokta": [
+      41.01934,
+      28.586069
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P076",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.028909,
+      28.673822
+    ],
+    "mevcut_nokta": [
+      41.028667,
+      28.676347
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P077",
+    "bolge": "Avcılar",
+    "ev": [
+      40.980169,
+      28.727893
+    ],
+    "mevcut_nokta": [
+      40.979831,
+      28.73033
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P078",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.017753,
+      28.589936
+    ],
+    "mevcut_nokta": [
+      41.017227,
+      28.591304
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P079",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.993911,
+      28.678663
+    ],
+    "mevcut_nokta": [
+      40.994267,
+      28.678503
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P080",
+    "bolge": "Avcılar",
+    "ev": [
+      40.971438,
+      28.720815
+    ],
+    "mevcut_nokta": [
+      40.97086,
+      28.71886
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P081",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.002584,
+      28.643657
+    ],
+    "mevcut_nokta": [
+      41.00161,
+      28.64505
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P082",
+    "bolge": "Avcılar",
+    "ev": [
+      40.976153,
+      28.729162
+    ],
+    "mevcut_nokta": [
+      40.975957,
+      28.731126
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P083",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.994765,
+      28.66921
+    ],
+    "mevcut_nokta": [
+      40.994717,
+      28.668326
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P084",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.993057,
+      28.810765
+    ],
+    "mevcut_nokta": [
+      40.992753,
+      28.811947
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P085",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.0862,
+      28.678402
+    ],
+    "mevcut_nokta": [
+      41.084439,
+      28.678536
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P086",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.031198,
+      28.68166
+    ],
+    "mevcut_nokta": [
+      41.03161,
+      28.681448
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P087",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.00347,
+      28.642751
+    ],
+    "mevcut_nokta": [
+      41.003049,
+      28.644337
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P088",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.02686,
+      28.673043
+    ],
+    "mevcut_nokta": [
+      41.027078,
+      28.671264
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P089",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.040712,
+      28.681173
+    ],
+    "mevcut_nokta": [
+      41.042264,
+      28.682653
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P090",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.002756,
+      28.646329
+    ],
+    "mevcut_nokta": [
+      41.00345,
+      28.64771
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P091",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.985491,
+      28.630988
+    ],
+    "mevcut_nokta": [
+      40.986797,
+      28.630091
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P092",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.019292,
+      28.657831
+    ],
+    "mevcut_nokta": [
+      41.020139,
+      28.655683
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P093",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.984642,
+      28.627934
+    ],
+    "mevcut_nokta": [
+      40.985229,
+      28.628704
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P094",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.012252,
+      28.675866
+    ],
+    "mevcut_nokta": [
+      41.012726,
+      28.676027
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P095",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.003409,
+      28.639553
+    ],
+    "mevcut_nokta": [
+      41.004707,
+      28.639778
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P096",
+    "bolge": "Avcılar",
+    "ev": [
+      40.985437,
+      28.734176
+    ],
+    "mevcut_nokta": [
+      40.984316,
+      28.73474
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P097",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.024813,
+      28.684616
+    ],
+    "mevcut_nokta": [
+      41.025717,
+      28.683125
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P098",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.070686,
+      28.682341
+    ],
+    "mevcut_nokta": [
+      41.069487,
+      28.682805
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P099",
+    "bolge": "Avcılar",
+    "ev": [
+      40.989975,
+      28.720096
+    ],
+    "mevcut_nokta": [
+      40.98826,
+      28.720649
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P100",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.018163,
+      28.661056
+    ],
+    "mevcut_nokta": [
+      41.017074,
+      28.661606
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P101",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.990582,
+      28.626822
+    ],
+    "mevcut_nokta": [
+      40.991706,
+      28.627096
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P102",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.998516,
+      28.670401
+    ],
+    "mevcut_nokta": [
+      40.998678,
+      28.671734
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P103",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.001632,
+      28.635601
+    ],
+    "mevcut_nokta": [
+      41.001459,
+      28.63715
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P104",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.020804,
+      28.684751
+    ],
+    "mevcut_nokta": [
+      41.018957,
+      28.684624
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P105",
+    "bolge": "Avcılar",
+    "ev": [
+      40.979124,
+      28.721885
+    ],
+    "mevcut_nokta": [
+      40.978779,
+      28.724071
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P106",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.016251,
+      28.676668
+    ],
+    "mevcut_nokta": [
+      41.016324,
+      28.675483
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P107",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.077383,
+      28.665353
+    ],
+    "mevcut_nokta": [
+      41.076958,
+      28.666588
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P108",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.023787,
+      28.574463
+    ],
+    "mevcut_nokta": [
+      41.021842,
+      28.574539
+    ],
+    "segment": "yonetici",
+    "vardiya": "gunduz",
+    "cikis": "C15",
+    "aktif": true
+  },
+  {
+    "kod": "P109",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.041918,
+      28.657701
+    ],
+    "mevcut_nokta": [
+      41.04086,
+      28.657471
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P110",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.025504,
+      28.595643
+    ],
+    "mevcut_nokta": [
+      41.026602,
+      28.595357
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P111",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.991445,
+      28.790644
+    ],
+    "mevcut_nokta": [
+      40.991275,
+      28.789512
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P112",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.984007,
+      28.617902
+    ],
+    "mevcut_nokta": [
+      40.984123,
+      28.618982
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P113",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.077737,
+      28.666715
+    ],
+    "mevcut_nokta": [
+      41.077544,
+      28.667508
+    ],
+    "segment": "yonetici",
+    "vardiya": "gunduz",
+    "cikis": "C15",
+    "aktif": true
+  },
+  {
+    "kod": "P114",
+    "bolge": "Yakuplu",
+    "ev": [
+      41.003531,
+      28.674159
+    ],
+    "mevcut_nokta": [
+      41.00268,
+      28.674684
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P115",
+    "bolge": "Avcılar",
+    "ev": [
+      40.981088,
+      28.718482
+    ],
+    "mevcut_nokta": [
+      40.981166,
+      28.720282
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P116",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.01691,
+      28.586063
+    ],
+    "mevcut_nokta": [
+      41.018067,
+      28.584933
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P117",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.997233,
+      28.636719
+    ],
+    "mevcut_nokta": [
+      40.995995,
+      28.637564
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P118",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.993086,
+      28.670269
+    ],
+    "mevcut_nokta": [
+      40.992417,
+      28.669839
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C05",
+    "aktif": true
+  },
+  {
+    "kod": "P119",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      41.000661,
+      28.779007
+    ],
+    "mevcut_nokta": [
+      41.002257,
+      28.778653
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P120",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      41.000124,
+      28.778997
+    ],
+    "mevcut_nokta": [
+      41.000358,
+      28.778079
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P121",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.021262,
+      28.582303
+    ],
+    "mevcut_nokta": [
+      41.022391,
+      28.581263
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P122",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.99565,
+      28.651314
+    ],
+    "mevcut_nokta": [
+      40.996132,
+      28.650907
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P123",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.984264,
+      28.636256
+    ],
+    "mevcut_nokta": [
+      40.985153,
+      28.634128
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P124",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.99762,
+      28.666322
+    ],
+    "mevcut_nokta": [
+      40.995993,
+      28.666757
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P125",
+    "bolge": "Avcılar",
+    "ev": [
+      40.979152,
+      28.717817
+    ],
+    "mevcut_nokta": [
+      40.979719,
+      28.716723
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P126",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.992113,
+      28.63778
+    ],
+    "mevcut_nokta": [
+      40.991602,
+      28.636497
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P127",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.082032,
+      28.667058
+    ],
+    "mevcut_nokta": [
+      41.080374,
+      28.666165
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P128",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.018867,
+      28.5881
+    ],
+    "mevcut_nokta": [
+      41.017984,
+      28.586504
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P129",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.019789,
+      28.661486
+    ],
+    "mevcut_nokta": [
+      41.019071,
+      28.661257
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P130",
+    "bolge": "Avcılar",
+    "ev": [
+      40.98586,
+      28.717259
+    ],
+    "mevcut_nokta": [
+      40.985809,
+      28.715887
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P131",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.02049,
+      28.682348
+    ],
+    "mevcut_nokta": [
+      41.022348,
+      28.682861
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P132",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.985237,
+      28.634276
+    ],
+    "mevcut_nokta": [
+      40.983929,
+      28.636184
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C05",
+    "aktif": true
+  },
+  {
+    "kod": "P133",
+    "bolge": "Yakuplu",
+    "ev": [
+      41.001275,
+      28.653475
+    ],
+    "mevcut_nokta": [
+      41.001395,
+      28.654128
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P134",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.99782,
+      28.669737
+    ],
+    "mevcut_nokta": [
+      40.998273,
+      28.671814
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P135",
+    "bolge": "Avcılar",
+    "ev": [
+      40.980358,
+      28.718087
+    ],
+    "mevcut_nokta": [
+      40.980132,
+      28.719814
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P136",
+    "bolge": "Avcılar",
+    "ev": [
+      40.990692,
+      28.731706
+    ],
+    "mevcut_nokta": [
+      40.991883,
+      28.733424
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P137",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.002183,
+      28.641228
+    ],
+    "mevcut_nokta": [
+      41.002683,
+      28.641508
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P138",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.998777,
+      28.640881
+    ],
+    "mevcut_nokta": [
+      41.000595,
+      28.641554
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P139",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.069244,
+      28.673317
+    ],
+    "mevcut_nokta": [
+      41.067778,
+      28.673436
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P140",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.996483,
+      28.672645
+    ],
+    "mevcut_nokta": [
+      40.996083,
+      28.672119
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P141",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.025776,
+      28.677005
+    ],
+    "mevcut_nokta": [
+      41.027011,
+      28.678438
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P142",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.990347,
+      28.787693
+    ],
+    "mevcut_nokta": [
+      40.988982,
+      28.789029
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P143",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.023222,
+      28.582756
+    ],
+    "mevcut_nokta": [
+      41.023452,
+      28.582215
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P144",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.002293,
+      28.637117
+    ],
+    "mevcut_nokta": [
+      41.000725,
+      28.636349
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P145",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.013085,
+      28.686097
+    ],
+    "mevcut_nokta": [
+      41.014829,
+      28.686871
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P146",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.033245,
+      28.698597
+    ],
+    "mevcut_nokta": [
+      41.033474,
+      28.700456
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P147",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.989918,
+      28.773288
+    ],
+    "mevcut_nokta": [
+      40.990855,
+      28.771466
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P148",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.021047,
+      28.586695
+    ],
+    "mevcut_nokta": [
+      41.020988,
+      28.587228
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P149",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.993182,
+      28.633209
+    ],
+    "mevcut_nokta": [
+      40.994715,
+      28.632845
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P150",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.020195,
+      28.686498
+    ],
+    "mevcut_nokta": [
+      41.020796,
+      28.687708
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P151",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.030676,
+      28.678379
+    ],
+    "mevcut_nokta": [
+      41.030052,
+      28.67678
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P152",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.028738,
+      28.677365
+    ],
+    "mevcut_nokta": [
+      41.029931,
+      28.678738
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P153",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.030681,
+      28.68689
+    ],
+    "mevcut_nokta": [
+      41.032517,
+      28.687763
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P154",
+    "bolge": "Avcılar",
+    "ev": [
+      40.979713,
+      28.721502
+    ],
+    "mevcut_nokta": [
+      40.97916,
+      28.721514
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P155",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.025881,
+      28.563851
+    ],
+    "mevcut_nokta": [
+      41.026188,
+      28.563369
+    ],
+    "segment": "yonetici",
+    "vardiya": "gunduz",
+    "cikis": "C15",
+    "aktif": true
+  },
+  {
+    "kod": "P156",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.00252,
+      28.640986
+    ],
+    "mevcut_nokta": [
+      41.000961,
+      28.639921
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P157",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.035124,
+      28.672227
+    ],
+    "mevcut_nokta": [
+      41.034716,
+      28.670868
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P158",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.98731,
+      28.629429
+    ],
+    "mevcut_nokta": [
+      40.986353,
+      28.630402
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P159",
+    "bolge": "Avcılar",
+    "ev": [
+      40.97003,
+      28.717429
+    ],
+    "mevcut_nokta": [
+      40.97014,
+      28.71655
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P160",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.004029,
+      28.646888
+    ],
+    "mevcut_nokta": [
+      41.004114,
+      28.645125
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P161",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.020237,
+      28.590475
+    ],
+    "mevcut_nokta": [
+      41.021314,
+      28.589169
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P162",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.021515,
+      28.587798
+    ],
+    "mevcut_nokta": [
+      41.021075,
+      28.588019
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P163",
+    "bolge": "Yakuplu",
+    "ev": [
+      41.000644,
+      28.671801
+    ],
+    "mevcut_nokta": [
+      41.000424,
+      28.673033
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P164",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.023755,
+      28.67666
+    ],
+    "mevcut_nokta": [
+      41.024081,
+      28.675052
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P165",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.023441,
+      28.674937
+    ],
+    "mevcut_nokta": [
+      41.021624,
+      28.67571
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P166",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.996994,
+      28.631455
+    ],
+    "mevcut_nokta": [
+      40.996883,
+      28.630915
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P167",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      41.002499,
+      28.798475
+    ],
+    "mevcut_nokta": [
+      41.002197,
+      28.798044
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C05",
+    "aktif": true
+  },
+  {
+    "kod": "P168",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.017855,
+      28.598047
+    ],
+    "mevcut_nokta": [
+      41.017008,
+      28.596359
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P169",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.035177,
+      28.673315
+    ],
+    "mevcut_nokta": [
+      41.034018,
+      28.674554
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P170",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.996088,
+      28.664618
+    ],
+    "mevcut_nokta": [
+      40.995283,
+      28.662673
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P171",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.031805,
+      28.682936
+    ],
+    "mevcut_nokta": [
+      41.032473,
+      28.682634
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P172",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.001023,
+      28.647613
+    ],
+    "mevcut_nokta": [
+      40.999391,
+      28.647509
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P173",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      41.005562,
+      28.790735
+    ],
+    "mevcut_nokta": [
+      41.005333,
+      28.789926
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P174",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.998192,
+      28.647532
+    ],
+    "mevcut_nokta": [
+      40.999687,
+      28.647149
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P175",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.996859,
+      28.621913
+    ],
+    "mevcut_nokta": [
+      40.996566,
+      28.62111
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P176",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.993383,
+      28.671965
+    ],
+    "mevcut_nokta": [
+      40.994568,
+      28.671627
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P177",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.008794,
+      28.637347
+    ],
+    "mevcut_nokta": [
+      41.007292,
+      28.637147
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P178",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.00295,
+      28.641943
+    ],
+    "mevcut_nokta": [
+      41.001868,
+      28.641823
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P179",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.993482,
+      28.631228
+    ],
+    "mevcut_nokta": [
+      40.993036,
+      28.631221
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P180",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.004327,
+      28.639876
+    ],
+    "mevcut_nokta": [
+      41.003318,
+      28.638036
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P181",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.999967,
+      28.787812
+    ],
+    "mevcut_nokta": [
+      40.99913,
+      28.78683
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P182",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.99694,
+      28.778716
+    ],
+    "mevcut_nokta": [
+      40.995428,
+      28.778363
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P183",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.994495,
+      28.670369
+    ],
+    "mevcut_nokta": [
+      40.992911,
+      28.670949
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P184",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.997592,
+      28.777781
+    ],
+    "mevcut_nokta": [
+      40.997208,
+      28.777731
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P185",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.004659,
+      28.647884
+    ],
+    "mevcut_nokta": [
+      41.003235,
+      28.647603
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P186",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.021633,
+      28.663829
+    ],
+    "mevcut_nokta": [
+      41.021589,
+      28.666407
+    ],
+    "segment": "yonetici",
+    "vardiya": "gunduz",
+    "cikis": "C15",
+    "aktif": true
+  },
+  {
+    "kod": "P187",
+    "bolge": "Avcılar",
+    "ev": [
+      40.974896,
+      28.712956
+    ],
+    "mevcut_nokta": [
+      40.974746,
+      28.710837
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P188",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.990101,
+      28.661867
+    ],
+    "mevcut_nokta": [
+      40.989422,
+      28.659799
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P189",
+    "bolge": "Avcılar",
+    "ev": [
+      40.975432,
+      28.726915
+    ],
+    "mevcut_nokta": [
+      40.976234,
+      28.727215
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P190",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.006887,
+      28.638413
+    ],
+    "mevcut_nokta": [
+      41.008077,
+      28.638305
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C05",
+    "aktif": true
+  },
+  {
+    "kod": "P191",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.023843,
+      28.586578
+    ],
+    "mevcut_nokta": [
+      41.023636,
+      28.588439
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P192",
+    "bolge": "Avcılar",
+    "ev": [
+      40.992369,
+      28.707231
+    ],
+    "mevcut_nokta": [
+      40.993341,
+      28.707016
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P193",
+    "bolge": "Avcılar",
+    "ev": [
+      40.979687,
+      28.720213
+    ],
+    "mevcut_nokta": [
+      40.980742,
+      28.72017
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P194",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.996927,
+      28.67192
+    ],
+    "mevcut_nokta": [
+      40.996676,
+      28.67305
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P195",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.042949,
+      28.663526
+    ],
+    "mevcut_nokta": [
+      41.041707,
+      28.664239
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P196",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.019401,
+      28.586632
+    ],
+    "mevcut_nokta": [
+      41.018691,
+      28.584651
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P197",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.02038,
+      28.590702
+    ],
+    "mevcut_nokta": [
+      41.019471,
+      28.592118
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P198",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.021677,
+      28.58426
+    ],
+    "mevcut_nokta": [
+      41.021756,
+      28.58299
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P199",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.019999,
+      28.584986
+    ],
+    "mevcut_nokta": [
+      41.019115,
+      28.585993
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P200",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.020973,
+      28.590699
+    ],
+    "mevcut_nokta": [
+      41.020508,
+      28.589021
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P201",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.980997,
+      28.789045
+    ],
+    "mevcut_nokta": [
+      40.980789,
+      28.788441
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P202",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.016434,
+      28.5942
+    ],
+    "mevcut_nokta": [
+      41.016178,
+      28.595244
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P203",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.018898,
+      28.586732
+    ],
+    "mevcut_nokta": [
+      41.019617,
+      28.586643
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P204",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.998512,
+      28.639134
+    ],
+    "mevcut_nokta": [
+      40.998828,
+      28.637939
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P205",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.993836,
+      28.670968
+    ],
+    "mevcut_nokta": [
+      40.992925,
+      28.670355
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P206",
+    "bolge": "Yakuplu",
+    "ev": [
+      41.000826,
+      28.673882
+    ],
+    "mevcut_nokta": [
+      40.99972,
+      28.673722
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P207",
+    "bolge": "Avcılar",
+    "ev": [
+      40.981138,
+      28.706561
+    ],
+    "mevcut_nokta": [
+      40.98057,
+      28.706548
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P208",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.996294,
+      28.672776
+    ],
+    "mevcut_nokta": [
+      40.996581,
+      28.675226
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P209",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.991715,
+      28.634932
+    ],
+    "mevcut_nokta": [
+      40.990885,
+      28.634697
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P210",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.033862,
+      28.686937
+    ],
+    "mevcut_nokta": [
+      41.03498,
+      28.685888
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P211",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.993751,
+      28.63493
+    ],
+    "mevcut_nokta": [
+      40.993901,
+      28.633069
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P212",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.019106,
+      28.589657
+    ],
+    "mevcut_nokta": [
+      41.01721,
+      28.589927
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P213",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.995343,
+      28.641942
+    ],
+    "mevcut_nokta": [
+      40.994802,
+      28.641374
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P214",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      41.003863,
+      28.779202
+    ],
+    "mevcut_nokta": [
+      41.003471,
+      28.779751
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P215",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.006075,
+      28.642559
+    ],
+    "mevcut_nokta": [
+      41.007316,
+      28.640674
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P216",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.076722,
+      28.663988
+    ],
+    "mevcut_nokta": [
+      41.077081,
+      28.664733
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P217",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.981084,
+      28.669369
+    ],
+    "mevcut_nokta": [
+      40.981501,
+      28.671855
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P218",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.031077,
+      28.670829
+    ],
+    "mevcut_nokta": [
+      41.030755,
+      28.672699
+    ],
+    "segment": "yonetici",
+    "vardiya": "gunduz",
+    "cikis": "C15",
+    "aktif": true
+  },
+  {
+    "kod": "P219",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.000004,
+      28.644714
+    ],
+    "mevcut_nokta": [
+      41.000975,
+      28.64509
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P220",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.024908,
+      28.68135
+    ],
+    "mevcut_nokta": [
+      41.024283,
+      28.682067
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P221",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.022967,
+      28.587733
+    ],
+    "mevcut_nokta": [
+      41.023926,
+      28.587627
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P222",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.985883,
+      28.629839
+    ],
+    "mevcut_nokta": [
+      40.987004,
+      28.630274
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P223",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.990002,
+      28.664779
+    ],
+    "mevcut_nokta": [
+      40.98944,
+      28.666173
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P224",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.030075,
+      28.672833
+    ],
+    "mevcut_nokta": [
+      41.028757,
+      28.672753
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P225",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.993965,
+      28.667358
+    ],
+    "mevcut_nokta": [
+      40.992284,
+      28.666065
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P226",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.984914,
+      28.623936
+    ],
+    "mevcut_nokta": [
+      40.983213,
+      28.622725
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P227",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.991265,
+      28.623292
+    ],
+    "mevcut_nokta": [
+      40.991013,
+      28.622574
+    ],
+    "segment": "yonetici",
+    "vardiya": "gunduz",
+    "cikis": "C15",
+    "aktif": true
+  },
+  {
+    "kod": "P228",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.08398,
+      28.67365
+    ],
+    "mevcut_nokta": [
+      41.083828,
+      28.674126
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P229",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.02579,
+      28.57681
+    ],
+    "mevcut_nokta": [
+      41.025633,
+      28.574472
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P230",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.004255,
+      28.649466
+    ],
+    "mevcut_nokta": [
+      41.003791,
+      28.648468
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P231",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.023045,
+      28.659296
+    ],
+    "mevcut_nokta": [
+      41.022302,
+      28.657177
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P232",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.988036,
+      28.632164
+    ],
+    "mevcut_nokta": [
+      40.988234,
+      28.633814
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P233",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.022185,
+      28.582684
+    ],
+    "mevcut_nokta": [
+      41.023345,
+      28.582013
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P234",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.014311,
+      28.583208
+    ],
+    "mevcut_nokta": [
+      41.015121,
+      28.580865
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P235",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.993875,
+      28.670565
+    ],
+    "mevcut_nokta": [
+      40.993108,
+      28.670699
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P236",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.025253,
+      28.593128
+    ],
+    "mevcut_nokta": [
+      41.024095,
+      28.592196
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P237",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.010385,
+      28.648646
+    ],
+    "mevcut_nokta": [
+      41.01199,
+      28.648715
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P238",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.082343,
+      28.659208
+    ],
+    "mevcut_nokta": [
+      41.082697,
+      28.660634
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P239",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.002637,
+      28.642615
+    ],
+    "mevcut_nokta": [
+      41.003553,
+      28.640952
+    ],
+    "segment": "yonetici",
+    "vardiya": "gunduz",
+    "cikis": "C15",
+    "aktif": true
+  },
+  {
+    "kod": "P240",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.987593,
+      28.789324
+    ],
+    "mevcut_nokta": [
+      40.989161,
+      28.788409
+    ],
+    "segment": "yonetici",
+    "vardiya": "gunduz",
+    "cikis": "C15",
+    "aktif": true
+  },
+  {
+    "kod": "P241",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.999991,
+      28.778014
+    ],
+    "mevcut_nokta": [
+      40.999556,
+      28.780287
+    ],
+    "segment": "yonetici",
+    "vardiya": "gunduz",
+    "cikis": "C15",
+    "aktif": true
+  },
+  {
+    "kod": "P242",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.99209,
+      28.667095
+    ],
+    "mevcut_nokta": [
+      40.991143,
+      28.669216
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P243",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.004571,
+      28.633914
+    ],
+    "mevcut_nokta": [
+      41.004465,
+      28.632738
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P244",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.994966,
+      28.670157
+    ],
+    "mevcut_nokta": [
+      40.995472,
+      28.671957
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P245",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.034463,
+      28.691672
+    ],
+    "mevcut_nokta": [
+      41.034201,
+      28.692368
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P246",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.028114,
+      28.685957
+    ],
+    "mevcut_nokta": [
+      41.027339,
+      28.685371
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P247",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.018544,
+      28.590175
+    ],
+    "mevcut_nokta": [
+      41.017529,
+      28.590154
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P248",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.021597,
+      28.584172
+    ],
+    "mevcut_nokta": [
+      41.02177,
+      28.585415
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P249",
+    "bolge": "Avcılar",
+    "ev": [
+      40.973713,
+      28.717338
+    ],
+    "mevcut_nokta": [
+      40.972624,
+      28.716992
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P250",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.021924,
+      28.58627
+    ],
+    "mevcut_nokta": [
+      41.020312,
+      28.585925
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C05",
+    "aktif": true
+  },
+  {
+    "kod": "P251",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.016439,
+      28.674426
+    ],
+    "mevcut_nokta": [
+      41.017195,
+      28.675803
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P252",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.985403,
+      28.628019
+    ],
+    "mevcut_nokta": [
+      40.984898,
+      28.627975
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P253",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.023079,
+      28.660117
+    ],
+    "mevcut_nokta": [
+      41.023929,
+      28.660272
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P254",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.034173,
+      28.677006
+    ],
+    "mevcut_nokta": [
+      41.035017,
+      28.67748
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P255",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.030034,
+      28.676563
+    ],
+    "mevcut_nokta": [
+      41.029853,
+      28.674727
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P256",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.997444,
+      28.666536
+    ],
+    "mevcut_nokta": [
+      40.996148,
+      28.668239
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P257",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.991902,
+      28.669248
+    ],
+    "mevcut_nokta": [
+      40.992165,
+      28.671253
+    ],
+    "segment": "yonetici",
+    "vardiya": "gunduz",
+    "cikis": "C15",
+    "aktif": true
+  },
+  {
+    "kod": "P258",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.000096,
+      28.65116
+    ],
+    "mevcut_nokta": [
+      40.998703,
+      28.650631
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P259",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.994655,
+      28.667113
+    ],
+    "mevcut_nokta": [
+      40.994853,
+      28.666445
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P260",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.988626,
+      28.628684
+    ],
+    "mevcut_nokta": [
+      40.988118,
+      28.62742
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P261",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.029486,
+      28.674258
+    ],
+    "mevcut_nokta": [
+      41.029035,
+      28.674243
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P262",
+    "bolge": "Avcılar",
+    "ev": [
+      40.982346,
+      28.713218
+    ],
+    "mevcut_nokta": [
+      40.982875,
+      28.712528
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P263",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.99432,
+      28.660338
+    ],
+    "mevcut_nokta": [
+      40.994042,
+      28.659571
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P264",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.07501,
+      28.661101
+    ],
+    "mevcut_nokta": [
+      41.074328,
+      28.663065
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P265",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.9887,
+      28.635939
+    ],
+    "mevcut_nokta": [
+      40.989776,
+      28.637761
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P266",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.075526,
+      28.665264
+    ],
+    "mevcut_nokta": [
+      41.075552,
+      28.666028
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P267",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      41.004846,
+      28.796362
+    ],
+    "mevcut_nokta": [
+      41.00448,
+      28.795429
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P268",
+    "bolge": "Avcılar",
+    "ev": [
+      40.978855,
+      28.710684
+    ],
+    "mevcut_nokta": [
+      40.977602,
+      28.7109
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P269",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.999918,
+      28.777983
+    ],
+    "mevcut_nokta": [
+      40.999961,
+      28.775907
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P270",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.986275,
+      28.63473
+    ],
+    "mevcut_nokta": [
+      40.985477,
+      28.634958
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P271",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.033877,
+      28.674238
+    ],
+    "mevcut_nokta": [
+      41.034475,
+      28.672984
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P272",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.002537,
+      28.640944
+    ],
+    "mevcut_nokta": [
+      41.004087,
+      28.641154
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P273",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.988027,
+      28.631354
+    ],
+    "mevcut_nokta": [
+      40.989199,
+      28.630779
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P274",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.017561,
+      28.586801
+    ],
+    "mevcut_nokta": [
+      41.017738,
+      28.585998
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P275",
+    "bolge": "Avcılar",
+    "ev": [
+      40.984583,
+      28.726442
+    ],
+    "mevcut_nokta": [
+      40.985886,
+      28.727109
+    ],
+    "segment": "yonetici",
+    "vardiya": "gunduz",
+    "cikis": "C15",
+    "aktif": true
+  },
+  {
+    "kod": "P276",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      41.001522,
+      28.779277
+    ],
+    "mevcut_nokta": [
+      41.001651,
+      28.777377
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P277",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.003938,
+      28.641761
+    ],
+    "mevcut_nokta": [
+      41.005211,
+      28.641017
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C05",
+    "aktif": true
+  },
+  {
+    "kod": "P278",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.019098,
+      28.683176
+    ],
+    "mevcut_nokta": [
+      41.019031,
+      28.682672
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C05",
+    "aktif": true
+  },
+  {
+    "kod": "P279",
+    "bolge": "Avcılar",
+    "ev": [
+      40.985676,
+      28.715214
+    ],
+    "mevcut_nokta": [
+      40.986113,
+      28.715615
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P280",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.978022,
+      28.627782
+    ],
+    "mevcut_nokta": [
+      40.977839,
+      28.629991
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P281",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.02878,
+      28.675896
+    ],
+    "mevcut_nokta": [
+      41.030265,
+      28.676988
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P282",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.986472,
+      28.666116
+    ],
+    "mevcut_nokta": [
+      40.986921,
+      28.666151
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P283",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.01318,
+      28.665791
+    ],
+    "mevcut_nokta": [
+      41.014623,
+      28.667096
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P284",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.997523,
+      28.771349
+    ],
+    "mevcut_nokta": [
+      40.997354,
+      28.773025
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P285",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.019441,
+      28.704544
+    ],
+    "mevcut_nokta": [
+      41.017806,
+      28.703225
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P286",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.992465,
+      28.668572
+    ],
+    "mevcut_nokta": [
+      40.993211,
+      28.667202
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P287",
+    "bolge": "Avcılar",
+    "ev": [
+      40.982742,
+      28.72195
+    ],
+    "mevcut_nokta": [
+      40.981855,
+      28.723658
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P288",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.996264,
+      28.635667
+    ],
+    "mevcut_nokta": [
+      40.995254,
+      28.634504
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C05",
+    "aktif": true
+  },
+  {
+    "kod": "P289",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.990821,
+      28.677064
+    ],
+    "mevcut_nokta": [
+      40.989109,
+      28.678099
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C05",
+    "aktif": true
+  },
+  {
+    "kod": "P290",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.029173,
+      28.674262
+    ],
+    "mevcut_nokta": [
+      41.030489,
+      28.67525
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P291",
+    "bolge": "Avcılar",
+    "ev": [
+      40.976404,
+      28.730697
+    ],
+    "mevcut_nokta": [
+      40.976935,
+      28.73072
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P292",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.01,
+      28.647073
+    ],
+    "mevcut_nokta": [
+      41.009011,
+      28.646582
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P293",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.992037,
+      28.677774
+    ],
+    "mevcut_nokta": [
+      40.991781,
+      28.679031
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P294",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.037025,
+      28.674514
+    ],
+    "mevcut_nokta": [
+      41.03628,
+      28.674382
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P295",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.993066,
+      28.671115
+    ],
+    "mevcut_nokta": [
+      40.992031,
+      28.671251
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P296",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.988002,
+      28.63013
+    ],
+    "mevcut_nokta": [
+      40.986863,
+      28.629121
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P297",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.999586,
+      28.647798
+    ],
+    "mevcut_nokta": [
+      41.00004,
+      28.646096
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P298",
+    "bolge": "Avcılar",
+    "ev": [
+      40.971633,
+      28.712153
+    ],
+    "mevcut_nokta": [
+      40.971221,
+      28.713815
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P299",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.98758,
+      28.624165
+    ],
+    "mevcut_nokta": [
+      40.988935,
+      28.623797
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P300",
+    "bolge": "Avcılar",
+    "ev": [
+      40.976692,
+      28.723491
+    ],
+    "mevcut_nokta": [
+      40.976191,
+      28.72321
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P301",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.026032,
+      28.660304
+    ],
+    "mevcut_nokta": [
+      41.025758,
+      28.661672
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P302",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.001742,
+      28.643915
+    ],
+    "mevcut_nokta": [
+      41.002177,
+      28.644754
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C05",
+    "aktif": true
+  },
+  {
+    "kod": "P303",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.067993,
+      28.665503
+    ],
+    "mevcut_nokta": [
+      41.067332,
+      28.663215
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P304",
+    "bolge": "Avcılar",
+    "ev": [
+      40.979115,
+      28.719216
+    ],
+    "mevcut_nokta": [
+      40.980536,
+      28.72076
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P305",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.020356,
+      28.659888
+    ],
+    "mevcut_nokta": [
+      41.019413,
+      28.662109
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P306",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.984507,
+      28.629689
+    ],
+    "mevcut_nokta": [
+      40.983459,
+      28.62892
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P307",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.033129,
+      28.682608
+    ],
+    "mevcut_nokta": [
+      41.031168,
+      28.682891
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P308",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.084823,
+      28.678816
+    ],
+    "mevcut_nokta": [
+      41.083993,
+      28.679134
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P309",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.00376,
+      28.64175
+    ],
+    "mevcut_nokta": [
+      41.003654,
+      28.641195
+    ],
+    "segment": "yonetici",
+    "vardiya": "gunduz",
+    "cikis": "C15",
+    "aktif": true
+  },
+  {
+    "kod": "P310",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.999878,
+      28.675303
+    ],
+    "mevcut_nokta": [
+      41.001373,
+      28.674369
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P311",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.99672,
+      28.662635
+    ],
+    "mevcut_nokta": [
+      40.997256,
+      28.664317
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C05",
+    "aktif": true
+  },
+  {
+    "kod": "P312",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.030741,
+      28.681716
+    ],
+    "mevcut_nokta": [
+      41.029732,
+      28.682839
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P313",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.021029,
+      28.580759
+    ],
+    "mevcut_nokta": [
+      41.020212,
+      28.581974
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P314",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.99818,
+      28.630477
+    ],
+    "mevcut_nokta": [
+      40.999304,
+      28.630153
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P315",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.020099,
+      28.664282
+    ],
+    "mevcut_nokta": [
+      41.019642,
+      28.662146
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P316",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.995661,
+      28.682178
+    ],
+    "mevcut_nokta": [
+      40.995277,
+      28.682698
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P317",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.989442,
+      28.673867
+    ],
+    "mevcut_nokta": [
+      40.988328,
+      28.673513
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P318",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.034106,
+      28.683213
+    ],
+    "mevcut_nokta": [
+      41.033279,
+      28.683561
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P319",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.996258,
+      28.666162
+    ],
+    "mevcut_nokta": [
+      40.994342,
+      28.666075
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P320",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.999679,
+      28.78003
+    ],
+    "mevcut_nokta": [
+      41.000162,
+      28.780156
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C05",
+    "aktif": true
+  },
+  {
+    "kod": "P321",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.985585,
+      28.6286
+    ],
+    "mevcut_nokta": [
+      40.983978,
+      28.628663
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P322",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.047198,
+      28.673618
+    ],
+    "mevcut_nokta": [
+      41.047251,
+      28.671981
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P323",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.077114,
+      28.648052
+    ],
+    "mevcut_nokta": [
+      41.077955,
+      28.648047
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P324",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.00788,
+      28.632944
+    ],
+    "mevcut_nokta": [
+      41.008088,
+      28.632271
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P325",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.031916,
+      28.657631
+    ],
+    "mevcut_nokta": [
+      41.032488,
+      28.655544
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P326",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.991762,
+      28.629338
+    ],
+    "mevcut_nokta": [
+      40.991015,
+      28.628852
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P327",
+    "bolge": "Avcılar",
+    "ev": [
+      40.97959,
+      28.723134
+    ],
+    "mevcut_nokta": [
+      40.979163,
+      28.721341
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P328",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.00192,
+      28.642579
+    ],
+    "mevcut_nokta": [
+      41.002341,
+      28.641741
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P329",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.984047,
+      28.624163
+    ],
+    "mevcut_nokta": [
+      40.985534,
+      28.625467
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P330",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.994662,
+      28.78207
+    ],
+    "mevcut_nokta": [
+      40.993662,
+      28.78132
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P331",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.033808,
+      28.677679
+    ],
+    "mevcut_nokta": [
+      41.034053,
+      28.679268
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P332",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.994011,
+      28.676113
+    ],
+    "mevcut_nokta": [
+      40.99486,
+      28.677319
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P333",
+    "bolge": "Avcılar",
+    "ev": [
+      40.985634,
+      28.707683
+    ],
+    "mevcut_nokta": [
+      40.985983,
+      28.707464
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P334",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.033299,
+      28.674707
+    ],
+    "mevcut_nokta": [
+      41.03435,
+      28.67467
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P335",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.076995,
+      28.668612
+    ],
+    "mevcut_nokta": [
+      41.077786,
+      28.667888
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P336",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.992123,
+      28.68048
+    ],
+    "mevcut_nokta": [
+      40.992272,
+      28.682445
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P337",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.02679,
+      28.668777
+    ],
+    "mevcut_nokta": [
+      41.026665,
+      28.66831
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P338",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.029754,
+      28.682511
+    ],
+    "mevcut_nokta": [
+      41.029927,
+      28.681884
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P339",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.995677,
+      28.667867
+    ],
+    "mevcut_nokta": [
+      40.99456,
+      28.666042
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P340",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.998549,
+      28.633791
+    ],
+    "mevcut_nokta": [
+      40.998364,
+      28.632394
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P341",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.034618,
+      28.669342
+    ],
+    "mevcut_nokta": [
+      41.035037,
+      28.669884
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P342",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.995924,
+      28.671476
+    ],
+    "mevcut_nokta": [
+      40.99662,
+      28.672016
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P343",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.017578,
+      28.594544
+    ],
+    "mevcut_nokta": [
+      41.016383,
+      28.594449
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P344",
+    "bolge": "Avcılar",
+    "ev": [
+      40.982629,
+      28.707662
+    ],
+    "mevcut_nokta": [
+      40.982066,
+      28.708312
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P345",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.067579,
+      28.676606
+    ],
+    "mevcut_nokta": [
+      41.065987,
+      28.675638
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P346",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.07722,
+      28.663732
+    ],
+    "mevcut_nokta": [
+      41.077572,
+      28.663943
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P347",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.075624,
+      28.658368
+    ],
+    "mevcut_nokta": [
+      41.074205,
+      28.659348
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P348",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.992138,
+      28.66973
+    ],
+    "mevcut_nokta": [
+      40.992384,
+      28.668879
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P349",
+    "bolge": "Avcılar",
+    "ev": [
+      40.977478,
+      28.72841
+    ],
+    "mevcut_nokta": [
+      40.9785,
+      28.728003
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P350",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.017023,
+      28.679789
+    ],
+    "mevcut_nokta": [
+      41.016533,
+      28.681448
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P351",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.021543,
+      28.584378
+    ],
+    "mevcut_nokta": [
+      41.021791,
+      28.582815
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P352",
+    "bolge": "Avcılar",
+    "ev": [
+      40.983231,
+      28.715637
+    ],
+    "mevcut_nokta": [
+      40.984369,
+      28.717019
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P353",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.98748,
+      28.664793
+    ],
+    "mevcut_nokta": [
+      40.987015,
+      28.664971
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P354",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.990133,
+      28.63429
+    ],
+    "mevcut_nokta": [
+      40.9914,
+      28.632975
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P355",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.029708,
+      28.702388
+    ],
+    "mevcut_nokta": [
+      41.028875,
+      28.703386
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P356",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.080059,
+      28.660935
+    ],
+    "mevcut_nokta": [
+      41.081133,
+      28.660079
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P357",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.990191,
+      28.62439
+    ],
+    "mevcut_nokta": [
+      40.99113,
+      28.625549
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P358",
+    "bolge": "Avcılar",
+    "ev": [
+      40.983557,
+      28.719447
+    ],
+    "mevcut_nokta": [
+      40.985283,
+      28.720505
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P359",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.991246,
+      28.675368
+    ],
+    "mevcut_nokta": [
+      40.991425,
+      28.674293
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P360",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.022855,
+      28.67534
+    ],
+    "mevcut_nokta": [
+      41.023395,
+      28.677348
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P361",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.076838,
+      28.667226
+    ],
+    "mevcut_nokta": [
+      41.078316,
+      28.667344
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P362",
+    "bolge": "Avcılar",
+    "ev": [
+      40.9812,
+      28.721216
+    ],
+    "mevcut_nokta": [
+      40.981291,
+      28.722823
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P363",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.002547,
+      28.641528
+    ],
+    "mevcut_nokta": [
+      41.001071,
+      28.642716
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P364",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.004246,
+      28.642584
+    ],
+    "mevcut_nokta": [
+      41.00449,
+      28.641894
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P365",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.03112,
+      28.708727
+    ],
+    "mevcut_nokta": [
+      41.030809,
+      28.709678
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P366",
+    "bolge": "Yakuplu",
+    "ev": [
+      41.000339,
+      28.673587
+    ],
+    "mevcut_nokta": [
+      41.000468,
+      28.672692
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P367",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.027653,
+      28.677206
+    ],
+    "mevcut_nokta": [
+      41.026121,
+      28.677839
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P368",
+    "bolge": "Avcılar",
+    "ev": [
+      40.978739,
+      28.724712
+    ],
+    "mevcut_nokta": [
+      40.977545,
+      28.723512
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P369",
+    "bolge": "Avcılar",
+    "ev": [
+      40.987589,
+      28.723193
+    ],
+    "mevcut_nokta": [
+      40.987948,
+      28.722183
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P370",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.078087,
+      28.664131
+    ],
+    "mevcut_nokta": [
+      41.076891,
+      28.663614
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P371",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.00342,
+      28.641498
+    ],
+    "mevcut_nokta": [
+      41.003701,
+      28.643615
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P372",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.026943,
+      28.668555
+    ],
+    "mevcut_nokta": [
+      41.028562,
+      28.669808
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P373",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.006892,
+      28.647104
+    ],
+    "mevcut_nokta": [
+      41.007764,
+      28.644983
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P374",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.006475,
+      28.63828
+    ],
+    "mevcut_nokta": [
+      41.006305,
+      28.636894
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P375",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.987834,
+      28.631158
+    ],
+    "mevcut_nokta": [
+      40.98958,
+      28.63167
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P376",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.034015,
+      28.668972
+    ],
+    "mevcut_nokta": [
+      41.034981,
+      28.669759
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P377",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      41.008501,
+      28.774978
+    ],
+    "mevcut_nokta": [
+      41.010142,
+      28.774833
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P378",
+    "bolge": "Avcılar",
+    "ev": [
+      40.978973,
+      28.722027
+    ],
+    "mevcut_nokta": [
+      40.978419,
+      28.723547
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P379",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.996079,
+      28.634128
+    ],
+    "mevcut_nokta": [
+      40.99415,
+      28.63365
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P380",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.998302,
+      28.632604
+    ],
+    "mevcut_nokta": [
+      40.998621,
+      28.631647
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P381",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.059621,
+      28.685461
+    ],
+    "mevcut_nokta": [
+      41.06149,
+      28.685329
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P382",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.984602,
+      28.639885
+    ],
+    "mevcut_nokta": [
+      40.983622,
+      28.64148
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P383",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.035403,
+      28.674359
+    ],
+    "mevcut_nokta": [
+      41.033621,
+      28.674475
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C05",
+    "aktif": true
+  },
+  {
+    "kod": "P384",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.001061,
+      28.639584
+    ],
+    "mevcut_nokta": [
+      41.000673,
+      28.639655
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P385",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.99813,
+      28.665483
+    ],
+    "mevcut_nokta": [
+      40.998404,
+      28.665966
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P386",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      41.002049,
+      28.778384
+    ],
+    "mevcut_nokta": [
+      41.000709,
+      28.780192
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P387",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.994223,
+      28.660757
+    ],
+    "mevcut_nokta": [
+      40.99354,
+      28.659673
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P388",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.069358,
+      28.638621
+    ],
+    "mevcut_nokta": [
+      41.069787,
+      28.636218
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P389",
+    "bolge": "Avcılar",
+    "ev": [
+      40.981396,
+      28.720021
+    ],
+    "mevcut_nokta": [
+      40.980056,
+      28.719146
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P390",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.996268,
+      28.665663
+    ],
+    "mevcut_nokta": [
+      40.995406,
+      28.664289
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P391",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.02779,
+      28.677304
+    ],
+    "mevcut_nokta": [
+      41.027215,
+      28.676427
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P392",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.988006,
+      28.632926
+    ],
+    "mevcut_nokta": [
+      40.987987,
+      28.633547
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P393",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.011135,
+      28.63875
+    ],
+    "mevcut_nokta": [
+      41.009347,
+      28.638853
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P394",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.036554,
+      28.663504
+    ],
+    "mevcut_nokta": [
+      41.036011,
+      28.661777
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P395",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.001077,
+      28.645093
+    ],
+    "mevcut_nokta": [
+      41.002772,
+      28.646223
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P396",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.994545,
+      28.664703
+    ],
+    "mevcut_nokta": [
+      40.995543,
+      28.663718
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P397",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.038177,
+      28.677399
+    ],
+    "mevcut_nokta": [
+      41.039136,
+      28.679548
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P398",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.999334,
+      28.669068
+    ],
+    "mevcut_nokta": [
+      40.998371,
+      28.668617
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P399",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.990426,
+      28.668045
+    ],
+    "mevcut_nokta": [
+      40.991512,
+      28.668558
+    ],
+    "segment": "yonetici",
+    "vardiya": "gunduz",
+    "cikis": "C15",
+    "aktif": true
+  },
+  {
+    "kod": "P400",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.004322,
+      28.636178
+    ],
+    "mevcut_nokta": [
+      41.002963,
+      28.636402
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P401",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.97699,
+      28.632445
+    ],
+    "mevcut_nokta": [
+      40.977108,
+      28.631739
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C05",
+    "aktif": true
+  },
+  {
+    "kod": "P402",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.037993,
+      28.702492
+    ],
+    "mevcut_nokta": [
+      41.036772,
+      28.70423
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P403",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.990454,
+      28.634542
+    ],
+    "mevcut_nokta": [
+      40.991674,
+      28.635666
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P404",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.017801,
+      28.669802
+    ],
+    "mevcut_nokta": [
+      41.018517,
+      28.667731
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P405",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.989157,
+      28.627997
+    ],
+    "mevcut_nokta": [
+      40.988782,
+      28.627758
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P406",
+    "bolge": "Avcılar",
+    "ev": [
+      40.983598,
+      28.729053
+    ],
+    "mevcut_nokta": [
+      40.985519,
+      28.728604
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P407",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.003367,
+      28.638658
+    ],
+    "mevcut_nokta": [
+      41.002872,
+      28.638212
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P408",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.02274,
+      28.672185
+    ],
+    "mevcut_nokta": [
+      41.021009,
+      28.6719
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P409",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.022316,
+      28.582255
+    ],
+    "mevcut_nokta": [
+      41.021806,
+      28.581838
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P410",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.030279,
+      28.676248
+    ],
+    "mevcut_nokta": [
+      41.029478,
+      28.676007
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P411",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.024294,
+      28.595701
+    ],
+    "mevcut_nokta": [
+      41.02355,
+      28.594795
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C05",
+    "aktif": true
+  },
+  {
+    "kod": "P412",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.997604,
+      28.785649
+    ],
+    "mevcut_nokta": [
+      40.997584,
+      28.784664
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C05",
+    "aktif": true
+  },
+  {
+    "kod": "P413",
+    "bolge": "Avcılar",
+    "ev": [
+      40.977857,
+      28.72015
+    ],
+    "mevcut_nokta": [
+      40.979068,
+      28.721288
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P414",
+    "bolge": "Avcılar",
+    "ev": [
+      40.980932,
+      28.711885
+    ],
+    "mevcut_nokta": [
+      40.980816,
+      28.710732
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P415",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.988276,
+      28.623874
+    ],
+    "mevcut_nokta": [
+      40.989036,
+      28.621769
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P416",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.029736,
+      28.590536
+    ],
+    "mevcut_nokta": [
+      41.028133,
+      28.59021
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P417",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.996254,
+      28.781393
+    ],
+    "mevcut_nokta": [
+      40.995736,
+      28.779049
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P418",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.024141,
+      28.590411
+    ],
+    "mevcut_nokta": [
+      41.023856,
+      28.5908
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P419",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.033915,
+      28.664391
+    ],
+    "mevcut_nokta": [
+      41.034294,
+      28.66349
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P420",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.004492,
+      28.641851
+    ],
+    "mevcut_nokta": [
+      41.004816,
+      28.639586
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P421",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.021094,
+      28.585184
+    ],
+    "mevcut_nokta": [
+      41.021273,
+      28.583048
+    ],
+    "segment": "yonetici",
+    "vardiya": "gunduz",
+    "cikis": "C15",
+    "aktif": true
+  },
+  {
+    "kod": "P422",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.993947,
+      28.769336
+    ],
+    "mevcut_nokta": [
+      40.995277,
+      28.76943
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P423",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.021806,
+      28.581773
+    ],
+    "mevcut_nokta": [
+      41.022025,
+      28.583204
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P424",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.017579,
+      28.640928
+    ],
+    "mevcut_nokta": [
+      41.018603,
+      28.638772
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P425",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.989971,
+      28.620778
+    ],
+    "mevcut_nokta": [
+      40.989848,
+      28.623094
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P426",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.029765,
+      28.691619
+    ],
+    "mevcut_nokta": [
+      41.030047,
+      28.691152
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P427",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.022353,
+      28.58495
+    ],
+    "mevcut_nokta": [
+      41.021674,
+      28.585456
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P428",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.082199,
+      28.650339
+    ],
+    "mevcut_nokta": [
+      41.08199,
+      28.649158
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P429",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.019493,
+      28.584176
+    ],
+    "mevcut_nokta": [
+      41.020238,
+      28.586314
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P430",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.002465,
+      28.641844
+    ],
+    "mevcut_nokta": [
+      41.0026,
+      28.639643
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P431",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.018777,
+      28.587082
+    ],
+    "mevcut_nokta": [
+      41.018228,
+      28.589022
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P432",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.0251,
+      28.676198
+    ],
+    "mevcut_nokta": [
+      41.025618,
+      28.676439
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P433",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.981188,
+      28.628288
+    ],
+    "mevcut_nokta": [
+      40.981895,
+      28.627301
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P434",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.071897,
+      28.676283
+    ],
+    "mevcut_nokta": [
+      41.073425,
+      28.674665
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P435",
+    "bolge": "Avcılar",
+    "ev": [
+      40.978851,
+      28.718358
+    ],
+    "mevcut_nokta": [
+      40.978422,
+      28.717718
+    ],
+    "segment": "yonetici",
+    "vardiya": "gunduz",
+    "cikis": "C15",
+    "aktif": true
+  },
+  {
+    "kod": "P436",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.995467,
+      28.661223
+    ],
+    "mevcut_nokta": [
+      40.995524,
+      28.660389
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P437",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.018796,
+      28.676934
+    ],
+    "mevcut_nokta": [
+      41.018437,
+      28.676831
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P438",
+    "bolge": "Avcılar",
+    "ev": [
+      40.976397,
+      28.719057
+    ],
+    "mevcut_nokta": [
+      40.976785,
+      28.719071
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P439",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.991639,
+      28.667226
+    ],
+    "mevcut_nokta": [
+      40.991921,
+      28.66648
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P440",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.021407,
+      28.673463
+    ],
+    "mevcut_nokta": [
+      41.020997,
+      28.672167
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P441",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.08461,
+      28.683042
+    ],
+    "mevcut_nokta": [
+      41.085304,
+      28.680802
+    ],
+    "segment": "yonetici",
+    "vardiya": "gunduz",
+    "cikis": "C15",
+    "aktif": true
+  },
+  {
+    "kod": "P442",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.988643,
+      28.629919
+    ],
+    "mevcut_nokta": [
+      40.989337,
+      28.630046
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P443",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.01935,
+      28.60867
+    ],
+    "mevcut_nokta": [
+      41.020517,
+      28.609157
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P444",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.001236,
+      28.63679
+    ],
+    "mevcut_nokta": [
+      41.000482,
+      28.637726
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P445",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.987703,
+      28.630213
+    ],
+    "mevcut_nokta": [
+      40.987185,
+      28.630125
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P446",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.998761,
+      28.77988
+    ],
+    "mevcut_nokta": [
+      40.998484,
+      28.781642
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P447",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.988187,
+      28.630789
+    ],
+    "mevcut_nokta": [
+      40.987766,
+      28.632692
+    ],
+    "segment": "yonetici",
+    "vardiya": "gunduz",
+    "cikis": "C15",
+    "aktif": true
+  },
+  {
+    "kod": "P448",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.032435,
+      28.691724
+    ],
+    "mevcut_nokta": [
+      41.031529,
+      28.693889
+    ],
+    "segment": "yonetici",
+    "vardiya": "gunduz",
+    "cikis": "C15",
+    "aktif": true
+  },
+  {
+    "kod": "P449",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.019441,
+      28.572007
+    ],
+    "mevcut_nokta": [
+      41.019948,
+      28.572434
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P450",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.024962,
+      28.593887
+    ],
+    "mevcut_nokta": [
+      41.02479,
+      28.596447
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P451",
+    "bolge": "Avcılar",
+    "ev": [
+      40.972901,
+      28.731336
+    ],
+    "mevcut_nokta": [
+      40.971601,
+      28.732199
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P452",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      41.010601,
+      28.768423
+    ],
+    "mevcut_nokta": [
+      41.010843,
+      28.768802
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P453",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.042315,
+      28.686666
+    ],
+    "mevcut_nokta": [
+      41.043002,
+      28.688695
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P454",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.99991,
+      28.661125
+    ],
+    "mevcut_nokta": [
+      40.998929,
+      28.659363
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P455",
+    "bolge": "Avcılar",
+    "ev": [
+      40.992316,
+      28.732444
+    ],
+    "mevcut_nokta": [
+      40.990494,
+      28.732708
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P456",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.994179,
+      28.671338
+    ],
+    "mevcut_nokta": [
+      40.994017,
+      28.670845
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P457",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.03715,
+      28.679542
+    ],
+    "mevcut_nokta": [
+      41.038564,
+      28.679688
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P458",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.016689,
+      28.59208
+    ],
+    "mevcut_nokta": [
+      41.016321,
+      28.59056
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P459",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.019967,
+      28.584912
+    ],
+    "mevcut_nokta": [
+      41.020488,
+      28.583809
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P460",
+    "bolge": "Bahçeşehir",
+    "ev": [
+      41.076963,
+      28.666124
+    ],
+    "mevcut_nokta": [
+      41.075845,
+      28.666163
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P461",
+    "bolge": "Avcılar",
+    "ev": [
+      40.979452,
+      28.724058
+    ],
+    "mevcut_nokta": [
+      40.978332,
+      28.723571
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P462",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.021176,
+      28.669875
+    ],
+    "mevcut_nokta": [
+      41.020674,
+      28.669882
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P463",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.00098,
+      28.640358
+    ],
+    "mevcut_nokta": [
+      41.00142,
+      28.63819
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P464",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.028063,
+      28.673183
+    ],
+    "mevcut_nokta": [
+      41.02747,
+      28.674406
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P465",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.99482,
+      28.668881
+    ],
+    "mevcut_nokta": [
+      40.993916,
+      28.66925
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P466",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.013819,
+      28.599079
+    ],
+    "mevcut_nokta": [
+      41.013196,
+      28.598158
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P467",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.00208,
+      28.638367
+    ],
+    "mevcut_nokta": [
+      41.003274,
+      28.639626
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P468",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      41.001001,
+      28.786037
+    ],
+    "mevcut_nokta": [
+      41.001618,
+      28.788125
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C05",
+    "aktif": true
+  },
+  {
+    "kod": "P469",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.021683,
+      28.583196
+    ],
+    "mevcut_nokta": [
+      41.020753,
+      28.58242
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C05",
+    "aktif": true
+  },
+  {
+    "kod": "P470",
+    "bolge": "Avcılar",
+    "ev": [
+      40.976543,
+      28.718409
+    ],
+    "mevcut_nokta": [
+      40.975632,
+      28.717694
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P471",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.987357,
+      28.628702
+    ],
+    "mevcut_nokta": [
+      40.986772,
+      28.630299
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P472",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      41.000329,
+      28.774402
+    ],
+    "mevcut_nokta": [
+      41.00111,
+      28.774161
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P473",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.99055,
+      28.639774
+    ],
+    "mevcut_nokta": [
+      40.988904,
+      28.639099
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P474",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.017162,
+      28.599432
+    ],
+    "mevcut_nokta": [
+      41.016732,
+      28.598358
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P475",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.018829,
+      28.587074
+    ],
+    "mevcut_nokta": [
+      41.017803,
+      28.586427
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P476",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.995703,
+      28.778769
+    ],
+    "mevcut_nokta": [
+      40.994132,
+      28.779872
+    ],
+    "segment": "yonetici",
+    "vardiya": "gunduz",
+    "cikis": "C15",
+    "aktif": true
+  },
+  {
+    "kod": "P477",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.00413,
+      28.641802
+    ],
+    "mevcut_nokta": [
+      41.004305,
+      28.64078
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P478",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.002846,
+      28.63891
+    ],
+    "mevcut_nokta": [
+      41.00218,
+      28.638676
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P479",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      40.999938,
+      28.778274
+    ],
+    "mevcut_nokta": [
+      41.000036,
+      28.779947
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P480",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      40.991945,
+      28.653875
+    ],
+    "mevcut_nokta": [
+      40.99219,
+      28.652545
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P481",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.993454,
+      28.622317
+    ],
+    "mevcut_nokta": [
+      40.994899,
+      28.621127
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P482",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.018722,
+      28.664651
+    ],
+    "mevcut_nokta": [
+      41.020295,
+      28.664175
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P483",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.010834,
+      28.651286
+    ],
+    "mevcut_nokta": [
+      41.010757,
+      28.65184
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P484",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.986839,
+      28.632774
+    ],
+    "mevcut_nokta": [
+      40.987688,
+      28.634424
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P485",
+    "bolge": "Yakuplu",
+    "ev": [
+      40.985381,
+      28.658677
+    ],
+    "mevcut_nokta": [
+      40.983954,
+      28.65879
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C05",
+    "aktif": true
+  },
+  {
+    "kod": "P486",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.020849,
+      28.585378
+    ],
+    "mevcut_nokta": [
+      41.018959,
+      28.585051
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P487",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.030457,
+      28.683241
+    ],
+    "mevcut_nokta": [
+      41.029883,
+      28.684152
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P488",
+    "bolge": "Avcılar",
+    "ev": [
+      40.9831,
+      28.719511
+    ],
+    "mevcut_nokta": [
+      40.982918,
+      28.719079
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P489",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.021756,
+      28.591036
+    ],
+    "mevcut_nokta": [
+      41.020804,
+      28.59071
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P490",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.007429,
+      28.677376
+    ],
+    "mevcut_nokta": [
+      41.006943,
+      28.676471
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P491",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.995513,
+      28.630459
+    ],
+    "mevcut_nokta": [
+      40.99529,
+      28.629918
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P492",
+    "bolge": "Gürpınar",
+    "ev": [
+      40.989007,
+      28.627528
+    ],
+    "mevcut_nokta": [
+      40.98891,
+      28.625174
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P493",
+    "bolge": "Beylikdüzü Merkez",
+    "ev": [
+      41.007821,
+      28.645322
+    ],
+    "mevcut_nokta": [
+      41.007944,
+      28.644753
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P494",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.026662,
+      28.675983
+    ],
+    "mevcut_nokta": [
+      41.026252,
+      28.677211
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P495",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.026089,
+      28.585547
+    ],
+    "mevcut_nokta": [
+      41.027429,
+      28.586419
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P496",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.026166,
+      28.582347
+    ],
+    "mevcut_nokta": [
+      41.026895,
+      28.581867
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P497",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.031066,
+      28.666093
+    ],
+    "mevcut_nokta": [
+      41.032269,
+      28.665685
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "gunduz",
+    "cikis": "C17",
+    "aktif": true
+  },
+  {
+    "kod": "P498",
+    "bolge": "Büyükçekmece",
+    "ev": [
+      41.025802,
+      28.580398
+    ],
+    "mevcut_nokta": [
+      41.025589,
+      28.578236
+    ],
+    "segment": "uretim",
+    "vardiya": "gunduz",
+    "cikis": "C19",
+    "aktif": true
+  },
+  {
+    "kod": "P499",
+    "bolge": "Esenyurt",
+    "ev": [
+      41.028364,
+      28.674415
+    ],
+    "mevcut_nokta": [
+      41.029525,
+      28.673882
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  },
+  {
+    "kod": "P500",
+    "bolge": "Küçükçekmece",
+    "ev": [
+      41.000413,
+      28.779261
+    ],
+    "mevcut_nokta": [
+      41.000651,
+      28.779976
+    ],
+    "segment": "uretim",
+    "vardiya": "gece",
+    "cikis": "C07",
+    "aktif": true
+  }
+]

@@ -1,0 +1,1602 @@
+[
+  {
+    "kod": "P001",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.963007,
+      28.616796
+    ],
+    "mevcut_nokta": [
+      40.962318,
+      28.614958
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P002",
+    "bolge": "Merkez",
+    "ev": [
+      41.014279,
+      28.641993
+    ],
+    "mevcut_nokta": [
+      41.014359,
+      28.642522
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P003",
+    "bolge": "Merkez",
+    "ev": [
+      41.012211,
+      28.640437
+    ],
+    "mevcut_nokta": [
+      41.011604,
+      28.639932
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P004",
+    "bolge": "Merkez",
+    "ev": [
+      41.017945,
+      28.630742
+    ],
+    "mevcut_nokta": [
+      41.017145,
+      28.632406
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P005",
+    "bolge": "Bölge-6",
+    "ev": [
+      41.035734,
+      28.59459
+    ],
+    "mevcut_nokta": [
+      41.034359,
+      28.593199
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P006",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.96382,
+      28.612727
+    ],
+    "mevcut_nokta": [
+      40.962424,
+      28.614495
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P007",
+    "bolge": "Bölge-5",
+    "ev": [
+      40.996231,
+      28.510678
+    ],
+    "mevcut_nokta": [
+      40.997668,
+      28.511242
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P008",
+    "bolge": "Bölge-1",
+    "ev": [
+      41.062435,
+      28.732818
+    ],
+    "mevcut_nokta": [
+      41.063028,
+      28.733397
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P009",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.961665,
+      28.615032
+    ],
+    "mevcut_nokta": [
+      40.962394,
+      28.614626
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P010",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.961655,
+      28.682615
+    ],
+    "mevcut_nokta": [
+      40.962451,
+      28.684357
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P011",
+    "bolge": "Bölge-6",
+    "ev": [
+      41.043628,
+      28.553468
+    ],
+    "mevcut_nokta": [
+      41.043908,
+      28.551215
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P012",
+    "bolge": "Merkez",
+    "ev": [
+      41.012504,
+      28.64901
+    ],
+    "mevcut_nokta": [
+      41.012696,
+      28.650029
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P013",
+    "bolge": "Bölge-6",
+    "ev": [
+      41.026312,
+      28.5856
+    ],
+    "mevcut_nokta": [
+      41.024535,
+      28.586223
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P014",
+    "bolge": "Bölge-1",
+    "ev": [
+      41.032738,
+      28.717123
+    ],
+    "mevcut_nokta": [
+      41.032062,
+      28.716596
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P015",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.978539,
+      28.771245
+    ],
+    "mevcut_nokta": [
+      40.979023,
+      28.771441
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P016",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.96555,
+      28.598205
+    ],
+    "mevcut_nokta": [
+      40.96651,
+      28.598741
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P017",
+    "bolge": "Bölge-6",
+    "ev": [
+      41.033218,
+      28.593911
+    ],
+    "mevcut_nokta": [
+      41.033149,
+      28.593419
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P018",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.956346,
+      28.670215
+    ],
+    "mevcut_nokta": [
+      40.957413,
+      28.671407
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P019",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.978035,
+      28.792357
+    ],
+    "mevcut_nokta": [
+      40.978541,
+      28.793753
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P020",
+    "bolge": "Bölge-5",
+    "ev": [
+      40.995311,
+      28.525183
+    ],
+    "mevcut_nokta": [
+      40.994233,
+      28.524016
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P021",
+    "bolge": "Bölge-5",
+    "ev": [
+      40.992164,
+      28.528156
+    ],
+    "mevcut_nokta": [
+      40.992002,
+      28.528582
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P022",
+    "bolge": "Bölge-6",
+    "ev": [
+      41.042712,
+      28.541893
+    ],
+    "mevcut_nokta": [
+      41.04211,
+      28.544006
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P023",
+    "bolge": "Bölge-6",
+    "ev": [
+      41.033918,
+      28.593777
+    ],
+    "mevcut_nokta": [
+      41.033949,
+      28.593153
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P024",
+    "bolge": "Merkez",
+    "ev": [
+      41.014115,
+      28.641678
+    ],
+    "mevcut_nokta": [
+      41.013997,
+      28.643326
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P025",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.975946,
+      28.778344
+    ],
+    "mevcut_nokta": [
+      40.975687,
+      28.779184
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P026",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.961451,
+      28.613867
+    ],
+    "mevcut_nokta": [
+      40.962318,
+      28.614958
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P027",
+    "bolge": "Bölge-1",
+    "ev": [
+      41.054,
+      28.722783
+    ],
+    "mevcut_nokta": [
+      41.053678,
+      28.722321
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P028",
+    "bolge": "Bölge-6",
+    "ev": [
+      41.023686,
+      28.587151
+    ],
+    "mevcut_nokta": [
+      41.023721,
+      28.587778
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P029",
+    "bolge": "Merkez",
+    "ev": [
+      41.006025,
+      28.635823
+    ],
+    "mevcut_nokta": [
+      41.006268,
+      28.634369
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P030",
+    "bolge": "Merkez",
+    "ev": [
+      41.023898,
+      28.649748
+    ],
+    "mevcut_nokta": [
+      41.022961,
+      28.650395
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P031",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.962856,
+      28.613826
+    ],
+    "mevcut_nokta": [
+      40.962318,
+      28.614958
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P032",
+    "bolge": "Bölge-1",
+    "ev": [
+      41.060226,
+      28.75338
+    ],
+    "mevcut_nokta": [
+      41.05927,
+      28.754058
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P033",
+    "bolge": "Bölge-1",
+    "ev": [
+      41.057361,
+      28.716363
+    ],
+    "mevcut_nokta": [
+      41.058547,
+      28.71688
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P034",
+    "bolge": "Bölge-5",
+    "ev": [
+      40.995401,
+      28.520279
+    ],
+    "mevcut_nokta": [
+      40.99648,
+      28.518277
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P035",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.981428,
+      28.77013
+    ],
+    "mevcut_nokta": [
+      40.982396,
+      28.770011
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P036",
+    "bolge": "Bölge-5",
+    "ev": [
+      40.990996,
+      28.528948
+    ],
+    "mevcut_nokta": [
+      40.992002,
+      28.528582
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P037",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.959105,
+      28.672624
+    ],
+    "mevcut_nokta": [
+      40.957413,
+      28.671407
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P038",
+    "bolge": "Bölge-5",
+    "ev": [
+      40.994656,
+      28.525598
+    ],
+    "mevcut_nokta": [
+      40.993352,
+      28.525567
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P039",
+    "bolge": "Merkez",
+    "ev": [
+      41.015953,
+      28.644538
+    ],
+    "mevcut_nokta": [
+      41.015355,
+      28.642976
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P040",
+    "bolge": "Merkez",
+    "ev": [
+      41.015459,
+      28.640972
+    ],
+    "mevcut_nokta": [
+      41.014831,
+      28.64041
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P041",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.97935,
+      28.770374
+    ],
+    "mevcut_nokta": [
+      40.979205,
+      28.769481
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P042",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.98724,
+      28.764586
+    ],
+    "mevcut_nokta": [
+      40.986899,
+      28.765609
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P043",
+    "bolge": "Merkez",
+    "ev": [
+      41.03682,
+      28.64079
+    ],
+    "mevcut_nokta": [
+      41.03693,
+      28.641406
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P044",
+    "bolge": "Bölge-6",
+    "ev": [
+      41.02385,
+      28.559943
+    ],
+    "mevcut_nokta": [
+      41.022634,
+      28.56167
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P045",
+    "bolge": "Bölge-5",
+    "ev": [
+      40.994004,
+      28.520797
+    ],
+    "mevcut_nokta": [
+      40.995419,
+      28.520889
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P046",
+    "bolge": "Bölge-1",
+    "ev": [
+      41.045689,
+      28.711675
+    ],
+    "mevcut_nokta": [
+      41.046937,
+      28.713535
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P047",
+    "bolge": "Merkez",
+    "ev": [
+      41.011229,
+      28.637658
+    ],
+    "mevcut_nokta": [
+      41.011666,
+      28.639587
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P048",
+    "bolge": "Bölge-1",
+    "ev": [
+      41.045735,
+      28.718386
+    ],
+    "mevcut_nokta": [
+      41.04677,
+      28.716396
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P049",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.979529,
+      28.768984
+    ],
+    "mevcut_nokta": [
+      40.979424,
+      28.770819
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P050",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.957079,
+      28.671181
+    ],
+    "mevcut_nokta": [
+      40.957413,
+      28.671407
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P051",
+    "bolge": "Bölge-6",
+    "ev": [
+      41.02632,
+      28.565928
+    ],
+    "mevcut_nokta": [
+      41.026737,
+      28.566498
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P052",
+    "bolge": "Bölge-6",
+    "ev": [
+      41.030989,
+      28.554093
+    ],
+    "mevcut_nokta": [
+      41.032399,
+      28.552716
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P053",
+    "bolge": "Bölge-1",
+    "ev": [
+      41.061136,
+      28.714083
+    ],
+    "mevcut_nokta": [
+      41.060398,
+      28.713157
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P054",
+    "bolge": "Bölge-6",
+    "ev": [
+      41.040541,
+      28.594051
+    ],
+    "mevcut_nokta": [
+      41.041263,
+      28.591666
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P055",
+    "bolge": "Merkez",
+    "ev": [
+      41.015407,
+      28.641234
+    ],
+    "mevcut_nokta": [
+      41.016495,
+      28.639579
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P056",
+    "bolge": "Bölge-1",
+    "ev": [
+      41.053687,
+      28.714727
+    ],
+    "mevcut_nokta": [
+      41.054057,
+      28.714217
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P057",
+    "bolge": "Merkez",
+    "ev": [
+      41.014011,
+      28.645037
+    ],
+    "mevcut_nokta": [
+      41.014242,
+      28.647196
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P058",
+    "bolge": "Merkez",
+    "ev": [
+      41.011962,
+      28.648955
+    ],
+    "mevcut_nokta": [
+      41.013681,
+      28.648474
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P059",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.961018,
+      28.612847
+    ],
+    "mevcut_nokta": [
+      40.962424,
+      28.614495
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P060",
+    "bolge": "Merkez",
+    "ev": [
+      41.025132,
+      28.638271
+    ],
+    "mevcut_nokta": [
+      41.025745,
+      28.638929
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P061",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.963294,
+      28.615097
+    ],
+    "mevcut_nokta": [
+      40.962424,
+      28.614495
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P062",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.967907,
+      28.600231
+    ],
+    "mevcut_nokta": [
+      40.966105,
+      28.599643
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P063",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.963116,
+      28.612834
+    ],
+    "mevcut_nokta": [
+      40.962424,
+      28.614495
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P064",
+    "bolge": "Bölge-5",
+    "ev": [
+      40.998626,
+      28.507423
+    ],
+    "mevcut_nokta": [
+      40.998318,
+      28.508465
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P065",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.985678,
+      28.766498
+    ],
+    "mevcut_nokta": [
+      40.984849,
+      28.764263
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P066",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.956168,
+      28.671403
+    ],
+    "mevcut_nokta": [
+      40.957413,
+      28.671407
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P067",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.980034,
+      28.768862
+    ],
+    "mevcut_nokta": [
+      40.980277,
+      28.770248
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P068",
+    "bolge": "Bölge-6",
+    "ev": [
+      41.034932,
+      28.587752
+    ],
+    "mevcut_nokta": [
+      41.035478,
+      28.588179
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P069",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.965876,
+      28.597752
+    ],
+    "mevcut_nokta": [
+      40.966105,
+      28.599643
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P070",
+    "bolge": "Merkez",
+    "ev": [
+      41.015299,
+      28.654734
+    ],
+    "mevcut_nokta": [
+      41.01596,
+      28.653524
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P071",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.981081,
+      28.767642
+    ],
+    "mevcut_nokta": [
+      40.981124,
+      28.769176
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P072",
+    "bolge": "Merkez",
+    "ev": [
+      41.014993,
+      28.637511
+    ],
+    "mevcut_nokta": [
+      41.016251,
+      28.638831
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P073",
+    "bolge": "Merkez",
+    "ev": [
+      41.021946,
+      28.644516
+    ],
+    "mevcut_nokta": [
+      41.022388,
+      28.643692
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P074",
+    "bolge": "Bölge-5",
+    "ev": [
+      40.996286,
+      28.524165
+    ],
+    "mevcut_nokta": [
+      40.99467,
+      28.522702
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P075",
+    "bolge": "Bölge-6",
+    "ev": [
+      41.061678,
+      28.588265
+    ],
+    "mevcut_nokta": [
+      41.060052,
+      28.587596
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P076",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.962305,
+      28.613928
+    ],
+    "mevcut_nokta": [
+      40.962318,
+      28.614958
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P077",
+    "bolge": "Bölge-5",
+    "ev": [
+      40.988744,
+      28.536477
+    ],
+    "mevcut_nokta": [
+      40.988636,
+      28.537102
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P078",
+    "bolge": "Bölge-1",
+    "ev": [
+      41.056513,
+      28.719716
+    ],
+    "mevcut_nokta": [
+      41.056582,
+      28.720484
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P079",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.962147,
+      28.61318
+    ],
+    "mevcut_nokta": [
+      40.962424,
+      28.614495
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P080",
+    "bolge": "Bölge-6",
+    "ev": [
+      41.040683,
+      28.596228
+    ],
+    "mevcut_nokta": [
+      41.041606,
+      28.594686
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P081",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.979694,
+      28.758081
+    ],
+    "mevcut_nokta": [
+      40.98136,
+      28.757416
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P082",
+    "bolge": "Bölge-5",
+    "ev": [
+      40.992564,
+      28.524962
+    ],
+    "mevcut_nokta": [
+      40.99281,
+      28.5267
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P083",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.982942,
+      28.765972
+    ],
+    "mevcut_nokta": [
+      40.983458,
+      28.767128
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P084",
+    "bolge": "Merkez",
+    "ev": [
+      41.014233,
+      28.640549
+    ],
+    "mevcut_nokta": [
+      41.013916,
+      28.640879
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P085",
+    "bolge": "Merkez",
+    "ev": [
+      41.012917,
+      28.642169
+    ],
+    "mevcut_nokta": [
+      41.012597,
+      28.642572
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P086",
+    "bolge": "Bölge-1",
+    "ev": [
+      41.052082,
+      28.720085
+    ],
+    "mevcut_nokta": [
+      41.052095,
+      28.718796
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P087",
+    "bolge": "Bölge-1",
+    "ev": [
+      41.061826,
+      28.72296
+    ],
+    "mevcut_nokta": [
+      41.060665,
+      28.72508
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P088",
+    "bolge": "Bölge-5",
+    "ev": [
+      40.99317,
+      28.523353
+    ],
+    "mevcut_nokta": [
+      40.99467,
+      28.522702
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P089",
+    "bolge": "Merkez",
+    "ev": [
+      41.014064,
+      28.63932
+    ],
+    "mevcut_nokta": [
+      41.014318,
+      28.640971
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P090",
+    "bolge": "Bölge-5",
+    "ev": [
+      40.992828,
+      28.528476
+    ],
+    "mevcut_nokta": [
+      40.99281,
+      28.5267
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P091",
+    "bolge": "Bölge-5",
+    "ev": [
+      40.99505,
+      28.523729
+    ],
+    "mevcut_nokta": [
+      40.99467,
+      28.522702
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P092",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.984863,
+      28.782225
+    ],
+    "mevcut_nokta": [
+      40.984687,
+      28.78163
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P093",
+    "bolge": "Merkez",
+    "ev": [
+      41.013582,
+      28.640151
+    ],
+    "mevcut_nokta": [
+      41.014134,
+      28.640077
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P094",
+    "bolge": "Bölge-1",
+    "ev": [
+      41.060361,
+      28.731929
+    ],
+    "mevcut_nokta": [
+      41.059403,
+      28.731881
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P095",
+    "bolge": "Bölge-5",
+    "ev": [
+      40.990792,
+      28.531293
+    ],
+    "mevcut_nokta": [
+      40.991451,
+      28.529676
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P096",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.980952,
+      28.780796
+    ],
+    "mevcut_nokta": [
+      40.98071,
+      28.783319
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P097",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.956703,
+      28.668426
+    ],
+    "mevcut_nokta": [
+      40.957177,
+      28.667583
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P098",
+    "bolge": "Merkez",
+    "ev": [
+      41.015487,
+      28.640875
+    ],
+    "mevcut_nokta": [
+      41.014752,
+      28.641095
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P099",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.986673,
+      28.789928
+    ],
+    "mevcut_nokta": [
+      40.986881,
+      28.789039
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  },
+  {
+    "kod": "P100",
+    "bolge": "Bölge-6",
+    "ev": [
+      41.030178,
+      28.585599
+    ],
+    "mevcut_nokta": [
+      41.030982,
+      28.585667
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "C",
+    "aktif": true
+  }
+]

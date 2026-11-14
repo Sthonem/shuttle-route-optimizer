@@ -1,0 +1,113 @@
+{% import "parca/ogeler.html" as o %}
+{% import "parca/viz.html" as v %}
+<div class="yigin">
+  <div>
+    <h2>Dayanıklılık — {{ s.sefer_ad }}</h2>
+    <p class="sessiz">{{ s.yolcu }} beklenen yolcu · en uzun rota {{ s.baz_dk }} dk ·
+      sınır {{ s.sinir_dk }} dk · {{ s.gun }} gün simüle edildi</p>
+  </div>
+
+  {% if not s.gercek_yol %}
+  <div class="kutu kutu--kritik">
+    <span class="kutu__baslik">⚠️ Sentetik seyahat modeli açık.</span>
+    Sentetik süreler gerçek yollardan belirgin şekilde kısa çıkıyor; bu da
+    süre riskini <strong>SIFIR gösterip gizliyor</strong>. Bu analiz gerçek
+    yol ağıyla koşulmalıdır — aksi hâlde "risk yok" sonucu yanıltıcıdır.
+  </div>
+  {% endif %}
+
+  <div class="kutu kutu--uyari">
+    Girdi varsayımları: devamsızlık %{{ s.devamsizlik }} (İK'dan alınmalı) ·
+    plansız katılım %{{ s.plansiz }} · trafik sapması %{{ s.trafik }}
+    (saha ölçümünden — GPS izlerinden — gelmeli).
+  </div>
+
+  {% set kendi = s.satirlar|selectattr("arac", "equalto", s.arac)|list %}
+  {{ v.kahraman(
+       "Hizmet düzeyi",
+       (kendi[0].hizmet_duzeyi ~ "%") if kendi else "—", "",
+       ("<strong>" ~ s.arac ~ " araç</strong> ile. Yani bu filo günlerin "
+        "yaklaşık bu kadarında yetiyor — “yeter/yetmez” değil, bir olasılık. "
+        "%95 kapasite düzeyi için <strong>" ~ s.gereken_95 ~ " araç</strong> "
+        "gerekiyor.")) }}
+
+  <div class="viz">
+    <div class="viz__baslik">
+      <span class="viz__ad">Araç sayısı → hizmet düzeyi</span>
+      <small class="sessiz">{{ s.gun }} gün simülasyonu</small>
+    </div>
+    {% set grafik = [] %}
+    {% for r in s.satirlar %}
+      {% set _ = grafik.append({"arac": r.arac ~ " araç",
+                                "hizmet": r.hizmet_duzeyi,
+                                "vurgu": r.arac == s.arac}) %}
+    {% endfor %}
+    {{ v.sutunlar(grafik, "hizmet", "arac", "%", esik=95, esik_ad="%95 hedef") }}
+    <small class="sessiz">Koyu çubuk modelin önerdiği filo. Eğri düzleşiyorsa
+      araç eklemek hizmet düzeyini artırmıyor demektir.</small>
+  </div>
+
+  <div class="tablo-sar">
+    <table>
+      <thead><tr><th class="sayi">Araç</th><th class="sayi">Koltuk</th>
+        <th class="sayi">Hizmet düzeyi</th><th class="sayi">Kapasite yetmez</th>
+        <th class="sayi">Süre aşılır</th></tr></thead>
+      <tbody>
+      {% for r in s.satirlar %}
+        <tr {% if r.arac == s.arac %}class="vurgulu-satir"{% endif %}>
+          <td class="sayi">{{ r.arac }}{% if r.arac == s.arac %}
+            {{ o.rozet("model") }}{% endif %}{% if r.arac == s.saha_filo %}
+            {{ o.rozet("saha", "uyari") }}{% endif %}</td>
+          <td class="sayi">{{ r.koltuk }}</td>
+          <td class="sayi"><strong>%{{ r.hizmet_duzeyi }}</strong></td>
+          <td class="sayi">%{{ r.kapasite_yetmedigi_gun }}</td>
+          <td class="sayi">%{{ r.sure_asildigi_gun }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  {% if s.satirlar %}
+  <small class="sessiz">Talep dağılımı: ortanca
+    <strong>{{ s.satirlar[0].talep_p50 }}</strong> kişi · p95
+    <strong>{{ s.satirlar[0].talep_p95 }}</strong> kişi (beklenen {{ s.yolcu }}).
+    %95 kapasite hizmet düzeyi için {{ s.gereken_95 }} araç gerekiyor
+    (p95 talep {{ s.esik_95 }} kişi).</small>
+  {% endif %}
+
+  {# Bu kutu eskiden "araç EKLEMEK süre riskini çözmüyor, filo büyütmek bu
+     sorunu çözmez" diyordu. Simülasyon bunu ölçmüyor: rotalar sabit tutuluyor,
+     eklenen araç yalnızca yedek koltuk. Sabit kalan oran bir bulgu değil,
+     tablonun kuruluş biçimi. Söylenebilecek olan aşağıdaki kadardır. #}
+  {% if s.sure_riski_sabit %}
+  <div class="kutu kutu--kritik">
+    <span class="kutu__baslik">🔴 Yedek araç süre riskini azaltmıyor.</span>
+    Bu tabloda rotalar <strong>sabittir</strong>: eklenen araç yalnızca yedek
+    koltuktur, en uzun rota ({{ s.baz_dk }} dk; sınır {{ s.sinir_dk }} dk) aynı
+    kalır. Bu yüzden süre sınırının aşıldığı gün oranı her satırda
+    %{{ s.sabit_risk }}. Bu riski azaltan şey rotaları <strong>kısaltmaktır</strong>:
+    seferi daha sıkı bir süre hedefiyle yeniden çözmek (Süre tablosu), kademeli
+    varış ya da durak azaltma. Bunların etkisini bu ekran ölçmez.
+  </div>
+  {% endif %}
+
+  {% if s.talep_dusuyor %}
+  <div class="kutu kutu--bilgi">
+    Devamsızlık talebi <strong>düşürüyor</strong> (ortanca beklenenin altında);
+    %95 kapasite düzeyi için {{ s.gereken_95 }} araç yetiyor.
+    {% if s.saha_filo and s.saha_filo > s.gereken_95 %}
+    Mevcut filo {{ s.saha_filo }} araç: aradaki fark kapasite ihtiyacıyla
+    açıklanmıyor. Gerekçesi başka bir yerde aranmalı (araç sahipliği, yedek
+    araç politikası, süre riski).
+    {% endif %}
+  </div>
+  {% endif %}
+
+  <div class="kutu kutu--uyari">
+    <span class="kutu__baslik">Bilinen zayıflık.</span>
+    Simülasyon TOPLAM kapasiteye bakıyor, rota bazına değil. 16 kişilik rotaya
+    aynı duraktan 18 kişi çıkarsa toplam koltuk yetse bile o araç dolar —
+    gerçek risk hesaplanandan yüksek olabilir.
+  </div>
+</div>

@@ -1,0 +1,60 @@
+{% extends "taban.html" %}
+{% block baslik %}Kayıtlı planlar · Servis Rota Optimizasyonu{% endblock %}
+
+{% block govde %}
+<div class="sayfa-ust">
+  <div>
+    <h1>Kayıtlı planlar</h1>
+    <p>Üretilmiş ve diske yazılmış planlar — en yeniden eskiye</p>
+  </div>
+  <span class="rozet">{{ toplam }} kayıt</span>
+</div>
+
+<div class="kutu kutu--bilgi">
+  <span class="kutu__baslik">Planlar neden saklanıyor?</span>
+  Personel servisi çoğu yerde kâğıt ve sözlü iletişimle yürür; hangi planın ne
+  zaman geçerli olduğu kayıt altında olmaz. Bir çözüm burada kaydedildiğinde
+  tarih ve kodla saklanır; sonradan geri okunabilir, karşılaştırılabilir ve
+  şoför föyü yeniden basılabilir.
+</div>
+
+{% if not planlar %}
+<div class="kutu kutu--bilgi">
+  Henüz kayıtlı plan yok. Bir sefer çözdükten sonra sonuç ekranındaki
+  <strong>Planı kaydet</strong> düğmesini kullanın.
+</div>
+{% else %}
+<div class="tablo-sar">
+  <table>
+    <thead><tr>
+      <th>Plan</th><th>Tarih</th><th>Senaryo</th><th>Sefer</th>
+      <th class="sayi">Araç</th><th class="sayi">Durak</th>
+      <th class="sayi">Yolcu</th><th class="sayi">km</th><th>Dosyalar</th>
+    </tr></thead>
+    <tbody>
+    {% for p in planlar %}
+      <tr>
+        <td class="mono"><strong>{{ p.kod }}</strong></td>
+        <td class="sessiz">{{ p.uretim[:16]|replace("T", " ") }}</td>
+        <td class="sessiz">{{ p.senaryo }}</td>
+        <td class="mono">{{ p.sefer }}</td>
+        <td class="sayi">{{ p.ozet.arac }}</td>
+        <td class="sayi">{{ p.ozet.durak }}</td>
+        <td class="sayi">{{ p.ozet.yolcu }}</td>
+        <td class="sayi">{{ p.ozet.km }}</td>
+        <td>
+          <a href="/plan/{{ p.dizin }}/foy.html" target="_blank">föy</a> ·
+          <a href="/plan/{{ p.dizin }}/duraklar.csv">duraklar</a> ·
+          <a href="/plan/{{ p.dizin }}/rotalar.csv">rotalar</a>
+          {% if not DEMO() %}· <a href="/plan/{{ p.dizin }}/plan.json">json</a>{% endif %}
+        </td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% if toplam > planlar|length %}
+<p class="sessiz">En yeni {{ planlar|length }} plan gösteriliyor (toplam {{ toplam }}).</p>
+{% endif %}
+{% endif %}
+{% endblock %}

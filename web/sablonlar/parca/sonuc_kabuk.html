@@ -1,0 +1,25 @@
+{# Her sonucun dış kabuğu. Sonuç şablonları ekranın içeriğini çizer; bu kabuk
+   her ekranda ortak olanı ekler: sonucun kimliği (bağlantı için), hesabın
+   istenenden FARKLI bir seyahat modeliyle yapıldığı uyarısı ve bağlantı
+   kopyalama düğmesi. #}
+<div data-sonuc="{{ is.kod }}" data-senaryo="{{ s.senaryo or '' }}" class="yigin">
+  {% if s.yol_uyarisi %}
+  <div class="kutu kutu--kritik">
+    <span class="kutu__baslik">Gerçek yol ağı kullanılamadı.</span>
+    {{ s.yol_uyarisi }}
+  </div>
+  {% endif %}
+  {% if is.vitrin %}
+  <div class="kutu kutu--bilgi">
+    <span class="kutu__baslik">Önceden hesaplanmış örnek sonuç.</span>
+    Beklememeniz için bu sonuç depoyla birlikte gelir (aynı kod, 40 sn çözücü
+    bütçesi, kayıtlı yol matrisi). Parametreleri değiştirip
+    <strong>Çalıştır</strong>'a basarsanız hesap sizin için baştan yapılır.
+  </div>
+  {% endif %}
+  {{ govde|safe }}
+  <div class="sira sonuc-alt">
+    <button type="button" class="dugme dugme--ikincil" data-kopyala>Bu sonucun bağlantısını kopyala</button>
+    <small class="sessiz">{% if is.vitrin %}Örnek sonuçlar kalıcıdır; bağlantı her zaman açılır.{% else %}Sonuçlar sunucu belleğinde tutulur; yeniden başlatmada düşer.{% endif %}</small>
+  </div>
+</div>

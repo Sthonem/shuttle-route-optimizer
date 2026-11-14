@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.DS_Store
+.env
+
+# Üretilen çıktılar — kaynak değil.
+# (Git, satır sonundaki yorumu desenin PARÇASI sayar; yorumlar ayrı satırda durur.)
+
+# OSRM önbelleği, komut satırı harita/iz çıktıları
+cikti/
+# kaydedilen planlar
+planlar/
+# scripts/tasarim_paketi.py ile üretilen stil kılavuzu
+web/tasarim/

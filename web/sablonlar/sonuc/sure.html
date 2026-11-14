@@ -1,0 +1,106 @@
+{% import "parca/ogeler.html" as o %}
+{% import "parca/viz.html" as v %}
+<div class="yigin">
+  <div>
+    <h2>Azami yolculuk süresi — {{ s.sefer_ad }}</h2>
+    <p class="sessiz">{{ s.yolcu }} yolcu · teorik alt sınır {{ s.alt_sinir }} araç
+      (yalnız kapasiteden) · {{ o.hesap_notu(is) }}</p>
+  </div>
+
+  {% set politika = s.satirlar|selectattr("politika")|selectattr("cozumsuz", "equalto", false)|list %}
+  {# Hüküm HESAPLANAN tablodan çıkarılabilecek kadardır (servis.kpi.sure_hukmu). #}
+  {% set h = s.hukum %}
+  {% set aralik = (h.aralik[0] ~ "–" ~ h.aralik[1] ~ " dk") if h.aralik else "" %}
+  {% set ek = "" %}
+  {% if h.kanitli %}{% set ek = ek ~ " " ~ (h.kanitli|join(", ")) ~ " dk sınırında çözüm yok (kanıtlı)." %}{% endif %}
+  {% if h.bulunamayan %}{% set ek = ek ~ " " ~ (h.bulunamayan|join(", ")) ~ " dk sınırında bu bütçede çözüm bulunamadı." %}{% endif %}
+  {% if h.durum == "baglayici" %}
+    {% set not_ = "Sınırı değiştirmek araç sayısını DEĞİŞTİRİYOR (" ~ h.fark ~ " araç fark) — politikanın ölçülebilir bir bedeli var." %}
+  {% elif h.durum == "kapasite" %}
+    {% set not_ = "Çözülen sınırlarda (" ~ aralik ~ ") araç sayısı kapasite alt sınırında: bu aralıkta araç sayısını süre değil kapasite belirliyor." %}
+  {% elif h.durum == "degismiyor" %}
+    {% set not_ = "Çözülen sınırlarda (" ~ aralik ~ ") araç sayısı değişmiyor, ama kapasite alt sınırının üstünde; aradaki fark süre kısıtından da sezgisel aramadan da gelebilir." %}
+  {% else %}
+    {% set not_ = "Kıyas için en az iki sınırın çözülmesi gerekir; burada çözülen sınır sayısı " ~ (s.satirlar|rejectattr("cozumsuz")|list|length) ~ "." %}
+  {% endif %}
+  {{ v.kahraman(
+       "Politika sınırında araç",
+       (politika[0].arac if politika else "—"), "araç",
+       ("Yürürlükteki sınır <strong>" ~ s.politika_dk ~ " dk</strong>; teorik alt "
+        "sınır <strong>" ~ s.alt_sinir ~ "</strong> araç. " ~ not_ ~ ek)) }}
+
+  <div class="viz">
+    <div class="viz__baslik">
+      <span class="viz__ad">Süre sınırı → araç sayısı</span>
+      <small class="sessiz">alt sınır {{ s.alt_sinir }} araç</small>
+    </div>
+    {% set g = [] %}
+    {% for r in s.satirlar if not r.cozumsuz %}
+      {% set _ = g.append({"etiket": r.sinir ~ " dk", "arac": r.arac,
+                           "vurgu": r.politika}) %}
+    {% endfor %}
+    {% if g %}{{ v.sutunlar(g, "arac", "etiket", " araç",
+                            esik=s.alt_sinir, esik_ad="alt sınır") }}{% endif %}
+    <small class="sessiz">Koyu çubuk yürürlükteki politika. Çizgi kapasite alt
+      sınırı: çubuk ona değiyorsa o sınırda araç sayısını kapasite belirliyor.</small>
+  </div>
+
+  {% if h.durum == "baglayici" %}
+  <div class="kutu kutu--uyari">
+    <span class="kutu__baslik">Süre kısıtı bu seferde BAĞLAYICI.</span>
+    Çözülen sınırlar arasında {{ h.fark }} araç fark var — {{ s.politika_dk }} dk
+    politikasının ölçülebilir bir bedeli var. Bu farkın günlük filoya yansıyıp
+    yansımadığını Günlük filo ekranı gösterir.
+  </div>
+  {% elif h.durum == "kapasite" %}
+  <div class="kutu kutu--kritik">
+    <span class="kutu__baslik">⛔ Çözülen aralıkta ({{ aralik }}) süre kısıtı bağlayıcı değil.</span>
+    Araç sayısı her sınırda kapasite alt sınırında ({{ s.alt_sinir }}); bu aralıkta
+    sınırı gevşetmek hiçbir araç kazandırmaz. <strong>Süre politikasını
+    gevşetmek çalışana bedel, işletmeye sıfır kazanç.</strong>
+  </div>
+  {% elif h.durum == "degismiyor" %}
+  <div class="kutu kutu--bilgi">
+    <span class="kutu__baslik">Çözülen aralıkta ({{ aralik }}) araç sayısı değişmiyor.</span>
+    Sayı ({{ h.arac }}) kapasite alt sınırının ({{ s.alt_sinir }}) üstünde; bu tablo
+    farkın süre kısıtından mı sezgisel aramadan mı geldiğini ayırt edemez.
+    Daha geniş bir aralık ya da daha uzun bir çözücü bütçesi deneyin.
+  </div>
+  {% else %}
+  <div class="kutu kutu--bilgi">
+    <span class="kutu__baslik">Hüküm için yeterli sonuç yok.</span>
+    Süre kısıtının bağlayıcı olup olmadığı en az iki çözülmüş sınırın
+    karşılaştırmasından çıkar. Birden çok sınır girin.
+  </div>
+  {% endif %}
+
+  <div class="tablo-sar">
+    <table>
+      <thead><tr>
+        <th>Azami süre</th><th class="sayi">Araç</th><th class="sayi">Alt sınıra</th>
+        <th class="sayi">Doluluk</th><th class="sayi">Ort yolculuk</th>
+        <th class="sayi">Maks yolculuk</th><th>{{ s.insani_baslik }}</th>
+      </tr></thead>
+      <tbody>
+      {% for r in s.satirlar %}
+        <tr {% if r.politika %}class="vurgulu-satir"{% endif %}>
+          <td>{{ r.sinir }} dk{% if r.politika %} {{ o.rozet("politika") }}{% endif %}</td>
+          {% if r.cozumsuz %}
+            <td colspan="6">{{ o.cozum_yok(r) }}</td>
+          {% else %}
+            <td class="sayi"><strong>{{ r.arac }}</strong></td>
+            <td class="sayi">{% if r.alt_farki == 0 %}{{ o.rozet("optimum", "iyi") }}
+              {% else %}+{{ r.alt_farki }}{% endif %}</td>
+            <td class="sayi">%{{ r.doluluk }}</td>
+            <td class="sayi">{{ r.ort_dk }} dk</td>
+            <td class="sayi">{{ r.maks_dk }} dk</td>
+            <td class="mono sessiz">{{ r.insani }}</td>
+          {% endif %}
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <small class="sessiz">"{{ s.insani_baslik }}" sütunu çalışanın gününü
+    gösterir — kararın insani tarafı budur.</small>
+</div>

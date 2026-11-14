@@ -1,0 +1,121 @@
+{% extends "taban.html" %}
+{% block baslik %}Servis Rota Optimizasyonu — vardiyalı personel servisi için karar desteği{% endblock %}
+
+{# Giriş sayfası. Kök adres eskiden doğrudan bir parametre formuydu; ilk kez
+   gelen biri neye baktığını anlamadan dakikalar süren bir çözüm başlatmak
+   zorundaydı. Bu sayfa üç şeyi söyler: araç ne yapar, ne buldu, nereden
+   başlanır. Sayılar elle yazılmaz: örnek sonuçlardan (web/vitrin) gelir. #}
+
+{% block govde %}
+<div class="giris">
+
+  <section class="giris__ust">
+    <p class="giris__etiket">Karar destek sistemi · sentetik veri</p>
+    <h1>Vardiyalı bir tesisin personel servisini <em>ölç, denetle, sonra iyileştir</em>.</h1>
+    <p class="giris__ozet">
+      Çalışanların bugünkü buluşma noktalarından başlar; yakın noktaları ortak
+      durakta birleştirir, araçlara rota atar ve gün boyu gereken <strong>en az
+      araç sayısını kesin olarak</strong> hesaplar. Her sonucu, bedelini kimin
+      ödediğiyle birlikte gösterir: kazanılan araç, uzayan yolculuk, fazladan
+      yürüyen çalışan.
+    </p>
+    <div class="sira">
+      {% if vitrin %}
+      <a class="dugme dugme--birincil" style="width:auto" href="#bulgular">Örnek sonuçlara bak</a>
+      {% endif %}
+      <a class="dugme {{ 'dugme--ikincil' if vitrin else 'dugme--birincil' }}" style="width:auto"
+         href="/analiz/sefer">Kendiniz çalıştırın</a>
+    </div>
+  </section>
+
+  {% if vitrin %}
+  <section id="bulgular">
+    <h2>Örnek senaryoda ne çıktı</h2>
+    <p class="sessiz">İki vardiyalı, yaklaşık 500 çalışanlı örnek bir fabrika; gerçek
+      yol ağı üzerinde. Sayılar önceden hesaplanmış sonuçlardan gelir — karta
+      tıklayınca sonucun tamamı açılır, beklemek gerekmez.</p>
+    <div class="giris__kartlar">
+      {% for k in vitrin %}
+      <a class="giris__kart" href="/analiz/{{ k.analiz }}?senaryo={{ k.senaryo }}&is={{ k.kod }}">
+        <span class="giris__kart-ad">{{ ikon(k.cizim)|safe }} {{ k.ad }}</span>
+        <span class="giris__kart-deger">{{ k.deger }}<span class="giris__kart-birim">{{ k.birim }}</span></span>
+        <span class="giris__kart-metin">{{ k.metin }}</span>
+        <span class="giris__kart-ac">Sonucu aç →</span>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <section>
+    <h2>Nasıl çalışır</h2>
+    <ol class="giris__adimlar">
+      <li><strong>Senaryo.</strong> Tesis, seferler, filo, sözleşme modeli ve
+        kısıtlar tek bir JSON dosyasından okunur; kodda tesise özgü değer yoktur.</li>
+      <li><strong>Durak seçimi.</strong> Bugünkü buluşma noktaları aday duraktır.
+        Açgözlü küme örtme, azami yürüme ve azami <em>ek</em> yürüme sınırları
+        içinde en az durağı seçer; komut satırında durak seçimi ile rotalamayı
+        birbirine bağlayan bir boz-onar döngüsü de vardır.</li>
+      <li><strong>Rotalama.</strong> Her sefer kapasiteli, süre kısıtlı, heterojen
+        filolu araç rotalama problemi olarak OR-Tools ile çözülür. Amaç
+        fonksiyonunun ağırlıkları sözleşme modelinden gelir.</li>
+      <li><strong>Kesin filo.</strong> Günün bütün araç-seferleri birer görevdir;
+        birbirine yetişen görevler zincirlenir. Minimum yol örtmesi bu seferler
+        için gereken en az aracı <em>kesin</em> olarak verir; bu sayıyla en az
+        kaç büyük araç gerektiği de hesaplanır.</li>
+      <li><strong>Sürücü, belirsizlik, plan.</strong> Zincirler sürücü vardiyalarına
+        bölünür; devamsızlık ve trafik sapması altında hizmet düzeyi simüle
+        edilir; seçilen çözüm yazdırılabilir şoför föyüne dönüşür.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Ekranlar</h2>
+    <div class="giris__ekranlar">
+      {% for grup, liste in gruplar %}
+        {% for a in liste %}
+        <a class="giris__ekran" href="/analiz/{{ a.kod }}">
+          <span class="giris__ekran-ad">{{ ikon(a.cizim)|safe }} {{ a.ad }}</span>
+          <span class="giris__ekran-ozet">{{ a.ozet }}</span>
+        </a>
+        {% endfor %}
+      {% endfor %}
+    </div>
+  </section>
+
+  <section>
+    <h2>Senaryolar</h2>
+    <p class="sessiz">Aynı kod, yedi farklı tesis yapısıyla çalışır. Başka bir
+      tesis için yalnızca bir senaryo dosyası yazmak yeterlidir.</p>
+    <div class="tablo-sar">
+      <table>
+        <thead><tr><th>Senaryo</th><th class="sayi">Sefer</th><th class="sayi">Araç</th>
+          <th class="sayi">Koltuk</th><th>Sözleşme</th><th>Araç sahipliği</th><th></th></tr></thead>
+        <tbody>
+        {% for s in senaryolar %}
+          <tr>
+            <td><strong>{{ s.baslik }}</strong><br><small class="mono sessiz">{{ s.ad }}</small></td>
+            <td class="sayi">{{ s.sefer }}</td>
+            <td class="sayi">{{ s.arac }}</td>
+            <td class="sayi">{{ s.koltuk }}</td>
+            <td><code>{{ s.maliyet_modeli }}</code></td>
+            <td><code>{{ s.arac_sahipligi }}</code></td>
+            <td><a href="/analiz/sefer?senaryo={{ s.ad }}">aç →</a></td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="kutu kutu--kritik">
+    <span class="kutu__baslik">Bütün veriler sentetiktir.</span>
+    Çalışanlar, konumlar, filo ve maliyetler üretilmiştir; gerçek bir işletmeye
+    ait değildir. Seyahat süreleri gerçek yol ağından gelir ama trafik
+    katsayıları kalibre edilmemiştir. Buradaki hiçbir sayı gerçek bir tasarruf
+    rakamı olarak okunmamalıdır; gösterilen şey <strong>yöntemin ürettiği çıktı
+    tipidir</strong>.
+  </div>
+
+</div>
+{% endblock %}

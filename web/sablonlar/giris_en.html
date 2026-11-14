@@ -1,0 +1,128 @@
+{% extends "taban.html" %}
+{% block baslik %}Shuttle Route Optimizer — decision support for shift-based employee shuttles{% endblock %}
+
+{# English guide. The application itself is in Turkish (it was written for
+   Turkish-speaking operations staff); this page tells a non-Turkish reader
+   what the tool does, what the example run shows, and how to read each
+   screen. Numbers come from the precomputed example results, not from text
+   written by hand. #}
+
+{% block govde %}
+<div class="giris" lang="en">
+
+  <section class="giris__ust">
+    <p class="giris__etiket">Decision support · synthetic data · <a href="/">Türkçe</a></p>
+    <h1>Measure, audit, <em>then optimise</em> the employee shuttle of a shift-based plant.</h1>
+    <p class="giris__ozet">
+      The tool starts from the pick-up points employees use today, merges
+      nearby points into shared stops, routes the vehicles and computes the
+      <strong>exact minimum fleet</strong> for the whole day. Every result is
+      shown together with who pays for it: vehicles saved, rides lengthened,
+      employees who walk further.
+    </p>
+    <div class="sira">
+      {% if vitrin %}
+      <a class="dugme dugme--birincil" style="width:auto" href="#findings">See the example results</a>
+      {% endif %}
+      <a class="dugme {{ 'dugme--ikincil' if vitrin else 'dugme--birincil' }}" style="width:auto"
+         href="/analiz/sefer">Run it yourself</a>
+    </div>
+  </section>
+
+  {% if vitrin %}
+  <section id="findings">
+    <h2>What the example run shows</h2>
+    <p class="sessiz">An illustrative two-shift plant with about 500 employees, on
+      the real road network. The numbers come from precomputed results — a
+      card opens the full result at once; no waiting. Result screens are in
+      Turkish; the guide below explains each one.</p>
+    <div class="giris__kartlar">
+      {% for k in vitrin %}
+      <a class="giris__kart" href="/analiz/{{ k.analiz }}?senaryo={{ k.senaryo }}&is={{ k.kod }}">
+        <span class="giris__kart-ad">{{ ikon(k.cizim)|safe }} {{ ekranlar[k.analiz].en }}</span>
+        <span class="giris__kart-deger">{{ k.deger }}<span class="giris__kart-birim">{{ k.birim }}</span></span>
+        <span class="giris__kart-metin">{{ k.metin }}</span>
+        <span class="giris__kart-ac">Open the result →</span>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <section>
+    <h2>How it works</h2>
+    <ol class="giris__adimlar">
+      <li><strong>Scenario.</strong> Facility, trips, fleet, contract model and
+        constraints are read from one JSON file; nothing facility-specific is
+        hard-coded.</li>
+      <li><strong>Stop selection.</strong> Today's pick-up points are the candidate
+        stops. A greedy set cover picks the fewest stops within a maximum walk
+        and a maximum <em>extra</em> walk; the command line can also loop stop
+        selection and routing with a destroy-and-repair step.</li>
+      <li><strong>Routing.</strong> Each trip is a capacitated vehicle routing
+        problem with a ride-time limit and a heterogeneous fleet, solved with
+        OR-Tools. The objective weights come from the contract model.</li>
+      <li><strong>Exact fleet.</strong> Every vehicle-trip of the day is a task;
+        tasks a vehicle can reach in time are chained. A minimum path cover
+        gives the fewest vehicles for these trips <em>exactly</em>, and how
+        few of them need to be the larger type.</li>
+      <li><strong>Drivers, uncertainty, plan.</strong> Chains are split into driver
+        shifts; service level is simulated under absenteeism and traffic
+        deviation; the chosen solution becomes a printable driver sheet.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Screen guide</h2>
+    <div class="tablo-sar">
+      <table>
+        <thead><tr><th>Screen</th><th>In English</th><th>What it answers</th></tr></thead>
+        <tbody>
+        {% for a in analizler %}
+          <tr>
+            <td><a href="/analiz/{{ a.kod }}"><strong>{{ a.ad }}</strong></a></td>
+            <td>{{ ekranlar[a.kod].en }}</td>
+            <td>{{ ekranlar[a.kod].ne }}</td>
+          </tr>
+        {% endfor %}
+          <tr>
+            <td><a href="/planlar"><strong>Kayıtlı planlar</strong></a></td>
+            <td>Saved plans</td>
+            <td>Plans written to disk: a printable driver sheet per vehicle and CSV exports.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Glossary</h2>
+    <div class="tablo-sar">
+      <table>
+        <thead><tr><th>Turkish</th><th>English</th><th>Turkish</th><th>English</th></tr></thead>
+        <tbody>
+          <tr><td>senaryo</td><td>scenario (a facility definition)</td><td>sefer</td><td>trip (one arrival or departure wave)</td></tr>
+          <tr><td>geliş / çıkış</td><td>arrival / departure trip</td><td>vardiya</td><td>shift</td></tr>
+          <tr><td>durak</td><td>stop</td><td>buluşma noktası</td><td>pick-up point agreed with the driver</td></tr>
+          <tr><td>araç / filo</td><td>vehicle / fleet</td><td>sürücü</td><td>driver</td></tr>
+          <tr><td>zincir</td><td>chain of trips done by one vehicle</td><td>föy</td><td>driver sheet</td></tr>
+          <tr><td>ek yürüme</td><td>extra walking versus today</td><td>azami yolculuk</td><td>maximum ride time</td></tr>
+          <tr><td>çözücü bütçesi</td><td>solver time budget</td><td>çözümsüz</td><td>infeasible</td></tr>
+          <tr><td>sözleşme modeli</td><td>contract model (per vehicle, per km, per trip)</td><td>araç sahipliği</td><td>dedicated or shared vehicles</td></tr>
+          <tr><td>gerçek yol ağı</td><td>real road network</td><td>sentetik</td><td>synthetic</td></tr>
+          <tr><td>çalıştır</td><td>run</td><td>planı kaydet</td><td>save the plan</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="kutu kutu--kritik">
+    <span class="kutu__baslik">All data is synthetic.</span>
+    Employees, locations, fleet and costs are generated and do not belong to a
+    real company. Travel times come from the real road network, but the
+    time-of-day traffic factors are not calibrated. No number here is a real
+    saving; what is shown is <strong>the kind of output the method produces</strong>.
+  </div>
+
+</div>
+{% endblock %}

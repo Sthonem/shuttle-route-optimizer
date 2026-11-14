@@ -1,0 +1,109 @@
+{% import "parca/ogeler.html" as o %}
+{% import "parca/viz.html" as v %}
+<div class="yigin">
+  <div>
+    <h2>Ortak senaryo seçimi</h2>
+    <p class="sessiz">{{ s.senaryo_baslik }} · sözleşme
+      <code>{{ s.maliyet_modeli }}</code> · {{ o.hesap_notu(is) }}</p>
+  </div>
+
+  {# Her cümle sayılardan seçilir. İlk sürüm "boştaki araçlar süreyi
+     kısaltmak için kullanıldı" ve "araç-sefer sayısı ARTAR" cümlelerini her
+     sonuçta yazıyordu; hiçbir seferin değişmediği sonuçlarda da. #}
+  {% set bag = s.satirlar|map(attribute="bagimsiz_arac")|max %}
+  {% set ort = s.satirlar|map(attribute="ortak_arac")|max %}
+  {% set degisen = s.satirlar|selectattr("degisti")|list %}
+  {% set kb = s.karsilastirma.bagimsiz if s.karsilastirma else none %}
+  {% set ko = s.karsilastirma.ortak if s.karsilastirma else none %}
+  {% if ort < bag %}
+    {% set tavan = "Ortak seçim filo tavanını " ~ bag ~ " araçtan " ~ ort ~ " araca indiriyor. " %}
+  {% elif ort == bag %}
+    {% set tavan = "Bağımsız seçimde de <strong>" ~ bag ~ "</strong> araç: tavan değişmiyor. " %}
+  {% else %}
+    {% set tavan = "Bağımsız seçimde " ~ bag ~ " araç. " %}
+  {% endif %}
+  {% if degisen %}
+    {% set ne = "Ortak seçim <strong>" ~ (degisen|length) ~ " seferde</strong> boştaki aracı kullanıyor" ~
+         ((": ortalama yolculuk " ~ kb.ort_dk ~ " → " ~ ko.ort_dk ~ " dk.") if kb and ko else ".") %}
+  {% else %}
+    {% set ne = "Ortak seçim hiçbir seferi değiştirmedi: üretilen senaryolar arasında aynı tavanla daha kısa yolculuk veren bir seçenek yok." %}
+  {% endif %}
+  {{ v.kahraman("Filo tavanı", ort, "araç", tavan ~ ne) }}
+
+  <div class="viz">
+    <div class="viz__baslik">
+      <span class="viz__ad">Sefer başına ortalama yolculuk</span>
+      <small class="sessiz">ortak seçim sonrası</small>
+    </div>
+    {% set g = [] %}
+    {% for r in s.satirlar %}
+      {% set _ = g.append({"etiket": r.sefer, "dk": r.ortak_dk,
+                           "vurgu": r.degisti}) %}
+    {% endfor %}
+    {{ v.sutunlar(g, "dk", "etiket", " dk") }}
+    <small class="sessiz">Koyu çubuklar boştaki aracın kullanıldığı seferler.
+      Bağlayıcı sefer değişmez — orada araç kısmak zaten kazandırmaz.</small>
+  </div>
+
+  <div class="kutu kutu--bilgi">
+    <span class="kutu__baslik">BiRD yaklaşımı.</span>
+    Her sefer için tek çözüm değil birkaç <strong>senaryo</strong> üret, sonra
+    sistem genelinde <strong>ortaklaşa</strong> seç. Filo tavanını belirlemeyen
+    seferlerde araç kısmak filoyu küçültmez; araç-gün bazlı bir sözleşmede o
+    araçlar yolculuk süresini kısaltmak için kullanılabilir.
+  </div>
+
+  {% if s.karsilastirma %}
+  <div class="tablo-sar">
+    <table>
+      <thead><tr><th>Seçim</th><th class="sayi">Günlük filo</th>
+        <th class="sayi">Araç-sefer</th><th class="sayi">Ort. yolculuk</th>
+        <th class="sayi">En uzun yolculuk</th><th class="sayi">Toplam km</th></tr></thead>
+      <tbody>
+      {% for ad, etiket in [("bagimsiz", "Bağımsız — her sefer kendi başına"),
+                            ("ortak", "Ortak — sistem geneli seçim")] %}
+        {% set k = s.karsilastirma[ad] %}
+        <tr {% if ad == "ortak" %}class="vurgulu-satir"{% endif %}>
+          <td><strong>{{ etiket }}</strong></td>
+          <td class="sayi">{{ k.filo }}</td>
+          <td class="sayi">{{ k.arac_sefer }}</td>
+          <td class="sayi">{{ k.ort_dk }} dk</td>
+          <td class="sayi">{{ k.maks_dk }} dk</td>
+          <td class="sayi">{{ k.km }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% endif %}
+
+  <div class="tablo-sar">
+    <table>
+      <thead><tr><th>Sefer</th><th class="sayi">Bağımsız araç</th>
+        <th class="sayi">Bağımsız yolculuk</th><th class="sayi">Ortak araç</th>
+        <th class="sayi">Ortak yolculuk</th><th></th></tr></thead>
+      <tbody>
+      {% for r in s.satirlar %}
+        <tr {% if r.degisti %}class="vurgulu-satir"{% endif %}>
+          <td class="mono"><strong>{{ r.sefer }}</strong></td>
+          <td class="sayi">{{ r.bagimsiz_arac }}</td>
+          <td class="sayi">{{ r.bagimsiz_dk }} dk</td>
+          <td class="sayi"><strong>{{ r.ortak_arac }}</strong></td>
+          <td class="sayi">{{ r.ortak_dk }} dk</td>
+          <td>{% if r.degisti %}{{ o.rozet("boştaki araç kullanıldı", "iyi") }}
+              {% else %}<span class="sessiz">—</span>{% endif %}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  {% if kb and ko and ko.arac_sefer > kb.arac_sefer %}
+  <div class="kutu kutu--uyari">
+    <span class="kutu__baslik">Kayıt: araç-sefer sayısı {{ kb.arac_sefer }} → {{ ko.arac_sefer }}.</span>
+    Araç-gün bazlı sözleşmede bu bedava; <strong>sefer bazlı sözleşmede
+    maliyetlidir</strong>. Hangi sözleşmede olduğunuz doğrulanmadan bu
+    kazanç sunulmamalı.
+  </div>
+  {% endif %}
+</div>

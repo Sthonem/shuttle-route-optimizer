@@ -1,0 +1,1090 @@
+[
+  {
+    "kod": "P001",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.743557,
+      29.942967
+    ],
+    "mevcut_nokta": [
+      40.742868,
+      29.941134
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P002",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.729768,
+      29.975152
+    ],
+    "mevcut_nokta": [
+      40.729824,
+      29.975822
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P003",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.746489,
+      29.943202
+    ],
+    "mevcut_nokta": [
+      40.747041,
+      29.94242
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P004",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.736424,
+      29.941785
+    ],
+    "mevcut_nokta": [
+      40.737013,
+      29.941571
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P005",
+    "bolge": "Bölge-1",
+    "ev": [
+      40.77586,
+      29.99292
+    ],
+    "mevcut_nokta": [
+      40.775444,
+      29.993063
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P006",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.781957,
+      29.897949
+    ],
+    "mevcut_nokta": [
+      40.781381,
+      29.897153
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P007",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.72877,
+      29.975869
+    ],
+    "mevcut_nokta": [
+      40.729496,
+      29.976394
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P008",
+    "bolge": "Bölge-1",
+    "ev": [
+      40.773807,
+      29.987066
+    ],
+    "mevcut_nokta": [
+      40.774698,
+      29.98899
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P009",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.740867,
+      29.939462
+    ],
+    "mevcut_nokta": [
+      40.740906,
+      29.941075
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P010",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.77432,
+      29.890724
+    ],
+    "mevcut_nokta": [
+      40.773817,
+      29.889199
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P011",
+    "bolge": "Merkez",
+    "ev": [
+      40.777878,
+      29.947039
+    ],
+    "mevcut_nokta": [
+      40.778534,
+      29.946715
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P012",
+    "bolge": "Merkez",
+    "ev": [
+      40.777378,
+      29.940007
+    ],
+    "mevcut_nokta": [
+      40.776262,
+      29.938159
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P013",
+    "bolge": "Merkez",
+    "ev": [
+      40.77847,
+      29.939675
+    ],
+    "mevcut_nokta": [
+      40.77756,
+      29.938979
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P014",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.738063,
+      29.982828
+    ],
+    "mevcut_nokta": [
+      40.738399,
+      29.983194
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P015",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.719786,
+      29.977241
+    ],
+    "mevcut_nokta": [
+      40.719062,
+      29.976909
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P016",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.717075,
+      29.921481
+    ],
+    "mevcut_nokta": [
+      40.716575,
+      29.920673
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P017",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.743835,
+      29.955049
+    ],
+    "mevcut_nokta": [
+      40.74305,
+      29.955045
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P018",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.780722,
+      29.887811
+    ],
+    "mevcut_nokta": [
+      40.780181,
+      29.886959
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P019",
+    "bolge": "Bölge-1",
+    "ev": [
+      40.786708,
+      29.9788
+    ],
+    "mevcut_nokta": [
+      40.785209,
+      29.977381
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P020",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.780139,
+      29.887139
+    ],
+    "mevcut_nokta": [
+      40.779537,
+      29.889244
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P021",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.772757,
+      29.894357
+    ],
+    "mevcut_nokta": [
+      40.772788,
+      29.893736
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P022",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.761066,
+      29.920262
+    ],
+    "mevcut_nokta": [
+      40.760449,
+      29.920119
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P023",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.77623,
+      29.893356
+    ],
+    "mevcut_nokta": [
+      40.775756,
+      29.892187
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P024",
+    "bolge": "Merkez",
+    "ev": [
+      40.779997,
+      29.95254
+    ],
+    "mevcut_nokta": [
+      40.779227,
+      29.951909
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P025",
+    "bolge": "Merkez",
+    "ev": [
+      40.778998,
+      29.940311
+    ],
+    "mevcut_nokta": [
+      40.778799,
+      29.940785
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P026",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.758322,
+      29.897362
+    ],
+    "mevcut_nokta": [
+      40.758849,
+      29.897064
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P027",
+    "bolge": "Bölge-1",
+    "ev": [
+      40.783843,
+      29.992737
+    ],
+    "mevcut_nokta": [
+      40.782975,
+      29.994229
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P028",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.759058,
+      29.927938
+    ],
+    "mevcut_nokta": [
+      40.758633,
+      29.928331
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P029",
+    "bolge": "Bölge-1",
+    "ev": [
+      40.773163,
+      29.988299
+    ],
+    "mevcut_nokta": [
+      40.773164,
+      29.989368
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P030",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.734574,
+      29.943356
+    ],
+    "mevcut_nokta": [
+      40.734276,
+      29.942798
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P031",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.784177,
+      29.911783
+    ],
+    "mevcut_nokta": [
+      40.784435,
+      29.913256
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P032",
+    "bolge": "Merkez",
+    "ev": [
+      40.783929,
+      29.940098
+    ],
+    "mevcut_nokta": [
+      40.784816,
+      29.939515
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P033",
+    "bolge": "Bölge-1",
+    "ev": [
+      40.749632,
+      29.973172
+    ],
+    "mevcut_nokta": [
+      40.750488,
+      29.974831
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P034",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.721123,
+      29.972156
+    ],
+    "mevcut_nokta": [
+      40.722592,
+      29.972883
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P035",
+    "bolge": "Merkez",
+    "ev": [
+      40.789619,
+      29.946759
+    ],
+    "mevcut_nokta": [
+      40.789922,
+      29.946286
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P036",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.729499,
+      29.975138
+    ],
+    "mevcut_nokta": [
+      40.729228,
+      29.974596
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P037",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.776622,
+      29.899263
+    ],
+    "mevcut_nokta": [
+      40.77615,
+      29.8981
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P038",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.788908,
+      29.886846
+    ],
+    "mevcut_nokta": [
+      40.788637,
+      29.886505
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P039",
+    "bolge": "Merkez",
+    "ev": [
+      40.77951,
+      29.939391
+    ],
+    "mevcut_nokta": [
+      40.780804,
+      29.937771
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P040",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.72205,
+      29.972427
+    ],
+    "mevcut_nokta": [
+      40.722895,
+      29.972314
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P041",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.757581,
+      29.933599
+    ],
+    "mevcut_nokta": [
+      40.75742,
+      29.935938
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P042",
+    "bolge": "Bölge-1",
+    "ev": [
+      40.770798,
+      29.980401
+    ],
+    "mevcut_nokta": [
+      40.771235,
+      29.982323
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P043",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.728794,
+      29.974914
+    ],
+    "mevcut_nokta": [
+      40.729457,
+      29.973309
+    ],
+    "segment": "yonetici",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P044",
+    "bolge": "Bölge-1",
+    "ev": [
+      40.789699,
+      30.005048
+    ],
+    "mevcut_nokta": [
+      40.790724,
+      30.007229
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P045",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.722684,
+      29.95455
+    ],
+    "mevcut_nokta": [
+      40.723269,
+      29.954728
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P046",
+    "bolge": "Bölge-1",
+    "ev": [
+      40.789843,
+      29.990859
+    ],
+    "mevcut_nokta": [
+      40.79071,
+      29.990348
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P047",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.777684,
+      29.895283
+    ],
+    "mevcut_nokta": [
+      40.778894,
+      29.893859
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P048",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.776884,
+      29.902617
+    ],
+    "mevcut_nokta": [
+      40.777076,
+      29.901835
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P049",
+    "bolge": "Bölge-1",
+    "ev": [
+      40.778107,
+      29.97472
+    ],
+    "mevcut_nokta": [
+      40.777613,
+      29.973534
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P050",
+    "bolge": "Bölge-1",
+    "ev": [
+      40.780626,
+      29.962376
+    ],
+    "mevcut_nokta": [
+      40.780997,
+      29.961869
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P051",
+    "bolge": "Merkez",
+    "ev": [
+      40.780655,
+      29.933935
+    ],
+    "mevcut_nokta": [
+      40.780955,
+      29.936236
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P052",
+    "bolge": "Bölge-1",
+    "ev": [
+      40.779024,
+      29.981999
+    ],
+    "mevcut_nokta": [
+      40.778674,
+      29.984496
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P053",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.758758,
+      29.925991
+    ],
+    "mevcut_nokta": [
+      40.758633,
+      29.928331
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P054",
+    "bolge": "Merkez",
+    "ev": [
+      40.774621,
+      29.936468
+    ],
+    "mevcut_nokta": [
+      40.77483,
+      29.935287
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P055",
+    "bolge": "Bölge-1",
+    "ev": [
+      40.774771,
+      29.978266
+    ],
+    "mevcut_nokta": [
+      40.775095,
+      29.97805
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P056",
+    "bolge": "Bölge-1",
+    "ev": [
+      40.77922,
+      29.987852
+    ],
+    "mevcut_nokta": [
+      40.778528,
+      29.98951
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P057",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.741192,
+      29.939796
+    ],
+    "mevcut_nokta": [
+      40.740906,
+      29.941075
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P058",
+    "bolge": "Bölge-1",
+    "ev": [
+      40.78317,
+      29.98251
+    ],
+    "mevcut_nokta": [
+      40.784362,
+      29.981409
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P059",
+    "bolge": "Bölge-1",
+    "ev": [
+      40.777286,
+      29.990972
+    ],
+    "mevcut_nokta": [
+      40.776008,
+      29.989635
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P060",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.730158,
+      29.983356
+    ],
+    "mevcut_nokta": [
+      40.731073,
+      29.982493
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P061",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.740419,
+      29.941275
+    ],
+    "mevcut_nokta": [
+      40.740906,
+      29.941075
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P062",
+    "bolge": "Merkez",
+    "ev": [
+      40.781327,
+      29.95138
+    ],
+    "mevcut_nokta": [
+      40.78134,
+      29.951906
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P063",
+    "bolge": "Bölge-2",
+    "ev": [
+      40.726909,
+      29.963372
+    ],
+    "mevcut_nokta": [
+      40.726117,
+      29.964135
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P064",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.757785,
+      29.929216
+    ],
+    "mevcut_nokta": [
+      40.759102,
+      29.927693
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P065",
+    "bolge": "Merkez",
+    "ev": [
+      40.785446,
+      29.943005
+    ],
+    "mevcut_nokta": [
+      40.785888,
+      29.942185
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P066",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.759192,
+      29.920658
+    ],
+    "mevcut_nokta": [
+      40.760449,
+      29.920119
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P067",
+    "bolge": "Bölge-4",
+    "ev": [
+      40.775606,
+      29.869791
+    ],
+    "mevcut_nokta": [
+      40.775541,
+      29.871277
+    ],
+    "segment": "uretim",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  },
+  {
+    "kod": "P068",
+    "bolge": "Bölge-3",
+    "ev": [
+      40.73636,
+      29.939765
+    ],
+    "mevcut_nokta": [
+      40.736148,
+      29.941555
+    ],
+    "segment": "beyaz_yaka",
+    "vardiya": "tek",
+    "cikis": "CIK",
+    "aktif": true
+  }
+]

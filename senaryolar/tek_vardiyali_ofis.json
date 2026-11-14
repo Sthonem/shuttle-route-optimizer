@@ -1,0 +1,71 @@
+{
+  "ad": "Tek vardiyalı ofis",
+  "tesis_adi": "Ofis kampüsü (temsilî)",
+  "tesis_konum": [
+    41.0015,
+    28.6415
+  ],
+  "seferler": [
+    {
+      "kod": "G",
+      "ad": "Geliş — 08:45 tesiste (mesai 09:00)",
+      "yon": "gelis",
+      "saat": "08:45",
+      "grup": "tek",
+      "segment": "hepsi"
+    },
+    {
+      "kod": "C",
+      "ad": "Çıkış — 18:00 kalkış",
+      "yon": "donus",
+      "saat": "18:00",
+      "grup": "tek",
+      "segment": "hepsi"
+    }
+  ],
+  "filo": [
+    {
+      "kod": "MIN",
+      "ad": "Minibüs",
+      "kapasite": 16,
+      "adet": 8,
+      "gunluk_sabit_tl": 2800,
+      "km_basi_tl": 28,
+      "sefer_basi_tl": 1400
+    }
+  ],
+  "maliyet_modeli": "km_basi",
+  "arac_sahipligi": "ozel",
+  "azami_bosluk_dk": 120,
+  "saha_filo_adedi": null,
+  "maks_yolculuk_dk": 75,
+  "maks_yurume_m": 300,
+  "maks_ek_yurume_m": 250,
+  "gecis_payi_dk": 10,
+  "bos_donus_dk": 20,
+  "durak_sabit_sn": 30,
+  "yolcu_basina_sn": 6,
+  "cakisma_ciftleri": [],
+  "notlar": {
+    "amac": "Aracın tek vardiyalı yapıda da çalıştığını gösteren örnek",
+    "uyari": "Bu dosyadaki sayılar örnektir; gerçek bir sonuç olarak sunulamaz.",
+    "sentetik": {
+      "calisan": 100,
+      "segmentler": {
+        "beyaz_yaka": 1.0
+      },
+      "uretim_gece_orani": 0.0,
+      "uretim_erken_cikis_orani": 0.0,
+      "gece_erken_cikis_orani": 0.0,
+      "cikis_haritasi": {
+        "yonetici": "C",
+        "beyaz_yaka": "C",
+        "uretim_gunduz_erken": "C",
+        "uretim_gunduz_mesai": "C",
+        "uretim_gece_erken": "C",
+        "uretim_gece_normal": "C"
+      }
+    },
+    "yol_agi_ayari": "Süre sınırı ve filo, KAYITLI GERÇEK YOL AĞINDA sağlanabilir olacak şekilde ayarlandı. İlk değerler sentetik süre modeline göre seçilmişti; gerçek yol sürelerinde aynı seferler sığmıyordu. (60 → 75 dk)"
+  }
+}

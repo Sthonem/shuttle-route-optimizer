@@ -1,0 +1,134 @@
+{% import "parca/ogeler.html" as o %}
+{% import "parca/viz.html" as v %}
+<div class="yigin">
+  <div>
+    <h2>Kademeli varış — {{ s.sefer_ad }}</h2>
+    <p class="sessiz">{{ s.yolcu }} yolcu ({{ s.gec }} üretim + {{ s.erken }} ofis/yönetici)
+      · {{ o.hesap_notu(is) }}</p>
+  </div>
+
+  {# Her cümle hesaplanan sonuçtan seçilir. Kıyas tabanı "tek dalga": herkesin
+     aynı anda geldiği bugünkü düzen. İlk sürüm kaydırmaları yalnızca
+     birbiriyle kıyaslıyor ve hepsi aynı çıkınca "araç yetişemiyor" diyordu;
+     devrin kurulabildiği sonuçlarda da. #}
+  {% set taban = s.taban if s.taban is defined else none %}
+  {% if s.en_iyi is none %}
+    {% set not_ = "Hiçbir kaydırma bu bütçede eksiksiz çözülemedi; tabloda nedenleri var." %}
+  {% elif taban is none %}
+    {% set not_ = "Tek dalga (kademesiz) düzen çözülemediği için kıyas yapılamıyor"
+                  ~ ((": " ~ s.taban_neden) if s.taban_neden else "") ~ "." %}
+  {% elif s.en_iyi < taban %}
+    {% set not_ = "Herkes aynı anda gelirken <strong>" ~ taban ~ "</strong> araç; "
+                  "en iyi kaydırmada <strong>" ~ s.en_iyi ~ "</strong>. Kaydırma filoyu "
+                  "düşürüyor — karar vermeden önce günün öbür seferleriyle birlikte "
+                  "Kesin çizelge ekranında doğrulayın." %}
+  {% elif s.en_iyi == taban %}
+    {% set not_ = "Herkes aynı anda gelirken de <strong>" ~ taban ~ "</strong> araç: "
+                  "denenen kaydırmalar filoyu düşürmüyor." %}
+  {% else %}
+    {% set not_ = "Herkes aynı anda gelirken <strong>" ~ taban ~ "</strong> araç; "
+                  "kaydırmalar filoyu artırıyor (en iyisinde " ~ s.en_iyi ~ ")." %}
+  {% endif %}
+  {{ v.kahraman("En iyi kaydırmada filo", s.en_iyi if s.en_iyi is not none else "—", "araç", not_) }}
+
+  <div class="viz">
+    <div class="viz__baslik">
+      <span class="viz__ad">Kaydırma → filo</span>
+      <small class="sessiz">devirli filo{% if taban is not none %} · tek dalga {{ taban }} araç{% endif %}</small>
+    </div>
+    {% set g = [] %}
+    {% for r in s.satirlar if not r.eksik %}
+      {% set _ = g.append({"etiket": "+" ~ r.kaydirma ~ " dk", "arac": r.zincirli,
+                           "vurgu": r.zincirli == s.en_iyi}) %}
+    {% endfor %}
+    {% if g %}{{ v.sutunlar(g, "arac", "etiket", " araç",
+                            esik=taban, esik_ad="tek dalga") if taban is not none
+               else v.sutunlar(g, "arac", "etiket", " araç") }}{% endif %}
+    <small class="sessiz">Küçük kaydırmalar filoyu artırabilir: araç birinci
+      kademeyi bırakıp ikinciyi toplamaya yetişemezse iki ayrı araç seti gerekir.</small>
+  </div>
+
+  {% if s.en_iyi is not none and taban is not none %}
+    {% if s.en_iyi < taban %}
+    <div class="kutu kutu--uyari">
+      <span class="kutu__baslik">Kaydırma bu seferde {{ taban - s.en_iyi }} araç kazandırıyor.</span>
+      Devir hesabı bu seferin rotaları için kesindir; ama aynı araçlar günün
+      başka seferlerini de yapıyor olabilir. Filoya etkisini Kesin çizelge
+      ekranı gösterir.
+    </div>
+    {% elif not s.devir_var %}
+    <div class="kutu kutu--kritik">
+      <span class="kutu__baslik">⛔ Denenen kaydırmalarda araç devredilemiyor.</span>
+      Hiçbir kaydırmada birinci kademenin araçları tesise dönüp ikinci
+      kademenin rotalarına yetişmiyor (boş gidiş ve dönüşler dahil). Daha
+      büyük bir kaydırma deneyin ya da bu seferde kademeli varıştan araç
+      kazancı beklemeyin.
+    </div>
+    {% elif s.en_iyi_satir %}
+    {% set b = s.en_iyi_satir %}
+    <div class="kutu kutu--bilgi">
+      <span class="kutu__baslik">Devir kuruluyor ama filoyu düşürmüyor.</span>
+      En iyi kaydırmada (+{{ b.kaydirma }} dk) iki grup ayrı rotalanınca
+      {{ b.kademe_arac|join(" + ") }} = {{ b.zincirsiz }} araç gerekiyor (tek dalgada
+      {{ taban }}); {{ b.devralinan }} araç devredilebiliyor, sonuç {{ b.zincirli }} araç.
+      {% if not b.hepsi_devralindi %}Daha büyük bir kaydırma daha çok aracı
+      devredebilir.{% elif b.tek_kademe_taban %}Kademelerden biri tek başına tek
+      dalga kadar araç istiyor.{% endif %}
+    </div>
+    {% endif %}
+  {% endif %}
+
+  <div class="kutu kutu--bilgi">
+    Referans vaka <strong>Boston Public Schools</strong> (Bertsimas, Delarue &
+    Martin, PNAS 2019): 650 → 530 otobüs (%18), ~5 M$/yıl, ortalama yolculuk
+    süresi <em>değişmeden</em>. Kaldıraç: kademeli başlangıç saatleri.
+  </div>
+
+  <div class="tablo-sar">
+    <table>
+      <thead><tr><th>Kaydırma</th><th class="sayi">Devirli filo</th>
+        <th class="sayi">Devirsiz</th><th class="sayi">Devralınan</th>
+        <th>Gerekçe</th></tr></thead>
+      <tbody>
+      {% for r in s.satirlar %}
+        <tr {% if r.zincirli is not none and r.zincirli == s.en_iyi %}class="vurgulu-satir"{% endif %}>
+          <td>+{{ r.kaydirma }} dk</td>
+          {% if r.eksik %}
+          <td colspan="3">{{ o.rozet("çözülemedi", "uyari") }}</td>
+          {% else %}
+          <td class="sayi"><strong>{{ r.zincirli }}</strong></td>
+          <td class="sayi sessiz">{{ r.zincirsiz }}</td>
+          <td class="sayi">{{ r.devralinan if r.devralinan is defined else "—" }}</td>
+          {% endif %}
+          <td class="sessiz">{{ r.gerekce }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  {% for r in s.satirlar %}
+  <div class="kart">
+    <div class="kart__baslik">
+      <h3>+{{ r.kaydirma }} dk senaryosu</h3>
+      <small class="sessiz">{% if r.eksik %}çözülemedi{% else %}{{ r.zincirli }} araç{% endif %}</small>
+    </div>
+    <div class="tablo-sar">
+      <table>
+        <thead><tr><th>Kademe</th><th class="sayi">Yolcu</th>
+          <th class="sayi">Araç</th><th>İlk araç tesisten çıkar</th>
+          <th>Son araç tesiste boşalır</th></tr></thead>
+        <tbody>
+        {% for k in r.kademeler %}
+          <tr><td>{{ k.ad }}</td><td class="sayi">{{ k.yolcu }}</td>
+            <td class="sayi">{{ k.arac if k.arac else "—" }}</td>
+            <td class="mono">{{ k.ilk_cikis or "—" }}</td>
+            <td class="mono">{{ k.son_bos or "—" }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+  {% endfor %}
+</div>

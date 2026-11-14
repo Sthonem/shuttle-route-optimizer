@@ -1,0 +1,84 @@
+{
+  "ad": "Üç vardiyalı sürekli üretim (örnek)",
+  "tesis_adi": "Örnek Tesis — 3×8 vardiya",
+  "tesis_konum": [
+    38.42,
+    27.14
+  ],
+  "seferler": [
+    {
+      "kod": "V1G",
+      "ad": "1. vardiya geliş 07:50",
+      "yon": "gelis",
+      "saat": "07:50",
+      "grup": "v1",
+      "segment": "hepsi"
+    },
+    {
+      "kod": "V1C",
+      "ad": "1. vardiya çıkış 16:00",
+      "yon": "donus",
+      "saat": "16:00",
+      "grup": "v1",
+      "segment": "hepsi"
+    },
+    {
+      "kod": "V2G",
+      "ad": "2. vardiya geliş 15:50",
+      "yon": "gelis",
+      "saat": "15:50",
+      "grup": "v2",
+      "segment": "hepsi"
+    },
+    {
+      "kod": "V2C",
+      "ad": "2. vardiya çıkış 00:00",
+      "yon": "donus",
+      "saat": "00:00",
+      "grup": "v2",
+      "segment": "hepsi"
+    },
+    {
+      "kod": "V3G",
+      "ad": "3. vardiya geliş 23:50",
+      "yon": "gelis",
+      "saat": "23:50",
+      "grup": "v3",
+      "segment": "hepsi"
+    },
+    {
+      "kod": "V3C",
+      "ad": "3. vardiya çıkış 08:00",
+      "yon": "donus",
+      "saat": "08:00",
+      "grup": "v3",
+      "segment": "hepsi"
+    }
+  ],
+  "filo": [
+    {
+      "kod": "MID",
+      "ad": "Midibüs",
+      "kapasite": 27,
+      "adet": 9,
+      "gunluk_sabit_tl": 3600,
+      "km_basi_tl": 34,
+      "sefer_basi_tl": 1800
+    }
+  ],
+  "maliyet_modeli": "sefer_basi",
+  "arac_sahipligi": "paylasimli",
+  "azami_bosluk_dk": 45,
+  "saha_filo_adedi": 9,
+  "maks_yolculuk_dk": 80,
+  "maks_yurume_m": 300,
+  "maks_ek_yurume_m": 250,
+  "gecis_payi_dk": 10,
+  "bos_donus_dk": 20,
+  "durak_sabit_sn": 30,
+  "yolcu_basina_sn": 6,
+  "cakisma_ciftleri": [],
+  "notlar": {
+    "yol_agi_ayari": "Süre sınırı ve filo, KAYITLI GERÇEK YOL AĞINDA sağlanabilir olacak şekilde ayarlandı. İlk değerler sentetik süre modeline göre seçilmişti; gerçek yol sürelerinde aynı seferler sığmıyordu. (70 → 80 dk)"
+  }
+}

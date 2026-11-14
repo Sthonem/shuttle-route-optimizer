@@ -1,0 +1,97 @@
+{# Yeniden kullanılan bileşenler. Sonuç şablonları ham HTML yazmaz,
+   buradan çağırır — bir bileşenin görünümü değişince hepsi değişir. #}
+
+{% macro gosterge(ad, deger, kiyas=none, dusuk_iyi=true, birim="") %}
+<div class="gosterge">
+  <div class="gosterge__ad">{{ ad }}</div>
+  <div class="gosterge__deger">{{ deger }}{% if birim %}<span
+      style="font-size:var(--olcek-md);font-weight:500"> {{ birim }}</span>{% endif %}</div>
+  {% if kiyas is not none %}
+    {% set fark = deger - kiyas %}
+    {% if fark == 0 %}
+      <div class="gosterge__alt">bugünküyle aynı</div>
+    {% else %}
+      {% set iyi = (fark < 0) if dusuk_iyi else (fark > 0) %}
+      <div class="gosterge__fark {{ 'gosterge__fark--iyi' if iyi else 'gosterge__fark--kotu' }}">
+        {{ "+" if fark > 0 else "" }}{{ fark|round(1) }}{{ " " ~ birim if birim }}
+        <span class="sessiz" style="font-weight:400">· bugünkü {{ kiyas }}</span>
+      </div>
+    {% endif %}
+  {% endif %}
+</div>
+{% endmacro %}
+
+
+{% macro cubuk(yuzde) %}
+<div class="sira" style="gap:var(--bosluk-2);flex-wrap:nowrap">
+  <div class="cubuk">
+    <div class="cubuk__ic {{ 'cubuk__ic--tam' if yuzde >= 95 }}"
+         style="width: {{ [yuzde, 100]|min }}%"></div>
+  </div>
+  <small class="mono" style="min-width:34px">{{ yuzde }}%</small>
+</div>
+{% endmacro %}
+
+
+{% macro rozet(metin, tur="") %}
+<span class="rozet {{ 'rozet--' ~ tur if tur }}">{{ metin }}</span>
+{% endmacro %}
+
+
+{# Sonucun nereden geldiği: az önce hesaplandı mı, önceden hesaplanmış örnek mi. #}
+{# Çözüm dönmeyen bir hesabın rozeti: KANIT varsa "çözümsüz", yoksa
+   "bulunamadı". İkisi aynı şey değil — ilk sürüm ikisine de çözümsüz diyordu. #}
+{% macro cozum_yok(r) -%}
+{% if r.kanit %}{{ rozet("çözümsüz (kanıtlı)", "hata") }}{% else %}{{ rozet("bu bütçede bulunamadı", "uyari") }}{% endif %}
+{% if r.neden %}<small class="sessiz">{{ r.neden }}</small>{% endif %}
+{%- endmacro %}
+
+{# Günü çözen ekranlar için: çözülemeyen sefer varsa filo sayısı onu KAPSAMAZ. #}
+{% macro cozulemeyen_uyarisi(liste) %}
+{% if liste %}
+<div class="kutu kutu--kritik">
+  <span class="kutu__baslik">⚠️ {{ liste|length }} sefer çözülemedi — aşağıdaki
+    filo sayısı {{ "bu seferi" if liste|length == 1 else "bu seferleri" }} kapsamıyor.</span>
+  <ul style="margin:.4rem 0 0 1.1rem">
+  {% for r in liste %}
+    <li><strong class="mono">{{ r.sefer }}</strong> ({{ r.yolcu }} yolcu):
+      {% if r.kanit %}bu kısıtlarla çözümsüz — {{ r.neden }}
+      {% else %}bu bütçede uygun çözüm bulunamadı ({{ r.neden }}); çözümsüzlük kanıtı değil{% endif %}</li>
+  {% endfor %}
+  </ul>
+  Gerçek ihtiyaç bu sayıdan büyük olabilir. Bütçeyi artırın ya da senaryonun
+  süre sınırını ve filosunu gözden geçirin.
+</div>
+{% endif %}
+{% endmacro %}
+
+{# "Araçlar gün boyu tesise ayrılmış olsaydı" kıyası. Günlük filo ve Sürücü
+   ihtiyacı ekranları ortak kullanır. Her cümle sayılardan seçilir: ayrılmış
+   araçta sürücü sayısı da düşüyorsa "sürücü sayısını düşürmüyor" denmez. #}
+{% macro ozel_kiyasi(s) %}
+{% if s.ozel and s.ozel.arac < s.min_arac %}
+{% set zincir = (s.ozel.maks_zincir_dk // 60) ~ " sa " ~ (s.ozel.maks_zincir_dk % 60) ~ " dk" %}
+{% if s.ozel.surucu >= s.surucu %}
+<div class="kutu {{ 'kutu--kritik' if s.ozel.surucu > s.ozel.arac else 'kutu--bilgi' }}">
+  <span class="kutu__baslik">Az araç, çok sürücü.</span>
+  Araçlar gün boyu tesise ayrılmış olsaydı <strong>{{ s.ozel.arac }} araç</strong>
+  yeterdi ({{ s.min_arac }} yerine), ama o çizelge
+  <strong>{{ s.ozel.surucu }} sürücü</strong> ister ({{ s.surucu }} yerine): en uzun
+  araç zinciri <strong>{{ zincir }}</strong> sürer. Araç sayısını düşüren
+  varsayım sürücü sayısını düşürmüyor; "kaç araç" sorusunun cevabı
+  "kaç sürücü" değil.
+</div>
+{% else %}
+<div class="kutu kutu--bilgi">
+  <span class="kutu__baslik">Araçlar tesise ayrılmış olsaydı.</span>
+  {{ s.min_arac }} yerine <strong>{{ s.ozel.arac }} araç</strong> ve
+  {{ s.surucu }} yerine <strong>{{ s.ozel.surucu }} sürücü</strong> yeterdi; en uzun
+  araç zinciri {{ zincir }} sürer.
+</div>
+{% endif %}
+{% endif %}
+{% endmacro %}
+
+{% macro hesap_notu(is) -%}
+{% if is.vitrin %}önceden hesaplanmış örnek sonuç{% else %}{{ is.sure_sn }} sn'de hesaplandı{% endif %}
+{%- endmacro %}

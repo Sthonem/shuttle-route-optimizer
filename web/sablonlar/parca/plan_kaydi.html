@@ -1,0 +1,23 @@
+{# Plan kaydedildikten sonra gösterilen kutu — indirme bağlantıları. #}
+<div class="kutu kutu--iyi">
+  <span class="kutu__baslik">✅ Plan kaydedildi.</span>
+  <strong>{{ plan.kod }}</strong> · {{ plan.sefer_ad }} ·
+  {{ plan.rota }} araç · {{ plan.ozet.durak }} durak ·
+  {{ plan.ozet.yolcu }} yolcu · {{ plan.ozet.km }} km
+  <p style="margin:var(--bosluk-3) 0 0">
+    <a class="dugme dugme--birincil" style="width:auto"
+       href="/plan/{{ plan.dizin }}/foy.html" target="_blank">🖨️ Şoför föyü</a>
+    <a class="dugme dugme--ikincil" href="/plan/{{ plan.dizin }}/duraklar.csv">Duraklar (CSV)</a>
+    <a class="dugme dugme--ikincil" href="/plan/{{ plan.dizin }}/rotalar.csv">Rotalar (CSV)</a>
+    {% if plan.atama_indirilebilir %}
+    <a class="dugme dugme--ikincil" href="/plan/{{ plan.dizin }}/atamalar.csv">Atamalar (CSV)</a>
+    {% endif %}
+  </p>
+  <small class="sessiz" style="display:block;margin-top:var(--bosluk-2)">
+    Föy şoföre verilecek çıktıdır ve çalışan kimliği içermez.
+    <strong>Atamalar dosyası şoförle paylaşılmaz</strong> — çalışan-durak
+    eşleşmesi içerir{% if not plan.atama_indirilebilir %}; bu yüzden herkese
+    açık demo kipinde indirilemez{% endif %}. Tüm kayıtlar <a href="/planlar">Kayıtlı planlar</a>
+    sayfasında listelenir.
+  </small>
+</div>

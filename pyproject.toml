@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shuttle-route-optimizer"
+version = "1.0.0"
+description = "Decision support for shift-based employee shuttle routing and fleet sizing: OR-Tools routing, exact minimum fleet by path cover, driver shifts, Monte Carlo service level, FastAPI web app. Synthetic data only."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ortools>=9.10",
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "jinja2>=3.1",
+    "python-multipart>=0.0.9",
+]
+
+[project.optional-dependencies]
+# Stand-alone HTML route map from the command line (`python cli.py harita`).
+# The web app draws its maps in the browser and does not need it.
+harita = ["folium>=0.17"]
+dev = ["pytest>=8.3", "httpx>=0.27", "ruff>=0.6", "folium>=0.17"]
+
+# This is an application that runs from its checkout (scenarios, sample data
+# and templates are read relative to the repository root), so it is installed
+# in editable mode: `pip install -e ".[dev]"`.
+[tool.setuptools]
+py-modules = ["cli", "web_calistir"]
+
+[tool.setuptools.packages.find]
+include = ["servis*", "web*"]
+
+[tool.pytest.ini_options]
+testpaths = ["testler"]
+markers = [
+    "yavas: uçtan uca çözüm koşan yavaş testler (atlamak için: -m 'not yavas')",
+]
+filterwarnings = [
+    "ignore:Using `httpx` with `starlette.testclient`",
+    "ignore:builtin type .* has no __module__ attribute:DeprecationWarning",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["web/statik/vendor"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = [
+    "E501",  # long lines are left to the formatter; comments carry box drawings
+    "E402",  # entry points put the repository root on sys.path before importing
+    "E741",  # single-letter names follow the notation of the routing literature
+]

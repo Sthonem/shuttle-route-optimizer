@@ -1,0 +1,191 @@
+{# ═══════════════════════════════════════════════════════════════════════
+   Grafik makroları — sunucu tarafında SVG üretir.
+
+   Neden JavaScript yok: grafikler HTML parçasıyla birlikte geliyor, ayrı
+   bir veri isteği ve çizim adımı gerekmiyor. Sayfa kapalıyken de doğru,
+   yazdırılabilir, ekran okuyucuya açık.
+
+   Kurallar (dataviz becerisi):
+     • kategorik renk sırası SABİT, döngüye sokulmaz
+     • ince işaretler, geri çekilmiş ızgara, 4px yuvarlak veri ucu
+     • 2+ seride açıklama DAİMA var, ≤4 seride doğrudan etiket de
+     • her grafiğin TABLO EŞİ var (açık temada bazı seriler 3:1 altında —
+       kabartma kuralı bunu zorunlu kılıyor)
+     • tek eksen; asla çift y-ekseni
+   ═══════════════════════════════════════════════════════════════════════ #}
+
+{% macro kahraman(ad, deger, birim="", not_="") %}
+{# Görünümün cevabı. Sayfa başına YALNIZ BİR TANE. #}
+<div class="kahraman">
+  <div class="kahraman__sol">
+    <div class="kahraman__ad">{{ ad }}</div>
+    <div class="kahraman__deger">{{ deger }}{% if birim %}<span
+        class="kahraman__birim">{{ birim }}</span>{% endif %}</div>
+  </div>
+  {% if not_ %}
+  <div class="kahraman__yan"><p class="kahraman__not">{{ not_|safe }}</p></div>
+  {% endif %}
+</div>
+{% endmacro %}
+
+
+{% macro gantt(zincirler, pencere, yukseklik=18, surucu_goster=false) %}
+{# Araç zincirleri zaman çizelgesi.
+
+   Bu, projenin ana çıktısının şeklini gösteren tek görsel: bir aracın günü
+   nasıl geçiyor, görevler arasında ne kadar bekliyor, gün kaça yayılıyor.
+   Eskiden metin dizisiydi ("GG@05:44 → C07@07:10") — süre ve boşluk bilgisi
+   tamamen kayıptı.                                                          #}
+{% set p = pencere %}
+{% set genislik = 1000 %}
+{% set sol = 108 %}
+{% set ust = 22 %}
+{% set alan = genislik - sol - 16 %}
+{% set toplam = (p.bit - p.bas) or 1 %}
+{% set h = zincirler|length * (yukseklik + 6) + ust + 16 %}
+<svg viewBox="0 0 {{ genislik }} {{ h }}" role="img"
+     aria-label="Araç zincirleri zaman çizelgesi">
+  {# saat ızgarası — geri çekilmiş #}
+  {% for m in p.isaretler %}
+    {% set x = sol + alan * (m.dk - p.bas) / toplam %}
+    <line class="izgara" x1="{{ x|round(1) }}" y1="{{ ust - 6 }}"
+          x2="{{ x|round(1) }}" y2="{{ h - 14 }}"/>
+    <text class="etiket" x="{{ x|round(1) }}" y="{{ ust - 10 }}"
+          text-anchor="middle">{{ m.etiket }}</text>
+  {% endfor %}
+
+  {% for z in zincirler %}
+    {% set y = ust + loop.index0 * (yukseklik + 6) %}
+    <g class="gantt__satir">
+      <rect class="gantt__zemin" x="{{ sol }}" y="{{ y }}"
+            width="{{ alan }}" height="{{ yukseklik }}" rx="3"/>
+      <text class="etiket" x="{{ sol - 8 }}" y="{{ y + yukseklik * 0.7 }}"
+            text-anchor="end">Araç {{ loop.index }}</text>
+
+      {# görevler arası boşluk — kesikli çizgi: araç bekliyor #}
+      {% for g in z.gorevler %}
+        {% if not loop.first %}
+          {% set onceki = z.gorevler[loop.index0 - 1] %}
+          {% set x1 = sol + alan * (onceki.bit - p.bas) / toplam %}
+          {% set x2 = sol + alan * (g.bas - p.bas) / toplam %}
+          {% if x2 - x1 > 2 %}
+            <line class="gantt__bos" x1="{{ x1|round(1) }}"
+                  y1="{{ y + yukseklik / 2 }}" x2="{{ x2|round(1) }}"
+                  y2="{{ y + yukseklik / 2 }}"/>
+          {% endif %}
+        {% endif %}
+      {% endfor %}
+
+      {% for g in z.gorevler %}
+        {% set x = sol + alan * (g.bas - p.bas) / toplam %}
+        {% set w = [alan * g.sure / toplam, 3]|max %}
+        {% set renk = "var(--seri-" ~ (g.vardiya % 8 + 1) ~ ")" if surucu_goster
+                      else "var(--seri-" ~ (loop.index0 % 8 + 1) ~ ")" %}
+        <rect class="mark gantt__gorev" x="{{ x|round(1) }}" y="{{ y }}"
+              width="{{ w|round(1) }}" height="{{ yukseklik }}"
+              fill="{{ renk }}">
+          <title>{{ g.sefer }} · {{ g.yolcu }} yolcu · {{ g.sure }} dk</title>
+        </rect>
+        {% if w > 34 %}
+          <text class="etiket etiket--ic" x="{{ (x + w / 2)|round(1) }}"
+                y="{{ y + yukseklik * 0.68 }}" text-anchor="middle"
+                >{{ g.sefer }}</text>
+        {% endif %}
+      {% endfor %}
+    </g>
+  {% endfor %}
+  <line class="eksen" x1="{{ sol }}" y1="{{ h - 12 }}"
+        x2="{{ genislik - 16 }}" y2="{{ h - 12 }}"/>
+</svg>
+<div class="aciklama">
+  <span class="aciklama__oge"><span class="aciklama__im"
+    style="background:var(--seri-1)"></span>görev (araç çalışıyor)</span>
+  <span class="aciklama__oge"><span class="aciklama__im"
+    style="background:transparent;border-top:1px dashed var(--eksen);height:0"></span>
+    boşluk (araç bekliyor)</span>
+  {% if surucu_goster %}
+  <span class="aciklama__oge sessiz">renk = sürücü vardiyası</span>
+  {% endif %}
+</div>
+{% endmacro %}
+
+
+{% macro profil(veri, bas_dk, adim_dk, tepe_an="") %}
+{# Gün boyu eşzamanlı araç ihtiyacı — basamaklı alan.
+   Tek seri olduğu için açıklama kutusu YOK; başlık seriyi adlandırıyor. #}
+{% set genislik = 1000 %}
+{% set h = 190 %}
+{% set sol = 34 %}
+{% set alt = 26 %}
+{% set alan = genislik - sol - 12 %}
+{% set enb = (veri|max) or 1 %}
+{% set dy = h - alt - 12 %}
+<svg viewBox="0 0 {{ genislik }} {{ h }}" role="img"
+     aria-label="Gün boyu eşzamanlı araç ihtiyacı">
+  {% for i in range(0, 5) %}
+    {% set v = enb * i / 4 %}
+    {% set y = h - alt - dy * i / 4 %}
+    <line class="izgara" x1="{{ sol }}" y1="{{ y|round(1) }}"
+          x2="{{ genislik - 12 }}" y2="{{ y|round(1) }}"/>
+    <text class="etiket" x="{{ sol - 6 }}" y="{{ (y + 3)|round(1) }}"
+          text-anchor="end">{{ v|round|int }}</text>
+  {% endfor %}
+
+  {% set adim_x = alan / (veri|length) %}
+  <path fill="var(--seri-1)" fill-opacity=".18" stroke="none"
+        d="M {{ sol }} {{ h - alt }}
+        {%- for v in veri %} L {{ (sol + loop.index0 * adim_x)|round(1) }} {{ (h - alt - dy * v / enb)|round(1) }} L {{ (sol + loop.index * adim_x)|round(1) }} {{ (h - alt - dy * v / enb)|round(1) }}{% endfor %}
+        L {{ (sol + alan)|round(1) }} {{ h - alt }} Z"/>
+  <path fill="none" stroke="var(--seri-1)" stroke-width="2"
+        stroke-linejoin="round"
+        d="M {{ sol }} {{ (h - alt - dy * veri[0] / enb)|round(1) }}
+        {%- for v in veri %} L {{ (sol + loop.index0 * adim_x)|round(1) }} {{ (h - alt - dy * v / enb)|round(1) }} L {{ (sol + loop.index * adim_x)|round(1) }} {{ (h - alt - dy * v / enb)|round(1) }}{% endfor %}"/>
+
+  {# Saat etiketi: pencere 14 saati aşarsa iki saatte bir (üç vardiyalı
+     senaryolarda pencere 24 saate çıkar, etiketler üst üste biniyordu). #}
+  {% set saat_nokta = (60 // adim_dk) if adim_dk else 12 %}
+  {% set etiket_adim = saat_nokta if (veri|length) <= 14 * saat_nokta else 2 * saat_nokta %}
+  {% for i in range(0, veri|length, etiket_adim) %}
+    {% set dk = bas_dk + i * adim_dk %}
+    <text class="etiket" x="{{ (sol + i * adim_x)|round(1) }}"
+          y="{{ h - alt + 14 }}" text-anchor="middle"
+          >{{ "%02d:%02d"|format(dk // 60 % 24, dk % 60) }}</text>
+  {% endfor %}
+  <line class="eksen" x1="{{ sol }}" y1="{{ h - alt }}"
+        x2="{{ genislik - 12 }}" y2="{{ h - alt }}"/>
+</svg>
+{% endmacro %}
+
+
+{% macro sutunlar(satirlar, deger_ad, etiket_ad, birim="", esik=none, esik_ad="") %}
+{# Yatay çubuk — büyüklük karşılaştırması. Doğrudan etiketli, tek seri. #}
+{% set genislik = 1000 %}
+{% set sh = 26 %}
+{% set sol = 74 %}
+{% set alan = genislik - sol - 66 %}
+{% set enb = (satirlar|map(attribute=deger_ad)|max) or 1 %}
+{% set h = satirlar|length * (sh + 5) + 14 %}
+<svg viewBox="0 0 {{ genislik }} {{ h }}" role="img" aria-label="{{ etiket_ad }}">
+  {% if esik is not none %}
+    {% set ex = sol + alan * esik / enb %}
+    <line class="eksen" x1="{{ ex|round(1) }}" y1="2" x2="{{ ex|round(1) }}"
+          y2="{{ h - 8 }}" stroke-dasharray="3 3"/>
+    <text class="etiket" x="{{ (ex + 4)|round(1) }}" y="11">{{ esik_ad }}</text>
+  {% endif %}
+  {% for r in satirlar %}
+    {% set y = loop.index0 * (sh + 5) + 6 %}
+    {% set w = [alan * r[deger_ad] / enb, 2]|max %}
+    <text class="etiket" x="{{ sol - 8 }}" y="{{ y + sh * 0.68 }}"
+          text-anchor="end">{{ r[etiket_ad] }}</text>
+    <rect class="mark viz__cubuk" x="{{ sol }}" y="{{ y }}" width="{{ w|round(1) }}"
+          height="{{ sh }}" fill="var(--seri-1)"
+          fill-opacity="{{ '1' if r.get('vurgu') else '.62' }}">
+      <title>{{ r[etiket_ad] }}: {{ r[deger_ad] }}{{ birim }}</title>
+    </rect>
+    <text class="etiket" x="{{ (sol + w + 6)|round(1) }}"
+          y="{{ y + sh * 0.68 }}">{{ r[deger_ad] }}{{ birim }}</text>
+  {% endfor %}
+  <line class="eksen" x1="{{ sol }}" y1="{{ h - 6 }}"
+        x2="{{ genislik - 66 }}" y2="{{ h - 6 }}"/>
+</svg>
+{% endmacro %}

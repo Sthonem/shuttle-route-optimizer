@@ -1,0 +1,136 @@
+{
+  "ad": "İki vardiyalı üretim tesisi",
+  "tesis_adi": "Üretim tesisi (temsilî)",
+  "tesis_konum": [
+    41.0015,
+    28.6415
+  ],
+  "seferler": [
+    {
+      "kod": "GG",
+      "ad": "Gündüz geliş — 06:45 tesiste (mesai 06:55)",
+      "yon": "gelis",
+      "saat": "06:45",
+      "grup": "gunduz",
+      "segment": "hepsi"
+    },
+    {
+      "kod": "C15",
+      "ad": "Gündüz çıkış 15:00 — yöneticiler",
+      "yon": "donus",
+      "saat": "15:00",
+      "grup": "gunduz",
+      "segment": "yonetici"
+    },
+    {
+      "kod": "C17",
+      "ad": "Gündüz çıkış 17:00 — beyaz yaka + mesaisiz",
+      "yon": "donus",
+      "saat": "17:00",
+      "grup": "gunduz",
+      "segment": "erken"
+    },
+    {
+      "kod": "C19",
+      "ad": "Gündüz çıkış 19:00 — mesaiciler",
+      "yon": "donus",
+      "saat": "19:00",
+      "grup": "gunduz",
+      "segment": "mesai"
+    },
+    {
+      "kod": "NG",
+      "ad": "Gece geliş — 18:45 tesiste (mesai 18:55)",
+      "yon": "gelis",
+      "saat": "18:45",
+      "grup": "gece",
+      "segment": "hepsi"
+    },
+    {
+      "kod": "C05",
+      "ad": "Gece çıkış 05:00 — çok az",
+      "yon": "donus",
+      "saat": "05:00",
+      "grup": "gece",
+      "segment": "erken"
+    },
+    {
+      "kod": "C07",
+      "ad": "Gece çıkış 07:00 — büyük çoğunluk",
+      "yon": "donus",
+      "saat": "07:00",
+      "grup": "gece",
+      "segment": "normal"
+    }
+  ],
+  "filo": [
+    {
+      "kod": "MIN",
+      "ad": "Minibüs",
+      "kapasite": 16,
+      "adet": 17,
+      "gunluk_sabit_tl": 2800,
+      "km_basi_tl": 28,
+      "sefer_basi_tl": 1400
+    },
+    {
+      "kod": "MID",
+      "ad": "Midibüs",
+      "kapasite": 27,
+      "adet": 3,
+      "gunluk_sabit_tl": 3600,
+      "km_basi_tl": 34,
+      "sefer_basi_tl": 1800
+    }
+  ],
+  "maliyet_modeli": "arac_basi",
+  "arac_sahipligi": "paylasimli",
+  "azami_bosluk_dk": 120,
+  "saha_filo_adedi": 20,
+  "maks_yolculuk_dk": 75,
+  "maks_yurume_m": 300,
+  "maks_ek_yurume_m": 250,
+  "gecis_payi_dk": 10,
+  "bos_donus_dk": 20,
+  "durak_sabit_sn": 30,
+  "yolcu_basina_sn": 6,
+  "cakisma_ciftleri": [
+    [
+      "GG",
+      "C07"
+    ],
+    [
+      "NG",
+      "C19"
+    ]
+  ],
+  "notlar": {
+    "kaynak": "örnek — gerçek saha verisi değil",
+    "dogrulanmamis": [
+      "sözleşme modeli (araç-gün mü, sefer mi, km mi)",
+      "araç sahipliği: paylaşımlı varsayıldı, teyit edilmedi",
+      "filo tip dağılımı (17×16 + 3×27) varsayım",
+      "segment oranları İK'dan doğrulanmadı",
+      "trafik katsayıları kalibre edilmedi"
+    ],
+    "uyari": "Bu dosyadaki sayılar örnektir; gerçek bir sonuç olarak sunulamaz.",
+    "sentetik": {
+      "segmentler": {
+        "yonetici": 0.05,
+        "beyaz_yaka": 0.15,
+        "uretim": 0.8
+      },
+      "uretim_gece_orani": 0.5,
+      "uretim_erken_cikis_orani": 0.06,
+      "gece_erken_cikis_orani": 0.1,
+      "cikis_haritasi": {
+        "yonetici": "C15",
+        "beyaz_yaka": "C17",
+        "uretim_gunduz_erken": "C17",
+        "uretim_gunduz_mesai": "C19",
+        "uretim_gece_erken": "C05",
+        "uretim_gece_normal": "C07"
+      }
+    }
+  }
+}

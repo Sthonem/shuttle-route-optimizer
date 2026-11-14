@@ -1,0 +1,104 @@
+{
+  "ad": "Tek vardiyalı atölye (örnek)",
+  "tesis_adi": "Örnek Atölye — OSB",
+  "tesis_konum": [
+    40.765,
+    29.94
+  ],
+  "seferler": [
+    {
+      "kod": "GEL",
+      "ad": "Geliş 08:00",
+      "yon": "gelis",
+      "saat": "07:50",
+      "grup": "tek",
+      "segment": "hepsi"
+    },
+    {
+      "kod": "CIK",
+      "ad": "Çıkış 18:00",
+      "yon": "donus",
+      "saat": "18:00",
+      "grup": "tek",
+      "segment": "hepsi"
+    }
+  ],
+  "filo": [
+    {
+      "kod": "MIN",
+      "ad": "Minibüs",
+      "kapasite": 16,
+      "adet": 5,
+      "gunluk_sabit_tl": 2500,
+      "km_basi_tl": 25,
+      "sefer_basi_tl": 0.0
+    }
+  ],
+  "maliyet_modeli": "arac_basi",
+  "arac_sahipligi": "ozel",
+  "azami_bosluk_dk": 120,
+  "saha_filo_adedi": 5,
+  "maks_yolculuk_dk": 75,
+  "maks_yurume_m": 300,
+  "maks_ek_yurume_m": 250,
+  "gecis_payi_dk": 10,
+  "bos_donus_dk": 20,
+  "durak_sabit_sn": 30,
+  "yolcu_basina_sn": 6,
+  "cakisma_ciftleri": [],
+  "bolgeler": [
+    {
+      "ad": "Merkez",
+      "merkez": [
+        40.778475,
+        29.94
+      ],
+      "yayilim_km": 1.4,
+      "agirlik": 0.24
+    },
+    {
+      "ad": "Bölge-1",
+      "merkez": [
+        40.776335,
+        29.98606
+      ],
+      "yayilim_km": 2.0,
+      "agirlik": 0.19
+    },
+    {
+      "ad": "Bölge-2",
+      "merkez": [
+        40.728663,
+        29.974857
+      ],
+      "yayilim_km": 2.0,
+      "agirlik": 0.19
+    },
+    {
+      "ad": "Bölge-3",
+      "merkez": [
+        40.741986,
+        29.917924
+      ],
+      "yayilim_km": 2.0,
+      "agirlik": 0.19
+    },
+    {
+      "ad": "Bölge-4",
+      "merkez": [
+        40.776335,
+        29.89394
+      ],
+      "yayilim_km": 2.0,
+      "agirlik": 0.19
+    }
+  ],
+  "trafik_katsayi": {},
+  "serbest_hiz_kmh": null,
+  "dolambac_katsayisi": null,
+  "notlar": {
+    "kaynak": "örnek — gerçek saha verisi değil",
+    "ders": "İlk kurulumda (4 araç, 60 dk sınır, 11 km yarıçap) seferler çözülemiyordu: 60 kişi / 4 araç = %94 doluluk ve 60 dk sınır çok sıkıydı. Kod hatası değil, senaryo aşırı kısıtlıydı; gevşetildi.",
+    "yol_agi_ayari": "Süre sınırı ve filo, KAYITLI GERÇEK YOL AĞINDA sağlanabilir olacak şekilde ayarlandı. İlk değerler sentetik süre modeline göre seçilmişti; gerçek yol sürelerinde aynı seferler sığmıyordu. (60 → 75 dk)"
+  }
+}
